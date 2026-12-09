@@ -12,14 +12,24 @@
 
 ---
 
+## 🆕 What’s New (v2.4.0)
+
+- **In-Place Bookmark & Folder Editing** — Edit bookmark titles, URLs (with automatic link validation), and folder names directly inside each card via the quick edit button or right-click menu without shifting your layout
+- **Unified Browse & Batch Mode** — Compact **Browse / Batch** switcher with clear mode status, multi-select, **Move to Folder**, **Batch Open**, **Delete Selected**, and **Title-Only Batch Rename** (preserves original item order, keeps URLs safe, and includes a configurable warning preference)
+- **In-Place Drag-and-Drop Folder Navigation** — Navigate into and out of folders directly within the main grid while dragging, drop onto **New Folder** to create and move items in one step, or hover over **Back to Parent** to smoothly climb up multiple folder levels
+- **Smoother Long-Press & Context Menu** — Gentle radial hold indicator for picking up cards without accidentally opening folders or entering edit mode, unified card right-click actions across Visual and Manager views, and `v2.4.0` labels across all 30 languages
+
+---
+
 ## ✨ Features
 
-- **Card-style Visualization** — Browse bookmarks in card grid, list, or icon views
-- **8 Premium Themes** — Midnight Dark, Frosted Silver, Neon Aurora, Deep Ocean, Forest Green, Sunset Orange, Sakura Rose, Cyberpunk Neon
+- **Card-style Visualization & Recent Visits** — Browse bookmarks in card grid, list, or icon views, plus up to 30 deduplicated Recent Visits links
+- **In-Place Editing & Unified Batch Mode** — Inline title/URL editing right inside cards, right-click quick actions, and a unified Batch Mode for title-only batch renaming, moving, opening, or deleting items
+- **8 Premium Themes** — Midnight Dark, Frosted Silver, Neon Aurora, Deep Ocean, Forest Green, Sunset Orange, Sakura Rose, Cyberpunk Neon (with Auto Day/Night switching)
 - **Custom Wallpaper Canvas** — Upload up to 15 images with opacity control and slideshow mode
 
 - **Multi-in-One Search** — Google, Bing, default browser search, and custom search engines
-- **Folder Management** — Create, delete, and drag-and-drop folders across the sidebar tree and card grid
+- **In-Place Folder Management** — Built-in *Back to Parent* and *New Folder* cards at every folder level, with seamless in-place drag-and-drop navigation across the sidebar tree and card grid
 - **Multilingual** — 30 interface languages, including English, Simplified Chinese, Traditional Chinese, Japanese, Korean, Spanish, French, and German
 - **Privacy-first local storage** — Bookmark organization and preferences stay in the browser; see [Privacy](#-privacy) for external-resource details
 

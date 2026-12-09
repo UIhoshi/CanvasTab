@@ -29,7 +29,7 @@
         <div class="loading-placeholder">加载文件夹中...</div>
       </nav>
       <div class="sidebar-footer">
-        <span class="version-tag">v2.3.1 | 幻灯壁纸版</span>
+        <span class="version-tag">v2.4.0 | 幻灯壁纸版</span>
       </div>
     </aside>
 
@@ -303,19 +303,153 @@
         <svg style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
         <span id="ctx-txt-delete">删除此文件夹</span>
       </div>
+      <div class="context-menu-item" id="ctx-visual-edit" style="display: none;">
+        <svg style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        <span id="ctx-txt-visual-edit">编辑名称与链接</span>
+      </div>
+      <div class="context-menu-item" id="ctx-visual-move" style="display: none;">
+        <svg style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/><polyline points="12 11 16 14 12 17"/><line x1="8" y1="14" x2="16" y2="14"/></svg>
+        <span id="ctx-txt-visual-move">移动到…</span>
+      </div>
+      <div class="context-menu-item" id="ctx-visual-copy" style="display: none;">
+        <svg style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span id="ctx-txt-visual-copy">复制链接</span>
+      </div>
+      <div class="context-menu-item" id="ctx-visual-open" style="display: none;">
+        <svg style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        <span id="ctx-txt-visual-open">在新标签页打开</span>
+      </div>
+      <div class="context-menu-divider" id="ctx-visual-divider-1" style="display: none;"></div>
       <div class="context-menu-item" id="ctx-visual-select" style="display: none;">
         <svg style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        <span id="ctx-txt-visual-select">加入批量删除</span>
+        <span id="ctx-txt-visual-select">加入批量选择</span>
       </div>
       <div class="context-menu-item danger" id="ctx-visual-delete-selected" style="display: none;">
         <svg style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2 2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
         <span id="ctx-txt-visual-delete-selected">删除已选</span>
       </div>
+      <div class="context-menu-divider" id="ctx-visual-divider-2" style="display: none;"></div>
       <div class="context-menu-item danger" id="ctx-visual-delete" style="display: none;">
         <svg style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2 2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
         <span id="ctx-txt-visual-delete">删除</span>
       </div>
     </div>
+
+    <!-- 移动到文件夹 Dialog -->
+    <dialog id="move-items-dialog" class="canvastab-dialog" closedby="any" aria-labelledby="move-dialog-title">
+      <div class="canvastab-dialog-header">
+        <h3 id="move-dialog-title">移动到文件夹</h3>
+        <button type="button" class="modal-close canvastab-dialog-close" data-dialog-close aria-label="关闭">&times;</button>
+      </div>
+      <p class="canvastab-dialog-desc" id="move-dialog-summary"></p>
+      <input type="search" id="move-folder-search" class="canvastab-dialog-input" placeholder="筛选目标文件夹..." autocomplete="off">
+      <div id="move-folder-list" class="move-folder-list" role="listbox" aria-label="目标文件夹"></div>
+      <div class="canvastab-dialog-footer">
+        <button type="button" class="dialog-btn-secondary" data-dialog-close id="move-dialog-cancel-btn">取消</button>
+        <button type="button" class="dialog-btn-primary" id="move-dialog-confirm-btn" disabled>确认移动</button>
+      </div>
+    </dialog>
+
+    <!-- 批量修改名称 Dialog -->
+    <dialog id="batch-rename-dialog" class="canvastab-dialog" closedby="any" aria-labelledby="batch-rename-dialog-title">
+      <div class="canvastab-dialog-header">
+        <h3 id="batch-rename-dialog-title">批量修改名称</h3>
+        <button type="button" class="modal-close canvastab-dialog-close" data-dialog-close aria-label="关闭">&times;</button>
+      </div>
+
+      <div id="batch-rename-warning-panel" class="batch-rename-warning-panel">
+        <div class="batch-rename-warning-box" role="note">
+          <svg class="batch-rename-warning-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <div>
+            <strong id="batch-rename-warning-heading">操作提醒</strong>
+            <p id="batch-rename-warning-text">批量修改只会修改书签或文件夹的名称，不会修改链接本身（避免导致链接不可用），并按原有前后顺序自动编号排序。</p>
+          </div>
+        </div>
+        <fieldset class="batch-rename-radio-group">
+          <legend id="batch-rename-remind-legend">提醒设置</legend>
+          <label class="batch-rename-radio-option">
+            <input type="radio" name="batch-rename-remind-pref" value="always" checked>
+            <span id="batch-rename-opt-always">每次提醒</span>
+          </label>
+          <label class="batch-rename-radio-option">
+            <input type="radio" name="batch-rename-remind-pref" value="once">
+            <span id="batch-rename-opt-once">仅提醒这次（以后不再提醒）</span>
+          </label>
+        </fieldset>
+        <div class="canvastab-dialog-footer">
+          <button type="button" class="dialog-btn-secondary" data-dialog-close id="batch-rename-warn-cancel-btn">取消</button>
+          <button type="button" class="dialog-btn-primary" id="batch-rename-ack-btn">我已知晓，继续</button>
+        </div>
+      </div>
+
+      <form id="batch-rename-form-panel" class="batch-rename-form-panel" novalidate hidden>
+        <div class="batch-rename-notice-strip">
+          <span id="batch-rename-strip-text">仅修改名称，保留原链接不变，按原前后顺序编号</span>
+          <button type="button" class="batch-rename-reset-remind" id="batch-rename-reset-remind-btn" hidden>恢复每次提醒</button>
+        </div>
+        <div class="dialog-field">
+          <label for="batch-rename-prefix" id="batch-rename-prefix-label">统一名称前缀</label>
+          <input type="text" id="batch-rename-prefix" class="canvastab-dialog-input" required autocomplete="off" data-error="batch-rename-prefix-error" placeholder="例如：常用工具">
+          <div id="batch-rename-prefix-error" class="field-error-msg" hidden>请输入名称前缀</div>
+        </div>
+        <div class="batch-rename-options-row">
+          <div class="dialog-field">
+            <label for="batch-rename-separator" id="batch-rename-sep-label">连接符</label>
+            <select id="batch-rename-separator" class="canvastab-dialog-select">
+              <option value=" ">空格 (Name 1)</option>
+              <option value="-">短横 (Name-1)</option>
+              <option value="_">下划线 (Name_1)</option>
+              <option value=" #">井号 (Name #1)</option>
+            </select>
+          </div>
+          <div class="dialog-field">
+            <label for="batch-rename-start" id="batch-rename-start-label">起始序号</label>
+            <input type="number" id="batch-rename-start" class="canvastab-dialog-input" value="1" min="0" max="9999">
+          </div>
+          <label class="batch-rename-pad-toggle">
+            <input type="checkbox" id="batch-rename-pad">
+            <span id="batch-rename-pad-label">补零 (01)</span>
+          </label>
+        </div>
+        <div class="batch-rename-preview-wrap">
+          <div class="batch-rename-preview-title" id="batch-rename-preview-title">排序预览（按原前后顺序）</div>
+          <ol id="batch-rename-preview-list" class="batch-rename-preview-list"></ol>
+        </div>
+        <div class="canvastab-dialog-footer">
+          <button type="button" class="dialog-btn-secondary" data-dialog-close id="batch-rename-form-cancel-btn">取消</button>
+          <button type="submit" class="dialog-btn-primary" id="batch-rename-submit-btn">确认批量改名</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- 新建文件夹（支持拖入自动移入）Dialog -->
+    <dialog id="create-folder-dialog" class="canvastab-dialog" closedby="any" aria-labelledby="create-folder-dialog-title">
+      <div class="canvastab-dialog-header">
+        <h3 id="create-folder-dialog-title">新建文件夹</h3>
+        <button type="button" class="modal-close canvastab-dialog-close" data-dialog-close aria-label="关闭">&times;</button>
+      </div>
+      <p class="canvastab-dialog-desc" id="create-folder-dialog-desc"></p>
+      <form id="create-folder-form" novalidate>
+        <div class="dialog-field">
+          <label for="create-folder-name-input" id="create-folder-name-label">文件夹名称</label>
+          <input type="text" id="create-folder-name-input" class="canvastab-dialog-input" required autocomplete="off" data-error="create-folder-name-error" placeholder="例如：常用工具">
+          <div id="create-folder-name-error" class="field-error-msg" hidden>请输入文件夹名称</div>
+        </div>
+        <div class="canvastab-dialog-footer">
+          <button type="button" class="dialog-btn-secondary" data-dialog-close id="create-folder-cancel-btn">取消</button>
+          <button type="submit" class="dialog-btn-primary" id="create-folder-submit-btn">创建并移入</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- 底部非阻塞提示 Toast 与无障碍播报区 -->
+    <div class="toast-region" id="toast-region" role="region" aria-label="通知">
+      <div id="canvastab-toast" class="canvastab-toast" popover="manual">
+        <span id="canvastab-toast-text" class="canvastab-toast-text"></span>
+        <button type="button" id="canvastab-toast-close" class="canvastab-toast-close" popovertarget="canvastab-toast" popovertargetaction="hide" aria-label="关闭通知">&times;</button>
+      </div>
+    </div>
+    <div id="sr-live-announcer" class="visually-hidden" aria-live="polite"></div>
 
     <script src="dashboard.js"></script>
   </body>

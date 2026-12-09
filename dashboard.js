@@ -50,7 +50,7 @@ const i18n = {
     "viewIcon": "📱 Icon",
     "searchPlaceholder": "Search bookmarks, links or folders...",
     "loadingFolders": "Loading folders...",
-    "versionTag": "v2.3.1 | Wallpaper Slideshow",
+    "versionTag": "v2.4.0 | Wallpaper Slideshow",
     "allBookmarks": "All Bookmarks",
     "folderStatsAll": "Total of {count} bookmark links collected",
     "folderStatsFolder": "Contains {folders} folders, {links} links",
@@ -118,7 +118,7 @@ const i18n = {
     "viewIcon": "📱 图标",
     "searchPlaceholder": "搜索书签、链接或关键词...",
     "loadingFolders": "加载文件夹中...",
-    "versionTag": "v2.3.1 | 幻灯壁纸版",
+    "versionTag": "v2.4.0 | 幻灯壁纸版",
     "allBookmarks": "所有书签",
     "folderStatsAll": "共收录了 {count} 个网页链接",
     "folderStatsFolder": "包含 {folders} 个子目录，{links} 个网页链接",
@@ -186,7 +186,7 @@ const i18n = {
     "viewIcon": "📱 圖標",
     "searchPlaceholder": "搜尋書籤、連結或關鍵詞...",
     "loadingFolders": "載入資料夾中...",
-    "versionTag": "v2.3.1 | 幻燈壁紙版",
+    "versionTag": "v2.4.0 | 幻燈壁紙版",
     "allBookmarks": "所有書籤",
     "folderStatsAll": "共收錄了 {count} 個網頁連結",
     "folderStatsFolder": "包含 {folders} 個子目錄，{links} 個網頁連結",
@@ -254,7 +254,7 @@ const i18n = {
     "viewIcon": "📱 Iconos",
     "searchPlaceholder": "Buscar marcadores, enlaces o carpetas...",
     "loadingFolders": "Cargando carpetas...",
-    "versionTag": "v2.3.1 | Presentación de fondo",
+    "versionTag": "v2.4.0 | Presentación de fondo",
     "allBookmarks": "Todos los marcadores",
     "folderStatsAll": "Total de {count} enlaces recopilados",
     "folderStatsFolder": "Contiene {folders} carpetas, {links} enlaces",
@@ -322,7 +322,7 @@ const i18n = {
     "viewIcon": "📱 アイコン",
     "searchPlaceholder": "ブックマーク、リンク、フォルダを検索...",
     "loadingFolders": "フォルダを読み込み中...",
-    "versionTag": "v2.3.1 | スライドショー背景",
+    "versionTag": "v2.4.0 | スライドショー背景",
     "allBookmarks": "すべてのブックマーク",
     "folderStatsAll": "合計 {count} 個のリンクが登録されています",
     "folderStatsFolder": "内訳: {folders} フォルダ、{links} リンク",
@@ -390,7 +390,7 @@ const i18n = {
     "viewIcon": "📱 아이콘",
     "searchPlaceholder": "북마크, 링크 또는 폴더 검색...",
     "loadingFolders": "폴더 로드 중...",
-    "versionTag": "v2.3.1 | 슬라이드쇼 배경",
+    "versionTag": "v2.4.0 | 슬라이드쇼 배경",
     "allBookmarks": "모든 북마크",
     "folderStatsAll": "총 {count}개의 북마크 링크 수집됨",
     "folderStatsFolder": "{folders}개 폴더, {links}개 링크 포함",
@@ -458,7 +458,7 @@ const i18n = {
     "viewIcon": "📱 Icônes",
     "searchPlaceholder": "Rechercher des favoris, liens ou dossiers...",
     "loadingFolders": "Chargement des dossiers...",
-    "versionTag": "v2.3.1 | Diaporama",
+    "versionTag": "v2.4.0 | Diaporama",
     "allBookmarks": "Tous les signets",
     "folderStatsAll": "Total de {count} liens collectés",
     "folderStatsFolder": "Contient {folders} dossiers, {links} liens",
@@ -526,7 +526,7 @@ const i18n = {
     "viewIcon": "📱 Symbole",
     "searchPlaceholder": "Lesezeichen, Links oder Ordner suchen...",
     "loadingFolders": "Ordner werden geladen...",
-    "versionTag": "v2.3.1 | Hintergrund-Diashow",
+    "versionTag": "v2.4.0 | Hintergrund-Diashow",
     "allBookmarks": "Alle Lesezeichen",
     "folderStatsAll": "Insgesamt {count} Links gesammelt",
     "folderStatsFolder": "Enthält {folders} Ordner, {links} Links",
@@ -594,7 +594,7 @@ const i18n = {
     "viewIcon": "📱 Icone",
     "searchPlaceholder": "Cerca segnalibri, link o cartelle...",
     "loadingFolders": "Caricamento cartelle...",
-    "versionTag": "v2.3.1 | Presentazione sfondo",
+    "versionTag": "v2.4.0 | Presentazione sfondo",
     "allBookmarks": "Tutti i segnalibri",
     "folderStatsAll": "Totale di {count} collegamenti raccolti",
     "folderStatsFolder": "Contiene {folders} cartelle, {links} link",
@@ -662,7 +662,7 @@ const i18n = {
     "viewIcon": "📱 Значки",
     "searchPlaceholder": "Поиск закладок, ссылок или папок...",
     "loadingFolders": "Загрузка папок...",
-    "versionTag": "v2.3.1 | Слайд-шоу обоев",
+    "versionTag": "v2.4.0 | Слайд-шоу обоев",
     "allBookmarks": "Все закладки",
     "folderStatsAll": "Всего собрано {count} ссылок",
     "folderStatsFolder": "Содержит {folders} папок, {links} ссылок",
@@ -730,7 +730,7 @@ const i18n = {
     "viewIcon": "📱 Ícones",
     "searchPlaceholder": "Pesquisar favoritos, links ou pastas...",
     "loadingFolders": "Carregando pastas...",
-    "versionTag": "v2.3.1 | Slideshow de fundo",
+    "versionTag": "v2.4.0 | Slideshow de fundo",
     "allBookmarks": "Todos os favoritos",
     "folderStatsAll": "Total de {count} links coletados",
     "folderStatsFolder": "Contém {folders} pastas, {links} links",
@@ -798,7 +798,7 @@ const i18n = {
     "viewIcon": "📱 Pictogrammen",
     "searchPlaceholder": "Zoek bladwijzers, links of mappen...",
     "loadingFolders": "Mappen laden...",
-    "versionTag": "v2.3.1 | Diavoorstelling achtergrond",
+    "versionTag": "v2.4.0 | Diavoorstelling achtergrond",
     "allBookmarks": "Alle bladwijzers",
     "folderStatsAll": "Totaal {count} links verzameld",
     "folderStatsFolder": "Bevat {folders} mappen, {links} links",
@@ -866,7 +866,7 @@ const i18n = {
     "viewIcon": "📱 Ikony",
     "searchPlaceholder": "Szukaj zakładek, linków lub folderów...",
     "loadingFolders": "Ładowanie folderów...",
-    "versionTag": "v2.3.1 | Pokaz slajdów tapet",
+    "versionTag": "v2.4.0 | Pokaz slajdów tapet",
     "allBookmarks": "Wszystkie zakładki",
     "folderStatsAll": "Łącznie zebrano {count} linków",
     "folderStatsFolder": "Zawiera {folders} folderów, {links} linków",
@@ -934,7 +934,7 @@ const i18n = {
     "viewIcon": "📱 Simge",
     "searchPlaceholder": "Yer imlerini, bağlantıları veya klasörleri ara...",
     "loadingFolders": "Klasörler yükleniyor...",
-    "versionTag": "v2.3.1 | Duvar Kağıdı Slayt Gösterisi",
+    "versionTag": "v2.4.0 | Duvar Kağıdı Slayt Gösterisi",
     "allBookmarks": "Tüm Yer İmleri",
     "folderStatsAll": "Toplam {count} bağlantı toplandı",
     "folderStatsFolder": "{folders} klasör, {links} bağlantı içeriyor",
@@ -1002,7 +1002,7 @@ const i18n = {
     "viewIcon": "📱 أيقونات",
     "searchPlaceholder": "البحث عن الإشارات المرجعية، الروابط أو المجلدات...",
     "loadingFolders": "جاري تحميل المجلدات...",
-    "versionTag": "v2.3.1 | عرض خلفيات متسلسل",
+    "versionTag": "v2.4.0 | عرض خلفيات متسلسل",
     "allBookmarks": "جميع الإشارات المرجعية",
     "folderStatsAll": "تم جمع إجمالي {count} من الروابط",
     "folderStatsFolder": "يحتوي على {folders} مجلدات، {links} روابط",
@@ -1070,7 +1070,7 @@ const i18n = {
     "viewIcon": "📱 चिह्न",
     "searchPlaceholder": "बुकमार्क, लिंक या फ़ोल्डर खोजें...",
     "loadingFolders": "फ़ोल्डर लोड हो रहे हैं...",
-    "versionTag": "v2.3.1 | वॉलपेपर स्लाइड शो",
+    "versionTag": "v2.4.0 | वॉलपेपर स्लाइड शो",
     "allBookmarks": "सभी बुकमार्क",
     "folderStatsAll": "कुल {count} लिंक एकत्रित किए गए",
     "folderStatsFolder": "इसमें {folders} फ़ोल्डर, {links} लिंक शामिल हैं",
@@ -1138,7 +1138,7 @@ const i18n = {
     "viewIcon": "📱 ไอคอน",
     "searchPlaceholder": "ค้นหาบุ๊กมาร์ก ลิงก์ หรือโฟลเดอร์...",
     "loadingFolders": "กำลังโหลดโฟลเดอร์...",
-    "versionTag": "v2.3.1 | สไลด์โชว์พื้นหลัง",
+    "versionTag": "v2.4.0 | สไลด์โชว์พื้นหลัง",
     "allBookmarks": "บุ๊กมาร์กทั้งหมด",
     "folderStatsAll": "รวบรวมลิงก์ทั้งหมด {count} รายการ",
     "folderStatsFolder": "มี {folders} โฟลเดอร์, {links} ลิงก์",
@@ -1206,7 +1206,7 @@ const i18n = {
     "viewIcon": "📱 Biểu tượng",
     "searchPlaceholder": "Tìm kiếm dấu trang, liên kết hoặc thư mục...",
     "loadingFolders": "Đang tải thư mục...",
-    "versionTag": "v2.3.1 | Trình chiếu hình nền",
+    "versionTag": "v2.4.0 | Trình chiếu hình nền",
     "allBookmarks": "Tất cả dấu trang",
     "folderStatsAll": "Tổng cộng thu thập {count} liên kết",
     "folderStatsFolder": "Chứa {folders} thư mục, {links} liên kết",
@@ -1274,7 +1274,7 @@ const i18n = {
     "viewIcon": "📱 Ikon",
     "searchPlaceholder": "Cari markah, tautan, atau folder...",
     "loadingFolders": "Memuat folder...",
-    "versionTag": "v2.3.1 | Slideshow Latar Belakang",
+    "versionTag": "v2.4.0 | Slideshow Latar Belakang",
     "allBookmarks": "Semua Markah",
     "folderStatsAll": "Total {count} tautan terkumpul",
     "folderStatsFolder": "Berisi {folders} folder, {links} tautan",
@@ -1342,7 +1342,7 @@ const i18n = {
     "viewIcon": "📱 Ikon",
     "searchPlaceholder": "Cari penanda buku, pautan, atau folder...",
     "loadingFolders": "Memuatkan folder...",
-    "versionTag": "v2.3.1 | Tayangan Slaid Latar Belakang",
+    "versionTag": "v2.4.0 | Tayangan Slaid Latar Belakang",
     "allBookmarks": "Semua Penanda Buku",
     "folderStatsAll": "Jumlah {count} pautan dikumpulkan",
     "folderStatsFolder": "Mengandungi {folders} folder, {links} pautan",
@@ -1410,7 +1410,7 @@ const i18n = {
     "viewIcon": "📱 Ikoner",
     "searchPlaceholder": "Sök efter bokmärken, länkar eller mappar...",
     "loadingFolders": "Laddar mappar...",
-    "versionTag": "v2.3.1 | Bakgrundsbilder bildspel",
+    "versionTag": "v2.4.0 | Bakgrundsbilder bildspel",
     "allBookmarks": "Alla bokmärken",
     "folderStatsAll": "Totalt {count} bokmärkeslänkar samlade",
     "folderStatsFolder": "Innehåller {folders} mappar, {links} länkar",
@@ -1478,7 +1478,7 @@ const i18n = {
     "viewIcon": "📱 Ikoner",
     "searchPlaceholder": "Søk etter bokmerker, lenker eller mapper...",
     "loadingFolders": "Laster mapper...",
-    "versionTag": "v2.3.1 | Bakgrunnsbilde lysbildefremvisning",
+    "versionTag": "v2.4.0 | Bakgrunnsbilde lysbildefremvisning",
     "allBookmarks": "Alle bokmerker",
     "folderStatsAll": "Totalt {count} bokmerkelenker samlet",
     "folderStatsFolder": "Innehåller {folders} mapper, {links} lenker",
@@ -1546,7 +1546,7 @@ const i18n = {
     "viewIcon": "📱 Ikoner",
     "searchPlaceholder": "Søg i bogmærker, links eller mapper...",
     "loadingFolders": "Indlæser mapper...",
-    "versionTag": "v2.3.1 | Baggrunds-diasshow",
+    "versionTag": "v2.4.0 | Baggrunds-diasshow",
     "allBookmarks": "Alle bogmærker",
     "folderStatsAll": "I alt {count} bogmærkelinks indsamlet",
     "folderStatsFolder": "Indeholder {folders} mapper, {links} links",
@@ -1614,7 +1614,7 @@ const i18n = {
     "viewIcon": "📱 Kuvakkeet",
     "searchPlaceholder": "Etsi kirjanmerkkejä, linkkejä tai kansioita...",
     "loadingFolders": "Ladataan kansioita...",
-    "versionTag": "v2.3.1 | Taustakuvan diaesitys",
+    "versionTag": "v2.4.0 | Taustakuvan diaesitys",
     "allBookmarks": "Kaikki kirjanmerkit",
     "folderStatsAll": "Yhteensä {count} kirjanmerkkilinkkiä kerätty",
     "folderStatsFolder": "Sisältää {folders} kansiota, {links} linkkiä",
@@ -1682,7 +1682,7 @@ const i18n = {
     "viewIcon": "📱 Ikony",
     "searchPlaceholder": "Hledat záložky, odkazy nebo složky...",
     "loadingFolders": "Načítání složek...",
-    "versionTag": "v2.3.1 | Prezentace tapet",
+    "versionTag": "v2.4.0 | Prezentace tapet",
     "allBookmarks": "Všechny záložky",
     "folderStatsAll": "Celkem shromážděno {count} odkazů záložek",
     "folderStatsFolder": "Obsahuje {folders} složek, {links} odkazů",
@@ -1750,7 +1750,7 @@ const i18n = {
     "viewIcon": "📱 Εικονίδια",
     "searchPlaceholder": "Αναζήτηση σελιδοδεικτών, συνδέσμων ή φακέλων...",
     "loadingFolders": "Φόρτωση φακέλων...",
-    "versionTag": "v2.3.1 | Παρουσίαση φόντου",
+    "versionTag": "v2.4.0 | Παρουσίαση φόντου",
     "allBookmarks": "Όλοι οι σελιδοδείκτες",
     "folderStatsAll": "Συνολικά συλλέχθηκαν {count} σύνδεσμοι σελιδοδεικτών",
     "folderStatsFolder": "Περιέχει {folders} φακέλους, {links} συνδέσμους",
@@ -1818,7 +1818,7 @@ const i18n = {
     "viewIcon": "📱 סמלים",
     "searchPlaceholder": "חיפוש סימניות, קישורים או תיקיות...",
     "loadingFolders": "טוען תיקיות...",
-    "versionTag": "v2.3.1 | מצגת רקעים",
+    "versionTag": "v2.4.0 | מצגת רקעים",
     "allBookmarks": "כל הסימניות",
     "folderStatsAll": "סך הכל נאספו {count} קישורי סימניות",
     "folderStatsFolder": "מכיל {folders} תיקיות, {links} קישורים",
@@ -1886,7 +1886,7 @@ const i18n = {
     "viewIcon": "📱 Ikonok",
     "searchPlaceholder": "Könyvjelzők, linkek vagy mappák keresése...",
     "loadingFolders": "Mappák betöltése...",
-    "versionTag": "v2.3.1 | Háttérkép diavetítés",
+    "versionTag": "v2.4.0 | Háttérkép diavetítés",
     "allBookmarks": "Összes könyvjelző",
     "folderStatsAll": "Összesen {count} könyvjelző link összegyűjtve",
     "folderStatsFolder": "{folders} mappát, {links} linket tartalmaz",
@@ -1954,7 +1954,7 @@ const i18n = {
     "viewIcon": "📱 Pictograme",
     "searchPlaceholder": "Caută semne de carte, linkuri sau dosare...",
     "loadingFolders": "Se încarcă dosarele...",
-    "versionTag": "v2.3.1 | Prezentare imagini de fundal",
+    "versionTag": "v2.4.0 | Prezentare imagini de fundal",
     "allBookmarks": "Toate semnele de carte",
     "folderStatsAll": "Total de {count} linkuri colectate",
     "folderStatsFolder": "Conține {folders} dosare, {links} linkuri",
@@ -2022,7 +2022,7 @@ const i18n = {
     "viewIcon": "📱 Значки",
     "searchPlaceholder": "Пошук закладок, посилань або папок...",
     "loadingFolders": "Завантаження папок...",
-    "versionTag": "v2.3.1 | Слайд-шоу шпалер",
+    "versionTag": "v2.4.0 | Слайд-шоу шпалер",
     "allBookmarks": "Усі закладки",
     "folderStatsAll": "Всього зібрано {count} посилань",
     "folderStatsFolder": "Містить {folders} папок, {links} посилань",
@@ -2276,11 +2276,28 @@ let customEngines = [];
 // 弹窗状态管理
 let modalRootFolderId = null;
 let modalActiveFolderId = null;
+let visualActiveFolderId = null;
 let contextMenuFolderId = null;
 let visualContextTarget = null;
 const selectedVisualItemKeys = new Set();
 let bookmarkMutationInProgress = false;
 let isBatchSelectionMode = false;
+const BATCH_RENAME_WARN_SUPPRESS_KEY = 'batchRenameWarnSuppress';
+let batchRenameWarnSuppress = localStorage.getItem(BATCH_RENAME_WARN_SUPPRESS_KEY) === 'true';
+let activeInlineEdit = null;
+let currentRenderedOrder = [];
+let longPressState = null;
+let completedLongPressCard = null;
+let longPressGlobalListenersBound = false;
+let suppressCardClickUntil = 0;
+let moveDialogTargets = [];
+let moveDialogSelectedFolderId = null;
+let batchRenameTargets = [];
+let toastHideTimer = null;
+let enhancedDialogsInitialized = false;
+let activeDragPayload = null;
+let backCardSpringTimer = null;
+let pendingCreateFolderContext = null;
 
 // 拖拽悬停触发弹窗/导航的定时器 (Spring-loaded Folders)
 let dragHoverTimer = null;
@@ -2316,10 +2333,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 尝试从 chrome.storage.local 恢复关键状态
   if (typeof chrome !== 'undefined' && chrome.storage && chrome.storage.local) {
-    chrome.storage.local.get(['isHomepageSet', 'isNewtabDisabled', 'onboarding_completed'], (data) => {
+    chrome.storage.local.get(['isHomepageSet', 'isNewtabDisabled', 'onboarding_completed', BATCH_RENAME_WARN_SUPPRESS_KEY], (data) => {
       if (data.isHomepageSet !== undefined) localStorage.setItem('isHomepageSet', String(data.isHomepageSet));
       if (data.isNewtabDisabled !== undefined) localStorage.setItem('isNewtabDisabled', String(data.isNewtabDisabled));
       if (data.onboarding_completed !== undefined) localStorage.setItem('onboarding_completed', String(data.onboarding_completed));
+      if (data[BATCH_RENAME_WARN_SUPPRESS_KEY] !== undefined) {
+        const suppressed = String(data[BATCH_RENAME_WARN_SUPPRESS_KEY]) === 'true';
+        batchRenameWarnSuppress = suppressed;
+        localStorage.setItem(BATCH_RENAME_WARN_SUPPRESS_KEY, String(suppressed));
+      }
       restoreAndInit();
     });
   } else {
@@ -2730,6 +2752,7 @@ function loadSavedSettings() {
   applyBackgroundSettings();
   // setupEventListeners runs before this persisted-state restore. Re-sync so the
   // first time the drawer is opened it reflects the actual saved modes.
+  /* removed duplicate dialog init */
   syncDrawerControls();
 }
 
@@ -2959,6 +2982,7 @@ function buildFolderTreeNode(folder) {
     itemEl.draggable = true;
     itemEl.addEventListener('dragstart', (e) => {
       e.stopPropagation();
+      captureDragPayload('folder', folder.id);
       e.dataTransfer.setData('folderId', folder.id);
       itemEl.classList.add('dragging');
     });
@@ -2975,7 +2999,8 @@ function buildFolderTreeNode(folder) {
     // 排除点击动作按钮
     if (e.target.closest('.sidebar-action-btn')) return;
     
-    closeFolderModal();
+    visualActiveFolderId = null;
+  closeFolderModal();
     setMainMode('manage');
     selectFolder(folder.id, true);
 
@@ -3006,6 +3031,7 @@ function buildFolderTreeNode(folder) {
         clearTimeout(dragHoverTimer);
         currentHoveredFolderId = folder.id;
         dragHoverTimer = setTimeout(() => {
+          currentHoveredFolderId = null;
           setMainMode('manage');
           selectFolder(folder.id);
         }, 800);
@@ -3026,6 +3052,12 @@ function buildFolderTreeNode(folder) {
       clearTimeout(dragHoverTimer);
       currentHoveredFolderId = null;
 
+      const droppedTargets = resolveDroppedTargets(e.dataTransfer);
+      activeDragPayload = null;
+      if (droppedTargets.length) {
+        moveMultipleItems(droppedTargets, folder.id);
+        return;
+      }
       const bookmarkId = e.dataTransfer.getData('bookmarkId');
       const draggedFolderId = e.dataTransfer.getData('folderId');
       if (bookmarkId && bookmarkId !== folder.id) {
@@ -3094,6 +3126,7 @@ function setMainMode(mode) {
     return;
   }
   clearBatchSelectionForNavigation();
+  visualActiveFolderId = null;
   currentMode = mode;
   localStorage.setItem('mainMode', mode);
 
@@ -3122,14 +3155,37 @@ function setMainMode(mode) {
 
 function refreshMainView(preserveBatchSelection = false) {
   if (currentMode === 'visual') {
-    loadVisualRootLayer();
+    if (visualActiveFolderId) {
+      openVisualFolderInPlace(visualActiveFolderId, preserveBatchSelection);
+    } else {
+      loadVisualRootLayer();
+    }
   } else {
     selectFolder(activeFolderId || '1', false, preserveBatchSelection);
   }
 }
 
+function openVisualFolderInPlace(folderId, preserveBatchSelection = false) {
+  if (!preserveBatchSelection) clearBatchSelectionForNavigation();
+  visualActiveFolderId = folderId;
+
+  const statsEl = document.getElementById('folder-stats');
+  if (statsEl) {
+    const foldersCount = isOtherBookmarksFolder(folderId) ? 0 : (foldersCache[folderId] || []).length;
+    const linksCount = getDisplayBookmarksForFolder(folderId).length;
+    statsEl.textContent = i18n[currentLang].folderStatsFolder
+      .replace('{folders}', foldersCount)
+      .replace('{links}', linksCount);
+  }
+
+  const displaySubFolders = isOtherBookmarksFolder(folderId) ? [] : (foldersCache[folderId] || []);
+  renderItems(displaySubFolders, getDisplayBookmarksForFolder(folderId), 'cards-grid');
+  updateBackFolderButtons();
+}
+
 // 渲染无界视觉首层
 function loadVisualRootLayer() {
+  visualActiveFolderId = null;
   closeFolderModal();
 
   // 动态获取所有的根级目录（避免不同账户或浏览器下的根级目录 ID 不为 '1', '2', '3'）
@@ -3324,6 +3380,12 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
     (targetContainerId === 'cards-grid' || targetContainerId === 'modal-cards-grid');
   const isBatchManagementSurface = targetContainerId === 'cards-grid' ||
     (currentMode === 'visual' && targetContainerId === 'modal-cards-grid');
+  if (isBatchManagementSurface) {
+    currentRenderedOrder = [
+      ...subFolders.filter(folder => !isSystemFolderNode(folder)).map(folder => ({ type: 'folder', id: folder.id })),
+      ...bookmarks.map(bookmark => ({ type: 'bookmark', id: bookmark.id }))
+    ];
+  }
   renderBatchModeToolbar(grid, targetContainerId, isBatchManagementSurface);
 
   if (isSearching && subFolders.length === 0 && bookmarks.length === 0) {
@@ -3336,10 +3398,21 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
     return;
   }
 
+  const isVisualInPlaceFolder = !isSearching &&
+    targetContainerId === 'cards-grid' &&
+    currentMode === 'visual' &&
+    Boolean(visualActiveFolderId);
+  const isManageSubfolder = !isSearching &&
+    targetContainerId === 'cards-grid' &&
+    currentMode === 'manage' &&
+    activeFolderId &&
+    !['1', '2', '3', 'root', '0'].includes(activeFolderId) &&
+    Boolean(getFolderById(activeFolderId)?.parentId);
   const showVisualBackCard = !isSearching &&
+    (isVisualInPlaceFolder || isManageSubfolder || (
     targetContainerId === 'modal-cards-grid' &&
     currentMode === 'visual' &&
-    modalActiveFolderId;
+    Boolean(modalActiveFolderId)));
   const animationOffset = isSearching ? 0 : (showVisualBackCard ? 2 : 1);
 
   // Every visual-folder level keeps navigation in its card grid: put it before creation.
@@ -3353,12 +3426,28 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
       <div class="new-folder-card-label">${i18n[currentLang].tooltipBack}</div>
     `;
     backFolderCard.addEventListener('click', () => {
+      if (targetContainerId !== 'modal-cards-grid') {
+        if (currentMode === 'visual' && visualActiveFolderId) {
+          const currentFolder = getFolderById(visualActiveFolderId);
+          const parentId = currentFolder?.parentId;
+          if (!parentId || ['0', '1', '2', '3', 'root'].includes(parentId)) {
+            loadVisualRootLayer();
+          } else {
+            openVisualFolderInPlace(parentId);
+          }
+          return;
+        }
+        const currentFolder = getFolderById(activeFolderId);
+        if (currentFolder?.parentId) selectFolder(currentFolder.parentId);
+        return;
+      }
       if (modalActiveFolderId === modalRootFolderId) {
-        closeFolderModal();
+        return; // Handled by unified Escape handler above
       } else {
         handleModalBack();
       }
     });
+    attachBackCardDragAndDrop(backFolderCard, targetContainerId);
     grid.appendChild(backFolderCard);
   }
 
@@ -3375,6 +3464,9 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
       let parentId = '1';
       if (targetContainerId === 'modal-cards-grid') {
         parentId = modalActiveFolderId || '1';
+      } else if (currentMode === 'visual' && visualActiveFolderId) {
+        handleCreateSubfolder(visualActiveFolderId);
+        return;
       } else if (currentMode === 'manage') {
         parentId = activeFolderId || '1';
       } else {
@@ -3395,6 +3487,7 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
       }
     });
     
+    attachNewFolderCardDragAndDrop(newFolderCard, targetContainerId);
     grid.appendChild(newFolderCard);
   }
 
@@ -3402,6 +3495,7 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
   subFolders.forEach((folder, index) => {
     const card = document.createElement('div');
     card.className = 'folder-card';
+    card.dataset.type = 'folder';
     card.dataset.id = folder.id;
     card.style.animationDelay = `${(index + animationOffset) * 20}ms`;
 
@@ -3441,6 +3535,7 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
     card.draggable = true;
     card.addEventListener('dragstart', (e) => {
       e.stopPropagation();
+      captureDragPayload('folder', folder.id);
       e.dataTransfer.setData('folderId', folder.id);
       card.classList.add('dragging');
     });
@@ -3459,10 +3554,12 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
         clearTimeout(dragHoverTimer);
         currentHoveredFolderId = folder.id;
         dragHoverTimer = setTimeout(() => {
+          currentHoveredFolderId = null;
           if (targetContainerId === 'modal-cards-grid') {
-            navigateInsideModal(folder.id, folder.title);
+            navigateInsideModal(folder.id, folder.title, true);
           } else {
-            openFolderModal(folder.id, folder.title);
+            if (currentMode === 'manage') selectFolder(folder.id, false, true);
+            else openVisualFolderInPlace(folder.id, true);
           }
         }, 800);
       }
@@ -3482,6 +3579,12 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
       clearTimeout(dragHoverTimer);
       currentHoveredFolderId = null;
 
+      const droppedTargets = resolveDroppedTargets(e.dataTransfer);
+      activeDragPayload = null;
+      if (droppedTargets.length) {
+        moveMultipleItems(droppedTargets, folder.id);
+        return;
+      }
       const bookmarkId = e.dataTransfer.getData('bookmarkId');
       const draggedFolderId = e.dataTransfer.getData('folderId');
       if (bookmarkId && bookmarkId !== folder.id) {
@@ -3495,7 +3598,12 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
 
     card.addEventListener('click', (e) => {
       // 排除点击动作按钮
-      if (e.target.closest('.card-action-btn, .visual-delete-corner')) return;
+      if (e.target.closest('.card-action-btn, .visual-delete-corner, .inline-edit-form')) return;
+      if (Date.now() < suppressCardClickUntil || card.classList.contains('is-inline-editing')) {
+        e.preventDefault();
+        e.stopPropagation();
+        return;
+      }
 
       e.preventDefault();
       if (isBatchSelectionMode && isBatchManagementSurface && !isSystemFolder) {
@@ -3508,7 +3616,7 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
         if (currentMode === 'manage') {
           selectFolder(folder.id);
         } else {
-          openFolderModal(folder.id, folder.title);
+          openVisualFolderInPlace(folder.id);
         }
       }
     });
@@ -3524,21 +3632,25 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
         event.stopPropagation();
         handleDeleteVisualFolder(folder.id);
       });
-      card.addEventListener('contextmenu', event => showVisualContextMenu(event, {
-        type: 'folder', id: folder.id, title: folder.title
-      }));
     } else if (isBatchSelectionMode && isBatchManagementSurface && !isSystemFolder) {
       card.classList.toggle('is-visual-selected', isSelected);
       card.classList.add('visual-management-card');
       card.classList.add('is-batch-selectable');
     }
+    if (isBatchManagementSurface && !isSystemFolder) {
+      attachLongPressToCard(card, 'folder', folder.id);
+      card.addEventListener('contextmenu', event => showVisualContextMenu(event, {
+        type: 'folder', id: folder.id, title: folder.title, cardEl: card
+      }));
+    }
   });
   // 3. 渲染网页书签
   bookmarks.forEach((bookmark, index) => {
-    const isManagedBookmarkSurface = isVisualManagementSurface ||
-      (isBatchSelectionMode && isBatchManagementSurface);
+    const isManagedBookmarkSurface = isBatchManagementSurface;
     const card = document.createElement(isManagedBookmarkSurface ? 'div' : 'a');
     card.className = 'bookmark-card';
+    card.dataset.type = 'bookmark';
+    card.dataset.id = bookmark.id;
     if (!isManagedBookmarkSurface) {
       card.href = bookmark.url;
       card.target = '_blank';
@@ -3548,6 +3660,12 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
 
     card.draggable = true;
     card.addEventListener('dragstart', (e) => {
+      cancelLongPressTimer();
+      if (isBatchSelectionMode && isBatchManagementSurface && selectedVisualItemKeys.has(getVisualItemKey('bookmark', bookmark.id))) {
+        const keys = getNormalizedVisualSelection().map(item => getVisualItemKey(item.type, item.id));
+        if (keys.length) e.dataTransfer.setData('batchKeys', JSON.stringify(keys));
+      }
+      captureDragPayload('bookmark', bookmark.id);
       e.dataTransfer.setData('bookmarkId', bookmark.id);
       card.classList.add('dragging');
       
@@ -3585,8 +3703,15 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
       <div class="card-bottom">${escapeHtml(hostname)}</div>
     `;
 
+    const editBookmarkBtnHtml = isBatchManagementSurface
+      ? `<div class="card-actions" style="position: absolute; top: 12px; right: 12px; display: flex; gap: 6px; opacity: 0; transition: opacity 0.2s ease; z-index: 10;">
+          <button class="card-action-btn edit-card-btn" type="button" title="${currentLang.startsWith('zh') ? '编辑名称与链接' : 'Edit'}" data-id="${bookmark.id}">
+            <svg style="width:13px;height:13px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </button>
+        </div>`
+      : '';
     card.innerHTML = isManagedBookmarkSurface
-      ? `<a class="visual-bookmark-link" href="${escapeHtml(bookmark.url)}" target="_blank" rel="noopener">${bookmarkCardContent}</a><span class="visual-selection-marker ${isSelected ? 'is-selected' : ''}" aria-hidden="true">${SVGS.check}</span>${isVisualManagementSurface ? `<button class="visual-delete-corner" type="button" title="${currentLang.startsWith('zh') ? '删除此链接' : 'Delete link'}" aria-label="${currentLang.startsWith('zh') ? '删除此链接' : 'Delete link'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2 2V6m3 0V4a2 2 0 0 1 2 2v2"/></svg></button>` : ''}`
+      ? `${editBookmarkBtnHtml}<a class="visual-bookmark-link" href="${escapeHtml(bookmark.url)}" target="_blank" rel="noopener">${bookmarkCardContent}</a>${(isVisualManagementSurface || isBatchSelectionMode) ? `<span class="visual-selection-marker ${isSelected ? 'is-selected' : ''}" aria-hidden="true">${SVGS.check}</span>` : ''}${isVisualManagementSurface ? `<button class="visual-delete-corner" type="button" title="${currentLang.startsWith('zh') ? '删除此链接' : 'Delete link'}" aria-label="${currentLang.startsWith('zh') ? '删除此链接' : 'Delete link'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2 2V6m3 0V4a2 2 0 0 1 2 2v2"/></svg></button>` : ''}`
       : bookmarkCardContent;
 
     if (isVisualManagementSurface) {
@@ -3594,6 +3719,11 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
       card.classList.add('visual-management-card');
       card.classList.toggle('is-batch-selectable', isBatchSelectionMode);
       card.querySelector('.visual-bookmark-link').addEventListener('click', event => {
+        if (Date.now() < suppressCardClickUntil || card.classList.contains('is-inline-editing')) {
+          event.preventDefault();
+          event.stopPropagation();
+          return;
+        }
         if (isBatchSelectionMode && isBatchManagementSurface) {
           event.preventDefault();
           toggleVisualItemSelection('bookmark', bookmark.id);
@@ -3606,19 +3736,33 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
         event.stopPropagation();
         handleDeleteBookmark(bookmark.id);
       });
-      card.addEventListener('contextmenu', event => showVisualContextMenu(event, {
-        type: 'bookmark', id: bookmark.id, title: bookmark.title
-      }));
     } else if (isBatchSelectionMode && isBatchManagementSurface) {
       card.classList.toggle('is-visual-selected', isSelected);
       card.classList.add('visual-management-card');
       card.classList.add('is-batch-selectable');
       card.querySelector('.visual-bookmark-link').addEventListener('click', event => {
         event.preventDefault();
+        if (Date.now() < suppressCardClickUntil || card.classList.contains('is-inline-editing')) return;
         toggleVisualItemSelection('bookmark', bookmark.id);
+      });
+    } else if (isBatchManagementSurface) {
+      card.querySelector('.visual-bookmark-link').addEventListener('click', event => {
+        if (Date.now() < suppressCardClickUntil || card.classList.contains('is-inline-editing')) {
+          event.preventDefault();
+          event.stopPropagation();
+          return;
+        }
+        recordRecentVisit(bookmark);
       });
     } else {
       card.addEventListener('click', () => recordRecentVisit(bookmark));
+    }
+
+    if (isBatchManagementSurface) {
+      attachLongPressToCard(card, 'bookmark', bookmark.id);
+      card.addEventListener('contextmenu', event => showVisualContextMenu(event, {
+        type: 'bookmark', id: bookmark.id, title: bookmark.title, url: bookmark.url, cardEl: card
+      }));
     }
 
     grid.appendChild(card);
@@ -3632,7 +3776,12 @@ function moveFolder(draggedFolderId, targetFolderId) {
       loadBookmarksTree();
     });
   } else {
-    alert(`Mock mode: Moved folder ${draggedFolderId} to target ${targetFolderId}`);
+    if (moveMockFolder(draggedFolderId, targetFolderId)) {
+      renderSidebar();
+      refreshVisualManagementSurface();
+      const isZh = currentLang.startsWith('zh');
+      showToast(isZh ? '已移动文件夹' : 'Moved folder');
+    }
   }
 }
 
@@ -3676,6 +3825,7 @@ function getVisualTarget(type, id) {
 function clearBatchSelectionForNavigation() {
   isBatchSelectionMode = false;
   selectedVisualItemKeys.clear();
+  activeInlineEdit = null;
 }
 
 function refreshVisualManagementSurface() {
@@ -3683,7 +3833,8 @@ function refreshVisualManagementSurface() {
   if (modalOverlay?.classList.contains('active') && modalActiveFolderId) {
     loadModalFolderContent(modalActiveFolderId);
   } else if (currentMode === 'visual') {
-    loadVisualRootLayer();
+    if (visualActiveFolderId) openVisualFolderInPlace(visualActiveFolderId, true);
+    else loadVisualRootLayer();
   } else {
     selectFolder(activeFolderId || '1', false, true);
   }
@@ -3719,17 +3870,72 @@ function renderBatchModeToolbar(grid, targetContainerId, isBatchManagementSurfac
   const toolbar = previousToolbar || document.createElement('div');
   toolbar.id = toolbarId;
   toolbar.className = `batch-mode-toolbar ${isBatchSelectionMode ? 'is-active' : ''}`;
-  const selectedCount = getNormalizedVisualSelection().length;
+  const orderedSelected = getOrderedSelectedTargets();
+  const selectedCount = orderedSelected.length;
+  const selectedBookmarksCount = orderedSelected.filter(item => item.type === 'bookmark').length;
+  const allSelected = currentRenderedOrder.length > 0 && currentRenderedOrder.every(item =>
+    selectedVisualItemKeys.has(getVisualItemKey(item.type, item.id))
+  );
   const isZh = currentLang.startsWith('zh');
-  toolbar.innerHTML = isBatchSelectionMode
-    ? `<span>${isZh ? `批量删除已启用：已选 ${selectedCount} 项` : `Batch delete enabled: ${selectedCount} selected`}</span><div><button type="button" data-batch-mode-action="delete" ${selectedCount ? '' : 'disabled'}>${isZh ? '删除已选' : 'Delete selected'}</button><button type="button" data-batch-mode-action="exit">${isZh ? '退出批量' : 'Exit batch'}</button></div>`
-    : `<span>${isZh ? '批量删除模式' : 'Batch delete mode'}</span><button type="button" data-batch-mode-action="enter">${isZh ? '启用批量' : 'Enable batch'}</button>`;
+
+  const segmentedHtml = `
+    <div class="mode-segmented-control" role="group" aria-label="${isZh ? '操作模式切换' : 'Operation mode'}">
+      <button type="button" class="mode-seg-btn ${!isBatchSelectionMode ? 'is-active' : ''}" data-batch-mode-action="browse" aria-pressed="${!isBatchSelectionMode}">
+        ${isZh ? '浏览模式' : 'Browse'}
+      </button>
+      <button type="button" class="mode-seg-btn ${isBatchSelectionMode ? 'is-active' : ''}" data-batch-mode-action="batch" aria-pressed="${isBatchSelectionMode}">
+        ${isZh ? '批量模式' : 'Batch'}
+      </button>
+    </div>
+  `;
+
+  if (isBatchSelectionMode) {
+    toolbar.innerHTML = `
+      ${segmentedHtml}
+      <span class="batch-selection-count">${isZh ? `已选 ${selectedCount} 项` : `${selectedCount} selected`}</span>
+      <span class="mode-bar-divider" aria-hidden="true"></span>
+      <div class="batch-actions-group">
+        <button type="button" class="batch-action-btn" data-batch-mode-action="toggle-all" ${currentRenderedOrder.length ? '' : 'disabled'}>
+          ${allSelected ? (isZh ? '取消全选' : 'Clear all') : (isZh ? '全选' : 'Select all')}
+        </button>
+        <button type="button" class="batch-action-btn" data-batch-mode-action="rename" ${selectedCount ? '' : 'disabled'}>
+          ${isZh ? '批量改名' : 'Batch rename'}
+        </button>
+        <button type="button" class="batch-action-btn" data-batch-mode-action="move" ${selectedCount ? '' : 'disabled'}>
+          ${isZh ? '移动到…' : 'Move to…'}
+        </button>
+        <button type="button" class="batch-action-btn" data-batch-mode-action="open" ${selectedBookmarksCount ? '' : 'disabled'}>
+          ${isZh ? '批量打开' : 'Open links'}
+        </button>
+        <button type="button" class="batch-action-btn is-danger" data-batch-mode-action="delete" ${selectedCount ? '' : 'disabled'}>
+          ${isZh ? '删除已选' : 'Delete'}
+        </button>
+        <button type="button" class="batch-action-btn" data-batch-mode-action="exit">
+          ${isZh ? '退出' : 'Exit'} <kbd class="batch-action-kbd">Esc</kbd>
+        </button>
+      </div>
+    `;
+  } else {
+    toolbar.innerHTML = `
+      ${segmentedHtml}
+      <span class="mode-bar-divider" aria-hidden="true"></span>
+      <span class="mode-bar-hint">${isZh ? '右键编辑 · 拖动整理' : 'Right-click edit · Drag to organize'}</span>
+    `;
+  }
+
   if (!previousToolbar) grid.before(toolbar);
   toolbar.onclick = event => {
     const action = event.target.closest('[data-batch-mode-action]')?.dataset.batchModeAction;
-    if (action === 'enter') enterBatchSelection();
-    if (action === 'exit') exitBatchSelection();
-    if (action === 'delete') handleDeleteSelectedVisualItems();
+    if (!action) return;
+    if (action === 'browse' || action === 'exit') exitBatchSelection();
+    else if (action === 'batch') enterBatchSelection();
+    else if (action === 'toggle-all') toggleSelectAllCurrentItems();
+    else if (action === 'rename') openBatchRenameDialog();
+    else if (action === 'move') {
+      const targets = getOrderedSelectedTargets();
+      if (targets.length) openMoveItemsDialog(targets);
+    } else if (action === 'open') handleBatchOpenSelected();
+    else if (action === 'delete') handleDeleteSelectedVisualItems();
   };
 }
 
@@ -3973,7 +4179,13 @@ function moveBookmark(bookmarkId, targetFolderId) {
       loadBookmarksTree();
     });
   } else {
-    // Mock 本地移动
+    if (moveMockBookmark(bookmarkId, targetFolderId)) {
+      renderSidebar();
+      refreshVisualManagementSurface();
+      showToast(currentLang.startsWith('zh') ? '已移动书签' : 'Moved bookmark');
+    }
+    /* legacy mock block removed */
+    return;
     let foundBookmark = null;
     
     for (const folderId in bookmarksCache) {
@@ -4197,6 +4409,7 @@ function saveWallpaperManagerSettings() {
   slideshowIntervalSeconds = WALLPAPER_INTERVAL_OPTIONS.includes(selectedInterval) ? selectedInterval : 12;
 
   applyBackgroundSettings();
+  /* removed duplicate dialog init */
   syncDrawerControls();
   setWallpaperManagerDirty(false);
   showWallpaperManagerSaveStatus(currentLang.startsWith('zh') ? '设置已保存' : 'Settings saved');
@@ -4583,7 +4796,8 @@ function handleBgUploads(files) {
             currentBgIndex = customBgList.length - 1; 
             wallpaperEnabled = true;
             applyBackgroundSettings();
-            syncDrawerControls();
+            /* removed duplicate dialog init */
+  syncDrawerControls();
           }
         } catch (err) {
           console.error("Canvas compression error", err);
@@ -4852,15 +5066,15 @@ function openFolderModal(folderId, folderTitle) {
   if (overlay) overlay.classList.add('active');
 }
 
-function navigateInsideModal(folderId, folderTitle) {
-  clearBatchSelectionForNavigation();
+function navigateInsideModal(folderId, folderTitle, preserveDrag = false) {
+  if (!preserveDrag) clearBatchSelectionForNavigation();
   modalActiveFolderId = folderId;
 
   const modalTitle = document.getElementById('modal-folder-title');
   if (modalTitle) modalTitle.textContent = folderTitle;
 
   const modalBack = document.getElementById('modal-back-btn');
-  if (modalBack) modalBack.style.display = 'inline-block';
+  if (modalBack) modalBack.style.display = 'none';
 
   loadModalFolderContent(folderId);
 }
@@ -4875,12 +5089,12 @@ function loadModalFolderContent(folderId) {
   renderItems(foldersCache[folderId] || [], bookmarksCache[folderId] || [], 'modal-cards-grid');
 }
 
-function handleModalBack() {
+function handleModalBack(preserveDrag = false) {
   if (modalActiveFolderId === modalRootFolderId) return;
 
   const currentFolder = allFolders.find(f => f.id === modalActiveFolderId);
   if (currentFolder && currentFolder.parentId) {
-    clearBatchSelectionForNavigation();
+    if (!preserveDrag) clearBatchSelectionForNavigation();
     const parentFolderId = currentFolder.parentId;
     
     if (parentFolderId === modalRootFolderId) {
@@ -4929,7 +5143,7 @@ function showFolderContextMenu(event, folderId) {
   const siblingItem = document.getElementById('ctx-add-sibling-folder');
   const renameItem = document.getElementById('ctx-rename-folder');
   const deleteItem = document.getElementById('ctx-delete-folder');
-  ['ctx-visual-select', 'ctx-visual-delete-selected', 'ctx-visual-delete'].forEach(id => {
+  ['ctx-visual-edit', 'ctx-visual-move', 'ctx-visual-copy', 'ctx-visual-open', 'ctx-visual-divider-1', 'ctx-visual-select', 'ctx-visual-delete-selected', 'ctx-visual-divider-2', 'ctx-visual-delete'].forEach(id => {
     const item = document.getElementById(id);
     if (item) item.style.display = 'none';
   });
@@ -4961,6 +5175,17 @@ function showVisualContextMenu(event, target) {
 
   const key = getVisualItemKey(target.type, target.id);
   const isSelected = selectedVisualItemKeys.has(key);
+  const isBookmark = target.type === 'bookmark';
+  const editItem = document.getElementById('ctx-visual-edit');
+  const editText = document.getElementById('ctx-txt-visual-edit');
+  const moveItem = document.getElementById('ctx-visual-move');
+  const moveText = document.getElementById('ctx-txt-visual-move');
+  const copyItem = document.getElementById('ctx-visual-copy');
+  const copyText = document.getElementById('ctx-txt-visual-copy');
+  const openItem = document.getElementById('ctx-visual-open');
+  const openText = document.getElementById('ctx-txt-visual-open');
+  const divider1 = document.getElementById('ctx-visual-divider-1');
+  const divider2 = document.getElementById('ctx-visual-divider-2');
   const selectItem = document.getElementById('ctx-visual-select');
   const selectText = document.getElementById('ctx-txt-visual-select');
   const deleteSelectedItem = document.getElementById('ctx-visual-delete-selected');
@@ -4969,10 +5194,31 @@ function showVisualContextMenu(event, target) {
   const deleteText = document.getElementById('ctx-txt-visual-delete');
   const isZh = currentLang.startsWith('zh');
 
+  if (editItem && editText) {
+    editText.textContent = isBookmark
+      ? (isZh ? '编辑名称与链接' : 'Edit title & URL')
+      : (isZh ? '重命名文件夹' : 'Rename folder');
+    editItem.style.display = 'flex';
+  }
+  if (moveItem && moveText) {
+    moveText.textContent = isZh ? '移动到…' : 'Move to…';
+    moveItem.style.display = 'flex';
+  }
+  if (copyItem && copyText) {
+    copyText.textContent = isZh ? '复制链接' : 'Copy link';
+    copyItem.style.display = isBookmark ? 'flex' : 'none';
+  }
+  if (openItem && openText) {
+    openText.textContent = isZh ? '在新标签页打开' : 'Open in new tab';
+    openItem.style.display = isBookmark ? 'flex' : 'none';
+  }
+  if (divider1) divider1.style.display = 'block';
+  if (divider2) divider2.style.display = 'block';
+
   if (selectItem && selectText) {
     selectText.textContent = isSelected
       ? (isZh ? '取消批量选择' : 'Remove from batch')
-      : (isZh ? '加入批量删除' : 'Add to batch delete');
+      : (isZh ? '加入批量选择' : 'Select for batch');
     selectItem.style.display = 'flex';
   }
   if (deleteSelectedItem && deleteSelectedText) {
@@ -5028,7 +5274,8 @@ function setupEventListeners() {
   if (drawerModeSwitcher) drawerModeSwitcher.addEventListener('click', (event) => {
     const btn = event.target.closest('.drawer-opt-btn[data-mode]');
     if (btn) setMainMode(btn.dataset.mode);
-    syncDrawerControls();
+    /* removed duplicate dialog init */
+  syncDrawerControls();
   });
 
   const drawerLayoutSwitcher = document.getElementById('drawer-layout-switcher');
@@ -5041,13 +5288,15 @@ function setupEventListeners() {
   if (drawerViewSwitcher) drawerViewSwitcher.addEventListener('click', (event) => {
     const btn = event.target.closest('.drawer-opt-btn[data-view]');
     if (btn) setViewMode(btn.dataset.view);
-    syncDrawerControls();
+    /* removed duplicate dialog init */
+  syncDrawerControls();
   });
 
   const drawerLangSelect = document.getElementById('drawer-lang-select');
   if (drawerLangSelect) drawerLangSelect.addEventListener('change', (event) => {
     selectLanguage(event.target.value);
-    syncDrawerControls();
+    /* removed duplicate dialog init */
+  syncDrawerControls();
   });
 
   const drawerUploadTrigger = document.getElementById('drawer-bg-upload-trigger');
@@ -5136,12 +5385,21 @@ function setupEventListeners() {
     }
   }
 
+  /* removed duplicate dialog init */
   syncDrawerControls();
 
+  setupEnhancedManagementDialogs();
   // 文件夹增删及事件委托监听
   const folderList = document.getElementById('folder-list');
   if (folderList) {
     folderList.addEventListener('click', (e) => {
+      const editCardBtn = e.target.closest('.edit-card-btn');
+      if (editCardBtn) {
+        e.preventDefault();
+        e.stopPropagation();
+        startInlineCardEdit('bookmark', editCardBtn.dataset.id, editCardBtn.closest('.bookmark-card'));
+        return;
+      }
       const deleteBtn = e.target.closest('.delete-folder-btn');
       const addBtn = e.target.closest('.add-subfolder-btn');
       const renameBtn = e.target.closest('.rename-folder-btn');
@@ -5157,7 +5415,7 @@ function setupEventListeners() {
       }
       if (renameBtn) {
         e.stopPropagation();
-        handleRenameFolder(renameBtn.dataset.id);
+        startInlineCardEdit('folder', renameBtn.dataset.id, renameBtn.closest('.folder-card'));
         return;
       }
     });
@@ -5196,9 +5454,57 @@ function setupEventListeners() {
       });
     }
   });
+  const visualEditContextItem = document.getElementById('ctx-visual-edit');
+  const visualMoveContextItem = document.getElementById('ctx-visual-move');
+  const visualCopyContextItem = document.getElementById('ctx-visual-copy');
+  const visualOpenContextItem = document.getElementById('ctx-visual-open');
   const visualSelectContextItem = document.getElementById('ctx-visual-select');
   const visualDeleteSelectedContextItem = document.getElementById('ctx-visual-delete-selected');
   const visualDeleteContextItem = document.getElementById('ctx-visual-delete');
+  if (visualEditContextItem) {
+    visualEditContextItem.addEventListener('click', () => {
+      const target = visualContextTarget;
+      hideFolderContextMenu();
+      if (target) startInlineCardEdit(target.type, target.id, target.cardEl || null);
+    });
+  }
+  if (visualMoveContextItem) {
+    visualMoveContextItem.addEventListener('click', () => {
+      const target = visualContextTarget;
+      hideFolderContextMenu();
+      if (!target) return;
+      const item = getVisualTarget(target.type, target.id);
+      if (item) openMoveItemsDialog([item]);
+    });
+  }
+  if (visualCopyContextItem) {
+    visualCopyContextItem.addEventListener('click', async () => {
+      const target = visualContextTarget;
+      hideFolderContextMenu();
+      if (!target || target.type !== 'bookmark') return;
+      const bm = getBookmarkById(target.id);
+      const urlToCopy = bm?.url || target.url;
+      if (!urlToCopy) return;
+      try {
+        await navigator.clipboard.writeText(urlToCopy);
+        showToast(currentLang.startsWith('zh') ? '已复制链接到剪贴板' : 'Link copied');
+      } catch (_) {
+        showToast(currentLang.startsWith('zh') ? '复制失败，请手动复制' : 'Copy failed');
+      }
+    });
+  }
+  if (visualOpenContextItem) {
+    visualOpenContextItem.addEventListener('click', () => {
+      const target = visualContextTarget;
+      hideFolderContextMenu();
+      if (!target || target.type !== 'bookmark') return;
+      const bm = getBookmarkById(target.id);
+      const urlToOpen = bm?.url || target.url;
+      if (!urlToOpen) return;
+      window.open(urlToOpen, '_blank', 'noopener');
+      if (bm) recordRecentVisit(bm);
+    });
+  }
   if (visualSelectContextItem) {
     visualSelectContextItem.addEventListener('click', () => {
       const target = visualContextTarget;
@@ -5232,12 +5538,39 @@ function setupEventListeners() {
     if (!e.target.closest('.folder-item') && !e.target.closest('#sidebar')) hideFolderContextMenu();
   });
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') hideFolderContextMenu();
+    if (e.key === 'Escape') {
+      if (document.querySelector('dialog.canvastab-dialog[open]')) return;
+      if (activeInlineEdit) {
+        cancelInlineCardEdit();
+        return;
+      }
+      const menu = document.getElementById('custom-context-menu');
+      if (menu && menu.style.display !== 'none') {
+        hideFolderContextMenu();
+        return;
+      }
+      if (isBatchSelectionMode) {
+        exitBatchSelection();
+        return;
+      }
+      const modalOverlay = document.getElementById('folder-modal-overlay');
+      if (modalOverlay?.classList.contains('active')) {
+        visualActiveFolderId = null;
+  closeFolderModal();
+      }
+    }
   });
 
   const cardsGrid = document.getElementById('cards-grid');
   if (cardsGrid) {
     cardsGrid.addEventListener('click', (e) => {
+      const editCardBtn = e.target.closest('.edit-card-btn');
+      if (editCardBtn) {
+        e.preventDefault();
+        e.stopPropagation();
+        startInlineCardEdit('bookmark', editCardBtn.dataset.id, editCardBtn.closest('.bookmark-card'));
+        return;
+      }
       const deleteBtn = e.target.closest('.delete-folder-btn');
       const addBtn = e.target.closest('.add-subfolder-btn');
       const renameBtn = e.target.closest('.rename-folder-btn');
@@ -5256,7 +5589,7 @@ function setupEventListeners() {
       if (renameBtn) {
         e.preventDefault();
         e.stopPropagation();
-        handleRenameFolder(renameBtn.dataset.id);
+        startInlineCardEdit('folder', renameBtn.dataset.id, renameBtn.closest('.folder-card'));
         return;
       }
     });
@@ -5265,6 +5598,13 @@ function setupEventListeners() {
   const modalGrid = document.getElementById('modal-cards-grid');
   if (modalGrid) {
     modalGrid.addEventListener('click', (e) => {
+      const editCardBtn = e.target.closest('.edit-card-btn');
+      if (editCardBtn) {
+        e.preventDefault();
+        e.stopPropagation();
+        startInlineCardEdit('bookmark', editCardBtn.dataset.id, editCardBtn.closest('.bookmark-card'));
+        return;
+      }
       const deleteBtn = e.target.closest('.delete-folder-btn');
       const addBtn = e.target.closest('.add-subfolder-btn');
       const renameBtn = e.target.closest('.rename-folder-btn');
@@ -5283,7 +5623,7 @@ function setupEventListeners() {
       if (renameBtn) {
         e.preventDefault();
         e.stopPropagation();
-        handleRenameFolder(renameBtn.dataset.id);
+        startInlineCardEdit('folder', renameBtn.dataset.id, renameBtn.closest('.folder-card'));
         return;
       }
     });
@@ -5297,6 +5637,8 @@ function setupEventListeners() {
         const modalOverlay = document.getElementById('folder-modal-overlay');
         if (modalOverlay?.classList.contains('active') && modalActiveFolderId) {
           parentId = modalActiveFolderId;
+        } else if (visualActiveFolderId) {
+          parentId = visualActiveFolderId;
         } else {
           const rootFoldersList = allFolders.filter(folder =>
             folder.parentId === '0' ||
@@ -5514,7 +5856,7 @@ function setupEventListeners() {
   if (modalOverlay) {
     modalOverlay.addEventListener('click', (e) => {
       if (e.target === modalOverlay) {
-        closeFolderModal();
+        return; // Handled by unified Escape handler above
       }
     });
   }
@@ -5526,12 +5868,24 @@ function setupEventListeners() {
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-      closeFolderModal();
+      return; // Handled by unified Escape handler above
     }
   });
 
   // 全局安全性 dragend 监听
   document.addEventListener('dragend', () => {
+    clearBackCardSpringTimer();
+    activeDragPayload = null;
+    completedLongPressCard = null;
+    document.querySelectorAll('.is-long-press-ready, .is-long-pressing').forEach(el => {
+      el.classList.remove('is-long-press-ready', 'is-long-pressing');
+      delete el.dataset.longPressCompleted;
+      delete el.dataset.suppressNextClick;
+    });
+    document.querySelectorAll('.drag-over, .drag-over-surface').forEach(el => {
+      el.classList.remove('drag-over', 'drag-over-surface');
+    });
+    document.querySelectorAll('.spring-load-ring').forEach(el => el.remove());
     clearTimeout(dragHoverTimer);
     currentHoveredFolderId = null;
   });
@@ -5580,7 +5934,8 @@ function setupEventListeners() {
       return;
     }
 
-    closeFolderModal();
+    visualActiveFolderId = null;
+  closeFolderModal();
 
     const matchedFolders = allFolders.filter(folder => 
       folder.title.toLowerCase().includes(query)
@@ -5961,7 +6316,9 @@ function updateBackFolderButtons() {
   const universalBtn = document.getElementById('universal-folder-back-btn');
   const googleBtn = document.getElementById('google-back-folder-btn');
   
-  const rootIds = ['1', '2', '3', 'root', '0'];
+  if (universalBtn) universalBtn.setAttribute('hidden', '');
+  if (googleBtn) googleBtn.setAttribute('hidden', '');
+  return;
   const isAtRoot = rootIds.includes(activeFolderId) || !activeFolderId;
 
   if (isAtRoot) {
@@ -5976,5 +6333,1233 @@ function updateBackFolderButtons() {
       if (universalBtn) universalBtn.setAttribute('hidden', '');
       if (googleBtn) googleBtn.setAttribute('hidden', '');
     }
+  }
+}
+
+
+// ================= 提示 Toast、长按加载圈、卡片内联编辑、批量移动与改名 =================
+function showToast(message) {
+  const toast = document.getElementById('canvastab-toast');
+  const textEl = document.getElementById('canvastab-toast-text');
+  const announcer = document.getElementById('sr-live-announcer');
+  if (!toast || !textEl) return;
+
+  textEl.textContent = message;
+  if (typeof document.ariaNotify === 'function') {
+    try { document.ariaNotify(message); } catch (_) {}
+  } else if (announcer) {
+    announcer.textContent = '';
+    window.setTimeout(() => { announcer.textContent = message; }, 40);
+  }
+
+  try {
+    if (typeof toast.showPopover === 'function') {
+      if (!toast.matches(':popover-open')) toast.showPopover();
+    } else {
+      toast.classList.add('is-visible');
+    }
+  } catch (_) {
+    toast.classList.add('is-visible');
+  }
+
+  clearTimeout(toastHideTimer);
+  const scheduleHide = () => {
+    toastHideTimer = window.setTimeout(() => {
+      if (toast.contains(document.activeElement)) {
+        scheduleHide();
+        return;
+      }
+      try {
+        if (typeof toast.hidePopover === 'function' && toast.matches(':popover-open')) {
+          toast.hidePopover();
+        }
+      } catch (_) {}
+      toast.classList.remove('is-visible');
+    }, 2400);
+  };
+  scheduleHide();
+}
+
+function getOrderedSelectedTargets() {
+  const normalized = getNormalizedVisualSelection();
+  if (!normalized.length) return [];
+  const orderMap = new Map();
+  currentRenderedOrder.forEach((item, index) => {
+    orderMap.set(getVisualItemKey(item.type, item.id), index);
+  });
+  return normalized.slice().sort((a, b) => {
+    const idxA = orderMap.get(getVisualItemKey(a.type, a.id));
+    const idxB = orderMap.get(getVisualItemKey(b.type, b.id));
+    return (idxA ?? Number.MAX_SAFE_INTEGER) - (idxB ?? Number.MAX_SAFE_INTEGER);
+  });
+}
+
+function toggleSelectAllCurrentItems() {
+  if (!currentRenderedOrder.length) return;
+  const allSelected = currentRenderedOrder.every(item =>
+    selectedVisualItemKeys.has(getVisualItemKey(item.type, item.id))
+  );
+  if (allSelected) {
+    currentRenderedOrder.forEach(item => {
+      selectedVisualItemKeys.delete(getVisualItemKey(item.type, item.id));
+    });
+  } else {
+    currentRenderedOrder.forEach(item => {
+      selectedVisualItemKeys.add(getVisualItemKey(item.type, item.id));
+    });
+  }
+  refreshVisualManagementSurface();
+}
+
+function normalizeAndValidateBookmarkUrl(rawUrl) {
+  const trimmed = String(rawUrl || '').trim();
+  const isZh = currentLang.startsWith('zh');
+  if (!trimmed) {
+    return { valid: false, error: isZh ? '请输入有效的网址链接。' : 'Please enter a valid URL.' };
+  }
+  let candidate = trimmed;
+  if (!/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(candidate)) {
+    if (/^([a-zA-Z0-9-]+\.)+[a-zA-Z]{2,}([:/?#]|$)/.test(candidate) || /^localhost([:/?#]|$)/i.test(candidate)) {
+      candidate = `https://${candidate}`;
+    } else {
+      return { valid: false, error: isZh ? '网址格式无效，请包含 https:// 或有效域名。' : 'Invalid URL format. Include https:// or a valid domain.' };
+    }
+  }
+  try {
+    const parsed = new URL(candidate);
+    const allowedProtocols = ['http:', 'https:', 'file:', 'chrome:', 'edge:', 'about:', 'javascript:'];
+    if (!allowedProtocols.includes(parsed.protocol)) {
+      return { valid: false, error: isZh ? '不支持该链接协议。' : 'Unsupported URL protocol.' };
+    }
+    return { valid: true, url: parsed.href };
+  } catch (_) {
+    return { valid: false, error: isZh ? '请输入有效的网址，例如 https://example.com' : 'Enter a valid URL such as https://example.com.' };
+  }
+}
+
+function cancelLongPressTimer() {
+  if (!longPressState) return;
+  clearTimeout(longPressState.showTimer);
+  clearTimeout(longPressState.completeTimer);
+  if (longPressState.card) {
+    longPressState.card.classList.remove('is-long-pressing', 'is-long-press-ready');
+    longPressState.card.querySelector('.long-press-ring-overlay')?.remove();
+    delete longPressState.card.dataset.longPressCompleted;
+  }
+  longPressState = null;
+}
+
+function bindLongPressGlobalListeners() {
+  if (longPressGlobalListenersBound) return;
+  longPressGlobalListenersBound = true;
+
+  window.addEventListener('pointerup', () => {
+    if (completedLongPressCard) {
+      const releasedCard = completedLongPressCard;
+      completedLongPressCard = null;
+      releasedCard.classList.remove('is-long-press-ready', 'is-long-pressing');
+      delete releasedCard.dataset.longPressCompleted;
+      releasedCard.dataset.suppressNextClick = 'true';
+      suppressCardClickUntil = Date.now() + 500;
+      window.setTimeout(() => {
+        delete releasedCard.dataset.suppressNextClick;
+      }, 500);
+    }
+    if (longPressState) {
+      cancelLongPressTimer();
+    }
+  });
+
+  window.addEventListener('pointercancel', () => {
+    if (completedLongPressCard) {
+      completedLongPressCard.classList.remove('is-long-press-ready', 'is-long-pressing');
+      delete completedLongPressCard.dataset.longPressCompleted;
+      completedLongPressCard = null;
+    }
+    cancelLongPressTimer();
+  });
+}
+
+function attachLongPressToCard(card, type, id) {
+  bindLongPressGlobalListeners();
+
+  card.addEventListener('pointerdown', event => {
+    if (event.button !== 0 || isBatchSelectionMode || card.classList.contains('is-inline-editing')) return;
+    if (event.target.closest('.card-action-btn, .visual-delete-corner, .inline-edit-form')) return;
+
+    cancelLongPressTimer();
+    if (completedLongPressCard) {
+      completedLongPressCard.classList.remove('is-long-press-ready', 'is-long-pressing');
+      delete completedLongPressCard.dataset.longPressCompleted;
+      completedLongPressCard = null;
+    }
+    delete card.dataset.longPressCompleted;
+    delete card.dataset.suppressNextClick;
+
+    const startX = event.clientX;
+    const startY = event.clientY;
+    const state = {
+      card,
+      pointerId: event.pointerId,
+      startX,
+      startY,
+      showTimer: null,
+      completeTimer: null
+    };
+
+    state.showTimer = window.setTimeout(() => {
+      if (longPressState !== state) return;
+      card.classList.add('is-long-pressing');
+      const ring = document.createElement('div');
+      ring.className = 'long-press-ring-overlay';
+      ring.setAttribute('aria-hidden', 'true');
+      ring.innerHTML = `
+        <svg class="long-press-ring-svg" viewBox="0 0 36 36">
+          <circle class="long-press-ring-track" cx="18" cy="18" r="15"></circle>
+          <circle class="long-press-ring-fill" cx="18" cy="18" r="15"></circle>
+        </svg>
+      `;
+      card.appendChild(ring);
+    }, 60);
+
+    state.completeTimer = window.setTimeout(() => {
+      if (longPressState !== state) return;
+      longPressState = null;
+      card.classList.remove('is-long-pressing');
+      card.querySelector('.long-press-ring-overlay')?.remove();
+      card.classList.add('is-long-press-ready');
+      card.dataset.longPressCompleted = 'true';
+      completedLongPressCard = card;
+      suppressCardClickUntil = Date.now() + 500;
+    }, 350);
+
+    longPressState = state;
+  });
+
+  card.addEventListener('pointermove', event => {
+    if (!longPressState || longPressState.card !== card || event.pointerId !== longPressState.pointerId) return;
+    if (Math.hypot(event.clientX - longPressState.startX, event.clientY - longPressState.startY) > 6) {
+      cancelLongPressTimer();
+    }
+  });
+
+  card.addEventListener('pointerleave', event => {
+    if (!longPressState || longPressState.card !== card) return;
+    if (event.pointerId !== undefined && event.pointerId !== longPressState.pointerId) return;
+    cancelLongPressTimer();
+  });
+
+  ['pointerup', 'pointercancel'].forEach(evtName => {
+    card.addEventListener(evtName, event => {
+      if (!longPressState || longPressState.card !== card) return;
+      if (event.pointerId !== undefined && event.pointerId !== longPressState.pointerId) return;
+      cancelLongPressTimer();
+    });
+  });
+
+  card.addEventListener('dragstart', () => {
+    cancelLongPressTimer();
+    if (completedLongPressCard === card) {
+      completedLongPressCard = null;
+    }
+    card.classList.remove('is-long-press-ready', 'is-long-pressing');
+    delete card.dataset.longPressCompleted;
+    delete card.dataset.suppressNextClick;
+  });
+
+  card.addEventListener('click', event => {
+    if (card.dataset.suppressNextClick === 'true' || card.dataset.longPressCompleted === 'true') {
+      delete card.dataset.suppressNextClick;
+      delete card.dataset.longPressCompleted;
+      card.classList.remove('is-long-press-ready');
+      if (completedLongPressCard === card) completedLongPressCard = null;
+      suppressCardClickUntil = 0;
+      event.preventDefault();
+      event.stopPropagation();
+      event.stopImmediatePropagation();
+    }
+  }, true);
+}
+
+function updateBookmarkOrFolder(type, id, updates, onDone) {
+  if (typeof chrome !== 'undefined' && chrome.bookmarks?.update) {
+    chrome.bookmarks.update(id, updates, () => {
+      loadBookmarksTree();
+      if (typeof onDone === 'function') onDone();
+    });
+    return;
+  }
+
+  if (type === 'folder') {
+    const folder = getFolderById(id);
+    if (folder && updates.title) folder.title = updates.title;
+    Object.values(foldersCache).forEach(children => {
+      children.forEach(child => {
+        if (child.id === id && updates.title) child.title = updates.title;
+      });
+    });
+  } else {
+    Object.keys(bookmarksCache).forEach(parentId => {
+      if (parentId === 'all') return;
+      bookmarksCache[parentId].forEach(bookmark => {
+        if (bookmark.id === id) {
+          if (updates.title !== undefined) bookmark.title = updates.title;
+          if (updates.url !== undefined) bookmark.url = updates.url;
+        }
+      });
+    });
+    bookmarksCache.all = getAllFlatBookmarks();
+  }
+
+  renderSidebar();
+  refreshVisualManagementSurface();
+  if (typeof onDone === 'function') onDone();
+}
+
+function cancelInlineCardEdit() {
+  if (!activeInlineEdit) return;
+  activeInlineEdit = null;
+  refreshVisualManagementSurface();
+}
+
+function startInlineCardEdit(type, id, cardEl = null) {
+  cancelLongPressTimer();
+  const isZh = currentLang.startsWith('zh');
+  const modalOverlay = document.getElementById('folder-modal-overlay');
+  const isModalOpen = Boolean(modalOverlay?.classList.contains('active'));
+  const activeGridId = isModalOpen ? 'modal-cards-grid' : 'cards-grid';
+  const grid = document.getElementById(activeGridId);
+  let targetCard = cardEl;
+  if (!targetCard && grid) {
+    targetCard = grid.querySelector(`[data-type="${type}"][data-id="${CSS.escape(String(id))}"]`);
+  }
+
+  if (!targetCard) {
+    if (type === 'folder') handleRenameFolder(id);
+    return;
+  }
+
+  if (activeInlineEdit && activeInlineEdit.id === id && activeInlineEdit.type === type) return;
+  if (activeInlineEdit) {
+    activeInlineEdit = null;
+    refreshVisualManagementSurface();
+    const freshGrid = document.getElementById(activeGridId);
+    targetCard = freshGrid?.querySelector(`[data-type="${type}"][data-id="${CSS.escape(String(id))}"]`) || null;
+    if (!targetCard) return;
+  }
+
+  const targetData = type === 'folder' ? getFolderById(id) : getBookmarkById(id);
+  if (!targetData) return;
+
+  activeInlineEdit = { type, id, containerId: activeGridId };
+  targetCard.classList.add('is-inline-editing');
+  targetCard.draggable = false;
+
+  const isBookmark = type === 'bookmark';
+  targetCard.innerHTML = `
+    <form class="inline-edit-form" novalidate>
+      <input type="text" class="inline-edit-input inline-edit-title" value="${escapeHtml(targetData.title || '')}" placeholder="${isZh ? '输入名称' : 'Enter name'}" aria-label="${isZh ? '名称' : 'Title'}" required autocomplete="off">
+      ${isBookmark ? `<input type="text" class="inline-edit-input inline-edit-url" value="${escapeHtml(targetData.url || '')}" placeholder="https://example.com" aria-label="${isZh ? '网址链接' : 'URL'}" required autocomplete="off">` : ''}
+      <div class="inline-edit-error" hidden></div>
+      <div class="inline-edit-controls">
+        <button type="button" class="inline-edit-btn inline-edit-cancel">${isZh ? '取消' : 'Cancel'}</button>
+        <button type="submit" class="inline-edit-btn is-primary">${isZh ? '保存' : 'Save'}</button>
+      </div>
+    </form>
+  `;
+
+  const form = targetCard.querySelector('.inline-edit-form');
+  const titleInput = targetCard.querySelector('.inline-edit-title');
+  const urlInput = targetCard.querySelector('.inline-edit-url');
+  const errorEl = targetCard.querySelector('.inline-edit-error');
+  const cancelBtn = targetCard.querySelector('.inline-edit-cancel');
+
+  const stopInsideCard = event => event.stopPropagation();
+  ['click', 'pointerdown', 'mousedown', 'dblclick'].forEach(evtName => {
+    form.addEventListener(evtName, stopInsideCard);
+  });
+
+  const showError = (inputEl, msg) => {
+    errorEl.textContent = msg;
+    errorEl.hidden = false;
+    inputEl?.classList.add('user-invalid-fallback');
+    inputEl?.setAttribute('aria-invalid', 'true');
+  };
+  const clearError = inputEl => {
+    errorEl.hidden = true;
+    errorEl.textContent = '';
+    inputEl?.classList.remove('user-invalid-fallback');
+    inputEl?.setAttribute('aria-invalid', 'false');
+  };
+
+  titleInput.addEventListener('input', () => clearError(titleInput));
+  urlInput?.addEventListener('input', () => clearError(urlInput));
+  urlInput?.addEventListener('blur', () => {
+    if (!urlInput.value.trim()) return;
+    const checked = normalizeAndValidateBookmarkUrl(urlInput.value);
+    if (!checked.valid) showError(urlInput, checked.error);
+  });
+
+  cancelBtn.addEventListener('click', event => {
+    event.preventDefault();
+    cancelInlineCardEdit();
+  });
+
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const nextTitle = titleInput.value.trim();
+    if (!nextTitle) {
+      showError(titleInput, isZh ? '名称不能为空。' : 'Title cannot be empty.');
+      titleInput.focus();
+      return;
+    }
+
+    const updates = { title: nextTitle };
+    if (isBookmark && urlInput) {
+      const urlResult = normalizeAndValidateBookmarkUrl(urlInput.value);
+      if (!urlResult.valid) {
+        showError(urlInput, urlResult.error);
+        urlInput.focus();
+        return;
+      }
+      updates.url = urlResult.url;
+    }
+
+    activeInlineEdit = null;
+    updateBookmarkOrFolder(type, id, updates, () => {
+      showToast(isZh ? '已保存修改' : 'Changes saved');
+    });
+  });
+
+  titleInput.focus();
+  titleInput.select();
+}
+
+function moveMockBookmark(bookmarkId, targetFolderId) {
+  let foundBookmark = null;
+  for (const folderId in bookmarksCache) {
+    if (folderId === 'all') continue;
+    const index = bookmarksCache[folderId].findIndex(b => b.id === bookmarkId);
+    if (index !== -1) {
+      foundBookmark = bookmarksCache[folderId][index];
+      bookmarksCache[folderId].splice(index, 1);
+      break;
+    }
+  }
+  if (!foundBookmark) return false;
+  if (!bookmarksCache[targetFolderId]) bookmarksCache[targetFolderId] = [];
+  bookmarksCache[targetFolderId].push(foundBookmark);
+  bookmarksCache['all'] = getAllFlatBookmarks();
+  return true;
+}
+
+function moveMockFolder(draggedFolderId, targetFolderId) {
+  const folderObj = getFolderById(draggedFolderId);
+  if (!folderObj || isSystemFolderNode(folderObj)) return false;
+  if (draggedFolderId === targetFolderId || isDescendant(draggedFolderId, targetFolderId)) return false;
+
+  const oldParentId = folderObj.parentId;
+  if (oldParentId && foldersCache[oldParentId]) {
+    foldersCache[oldParentId] = foldersCache[oldParentId].filter(f => f.id !== draggedFolderId);
+  }
+  folderObj.parentId = targetFolderId;
+  if (!foldersCache[targetFolderId]) foldersCache[targetFolderId] = [];
+  foldersCache[targetFolderId].push({ id: folderObj.id, title: folderObj.title, parentId: targetFolderId });
+  return true;
+}
+
+function moveMultipleItems(targets, targetFolderId) {
+  if (!targets?.length || !targetFolderId) return;
+  const movableTargets = targets.filter(target => {
+    if (target.type === 'folder') {
+      if (target.id === targetFolderId || isDescendant(target.id, targetFolderId)) return false;
+      return target.item.parentId !== targetFolderId;
+    }
+    return target.item.parentId !== targetFolderId;
+  });
+
+  const isZh = currentLang.startsWith('zh');
+  if (!movableTargets.length) {
+    showToast(isZh ? '所选项目已在目标文件夹中或无法移入自身' : 'Selected items are already in target folder');
+    return;
+  }
+
+  const targetFolder = getFolderById(targetFolderId);
+  const targetName = targetFolder?.title || (isZh ? '目标文件夹' : 'target folder');
+
+  if (typeof chrome !== 'undefined' && chrome.bookmarks?.move) {
+    bookmarkMutationInProgress = true;
+    let remaining = movableTargets.length;
+    const finishOne = () => {
+      remaining -= 1;
+      if (remaining > 0) return;
+      selectedVisualItemKeys.clear();
+      isBatchSelectionMode = false;
+      bookmarkMutationInProgress = false;
+      loadBookmarksTree();
+      showToast(isZh ? `已移动 ${movableTargets.length} 项到「${targetName}」` : `Moved ${movableTargets.length} items to "${targetName}"`);
+    };
+    movableTargets.forEach(target => {
+      chrome.bookmarks.move(target.id, { parentId: targetFolderId }, finishOne);
+    });
+    return;
+  }
+
+  let movedCount = 0;
+  movableTargets.forEach(target => {
+    if (target.type === 'folder') {
+      if (moveMockFolder(target.id, targetFolderId)) movedCount += 1;
+    } else if (moveMockBookmark(target.id, targetFolderId)) {
+      movedCount += 1;
+    }
+  });
+
+  selectedVisualItemKeys.clear();
+  isBatchSelectionMode = false;
+  renderSidebar();
+  refreshVisualManagementSurface();
+  showToast(isZh ? `已移动 ${movedCount} 项到「${targetName}」` : `Moved ${movedCount} items to "${targetName}"`);
+}
+
+function getOrderedFolderOptionsForMove() {
+  const result = [];
+  const visited = new Set();
+  const rootFoldersList = allFolders.filter(folder =>
+    folder.parentId === '0' ||
+    folder.parentId === 'root' ||
+    !allFolders.some(f => f.id === folder.parentId)
+  );
+
+  const visit = (folder, depth) => {
+    if (!folder || visited.has(folder.id) || isOtherBookmarksFolder(folder)) return;
+    visited.add(folder.id);
+    result.push({ folder, depth });
+    (foldersCache[folder.id] || []).forEach(child => {
+      const childObj = getFolderById(child.id) || child;
+      visit(childObj, depth + 1);
+    });
+  };
+
+  rootFoldersList.forEach(rootFolder => visit(rootFolder, 0));
+  return result;
+}
+
+function renderMoveFolderList(filterText = '') {
+  const listEl = document.getElementById('move-folder-list');
+  const confirmBtn = document.getElementById('move-dialog-confirm-btn');
+  if (!listEl) return;
+
+  const isZh = currentLang.startsWith('zh');
+  const keyword = filterText.trim().toLowerCase();
+  const options = getOrderedFolderOptionsForMove();
+  const blockedFolderIds = new Set();
+  moveDialogTargets.forEach(target => {
+    if (target.type === 'folder') {
+      blockedFolderIds.add(target.id);
+      allFolders.forEach(f => {
+        if (isDescendant(target.id, f.id)) blockedFolderIds.add(f.id);
+      });
+    }
+  });
+
+  const filtered = keyword
+    ? options.filter(opt => (opt.folder.title || '').toLowerCase().includes(keyword))
+    : options;
+
+  listEl.innerHTML = '';
+  if (!filtered.length) {
+    listEl.innerHTML = `<div class="canvastab-dialog-desc" style="padding:12px;text-align:center;">${isZh ? '没有匹配的文件夹' : 'No matching folders'}</div>`;
+    if (confirmBtn) confirmBtn.disabled = true;
+    return;
+  }
+
+  filtered.forEach(({ folder, depth }) => {
+    const isBlocked = blockedFolderIds.has(folder.id);
+    const isSelected = moveDialogSelectedFolderId === folder.id && !isBlocked;
+    const row = document.createElement('button');
+    row.type = 'button';
+    row.className = `move-folder-row ${isSelected ? 'is-selected' : ''}`;
+    row.style.setProperty('--depth', String(keyword ? 0 : depth));
+    row.disabled = isBlocked;
+    row.setAttribute('role', 'option');
+    row.setAttribute('aria-selected', String(isSelected));
+    row.innerHTML = `
+      <span class="move-folder-row-icon">${SVGS.folder}</span>
+      <span class="move-folder-row-name">${escapeHtml(folder.title || '...')}</span>
+      ${isBlocked ? `<span class="move-folder-row-tag">${isZh ? '不可选' : 'Unavailable'}</span>` : ''}
+    `;
+    row.addEventListener('click', () => {
+      if (isBlocked) return;
+      moveDialogSelectedFolderId = folder.id;
+      renderMoveFolderList(document.getElementById('move-folder-search')?.value || '');
+    });
+    listEl.appendChild(row);
+  });
+
+  if (confirmBtn) {
+    confirmBtn.disabled = !moveDialogSelectedFolderId || blockedFolderIds.has(moveDialogSelectedFolderId);
+  }
+}
+
+function openMoveItemsDialog(targets) {
+  const dialog = document.getElementById('move-items-dialog');
+  const summaryEl = document.getElementById('move-dialog-summary');
+  const searchInput = document.getElementById('move-folder-search');
+  if (!dialog || !targets?.length) return;
+
+  const isZh = currentLang.startsWith('zh');
+  moveDialogTargets = targets;
+  moveDialogSelectedFolderId = null;
+
+  document.getElementById('move-dialog-title').textContent = isZh ? '移动到文件夹' : 'Move to folder';
+  document.getElementById('move-dialog-cancel-btn').textContent = isZh ? '取消' : 'Cancel';
+  document.getElementById('move-dialog-confirm-btn').textContent = isZh ? '确认移动' : 'Move here';
+  if (searchInput) {
+    searchInput.placeholder = isZh ? '筛选目标文件夹...' : 'Filter folders...';
+    searchInput.value = '';
+  }
+  if (summaryEl) {
+    summaryEl.textContent = isZh
+      ? `将已选的 ${targets.length} 项移动到以下文件夹：`
+      : `Choose a destination folder for ${targets.length} selected item(s):`;
+  }
+
+  renderMoveFolderList('');
+  if (typeof dialog.showModal === 'function') dialog.showModal();
+  searchInput?.focus();
+}
+
+function computeBatchRenamedTitles(targets) {
+  const prefixInput = document.getElementById('batch-rename-prefix');
+  const sepSelect = document.getElementById('batch-rename-separator');
+  const startInput = document.getElementById('batch-rename-start');
+  const padCheckbox = document.getElementById('batch-rename-pad');
+
+  const prefix = (prefixInput?.value || '').trim();
+  const separator = sepSelect ? sepSelect.value : ' ';
+  const startRaw = Number.parseInt(startInput?.value ?? '1', 10);
+  const startNum = Number.isFinite(startRaw) && startRaw >= 0 ? startRaw : 1;
+  const maxNumStr = String(startNum + Math.max(0, targets.length - 1));
+  const padWidth = padCheckbox?.checked ? Math.max(2, maxNumStr.length) : 0;
+
+  return targets.map((target, index) => {
+    const seqNum = startNum + index;
+    const seqLabel = padWidth ? String(seqNum).padStart(padWidth, '0') : String(seqNum);
+    const nextTitle = prefix ? `${prefix}${separator}${seqLabel}` : `${target.item.title || ''}${separator}${seqLabel}`;
+    return { target, index, oldTitle: target.item.title || '', newTitle: nextTitle };
+  });
+}
+
+function renderBatchRenamePreview() {
+  const listEl = document.getElementById('batch-rename-preview-list');
+  if (!listEl) return;
+  const rows = computeBatchRenamedTitles(batchRenameTargets);
+  listEl.innerHTML = '';
+  rows.forEach((row, idx) => {
+    const li = document.createElement('li');
+    li.className = 'batch-rename-preview-item';
+    li.innerHTML = `
+      <span class="batch-rename-preview-idx">#${idx + 1}</span>
+      <span class="batch-rename-preview-old" title="${escapeHtml(row.oldTitle)}">${escapeHtml(row.oldTitle)}</span>
+      <span class="batch-rename-preview-arrow" aria-hidden="true">→</span>
+      <span class="batch-rename-preview-new" title="${escapeHtml(row.newTitle)}">${escapeHtml(row.newTitle)}</span>
+    `;
+    listEl.appendChild(li);
+  });
+}
+
+function openBatchRenameDialog() {
+  const targets = getOrderedSelectedTargets();
+  if (!targets.length) return;
+  const dialog = document.getElementById('batch-rename-dialog');
+  const warnPanel = document.getElementById('batch-rename-warning-panel');
+  const formPanel = document.getElementById('batch-rename-form-panel');
+  const prefixInput = document.getElementById('batch-rename-prefix');
+  const prefixError = document.getElementById('batch-rename-prefix-error');
+  const resetRemindBtn = document.getElementById('batch-rename-reset-remind-btn');
+  if (!dialog || !warnPanel || !formPanel) return;
+
+  const isZh = currentLang.startsWith('zh');
+  batchRenameTargets = targets;
+
+  document.getElementById('batch-rename-dialog-title').textContent = isZh ? `批量修改名称（${targets.length} 项）` : `Batch Rename (${targets.length} items)`;
+  document.getElementById('batch-rename-warning-heading').textContent = isZh ? '操作提醒' : 'Notice';
+  document.getElementById('batch-rename-warning-text').textContent = isZh
+    ? '批量修改只会修改书签或文件夹的名称，不会修改链接本身（避免导致链接不可用），并按原有前后顺序自动编号排序。'
+    : 'Batch rename updates titles ONLY—bookmark URLs remain untouched so links never break—and auto-numbers items in their original order.';
+  document.getElementById('batch-rename-remind-legend').textContent = isZh ? '提醒设置' : 'Reminder preference';
+  document.getElementById('batch-rename-opt-always').textContent = isZh ? '每次提醒' : 'Remind every time';
+  document.getElementById('batch-rename-opt-once').textContent = isZh ? '仅提醒这次（以后不再提醒）' : 'Remind this time only';
+  document.getElementById('batch-rename-warn-cancel-btn').textContent = isZh ? '取消' : 'Cancel';
+  document.getElementById('batch-rename-ack-btn').textContent = isZh ? '我已知晓，继续' : 'Continue';
+  document.getElementById('batch-rename-strip-text').textContent = isZh
+    ? '仅修改名称，保留原链接不变，按原前后顺序编号'
+    : 'Names only (URLs untouched), ordered by original sequence';
+  document.getElementById('batch-rename-prefix-label').textContent = isZh ? '统一名称前缀' : 'Base name prefix';
+  document.getElementById('batch-rename-sep-label').textContent = isZh ? '连接符' : 'Separator';
+  document.getElementById('batch-rename-start-label').textContent = isZh ? '起始序号' : 'Start #';
+  document.getElementById('batch-rename-pad-label').textContent = isZh ? '补零 (01)' : 'Zero-pad (01)';
+  document.getElementById('batch-rename-preview-title').textContent = isZh ? '排序预览（按原前后顺序）' : 'Order preview (original sequence)';
+  document.getElementById('batch-rename-form-cancel-btn').textContent = isZh ? '取消' : 'Cancel';
+  document.getElementById('batch-rename-submit-btn').textContent = isZh ? '确认批量改名' : 'Apply batch rename';
+  if (resetRemindBtn) {
+    resetRemindBtn.textContent = isZh ? '恢复每次提醒' : 'Restore reminder';
+    resetRemindBtn.hidden = !batchRenameWarnSuppress;
+  }
+
+  if (prefixInput) {
+    prefixInput.placeholder = isZh ? '例如：常用工具' : 'e.g. Project Docs';
+    prefixInput.value = '';
+    prefixInput.classList.remove('user-invalid-fallback');
+    prefixInput.setAttribute('aria-invalid', 'false');
+  }
+  if (prefixError) prefixError.hidden = true;
+
+  const alwaysRadio = dialog.querySelector('input[name="batch-rename-remind-pref"][value="always"]');
+  if (alwaysRadio) alwaysRadio.checked = true;
+
+  if (batchRenameWarnSuppress) {
+    warnPanel.hidden = true;
+    formPanel.hidden = false;
+    renderBatchRenamePreview();
+  } else {
+    warnPanel.hidden = false;
+    formPanel.hidden = true;
+  }
+
+  if (typeof dialog.showModal === 'function') dialog.showModal();
+  if (batchRenameWarnSuppress) prefixInput?.focus();
+  else document.getElementById('batch-rename-ack-btn')?.focus();
+}
+
+function executeBatchRename() {
+  const dialog = document.getElementById('batch-rename-dialog');
+  const prefixInput = document.getElementById('batch-rename-prefix');
+  const prefixError = document.getElementById('batch-rename-prefix-error');
+  const isZh = currentLang.startsWith('zh');
+
+  const prefix = (prefixInput?.value || '').trim();
+  if (!prefix) {
+    if (prefixError) {
+      prefixError.textContent = isZh ? '请输入名称前缀。' : 'Please enter a base name prefix.';
+      prefixError.hidden = false;
+    }
+    prefixInput?.classList.add('user-invalid-fallback');
+    prefixInput?.setAttribute('aria-invalid', 'true');
+    prefixInput?.focus();
+    return;
+  }
+
+  const plan = computeBatchRenamedTitles(batchRenameTargets);
+  if (!plan.length) return;
+
+  if (typeof chrome !== 'undefined' && chrome.bookmarks?.update) {
+    bookmarkMutationInProgress = true;
+    let remaining = plan.length;
+    const finishOne = () => {
+      remaining -= 1;
+      if (remaining > 0) return;
+      bookmarkMutationInProgress = false;
+      dialog?.close('renamed');
+      loadBookmarksTree();
+      showToast(isZh ? `已按原顺序批量修改 ${plan.length} 项名称（链接未变）` : `Renamed ${plan.length} items in order (URLs unchanged)`);
+    };
+    plan.forEach(({ target, newTitle }) => {
+      chrome.bookmarks.update(target.id, { title: newTitle }, finishOne);
+    });
+    return;
+  }
+
+  plan.forEach(({ target, newTitle }) => {
+    if (target.type === 'folder') {
+      const folder = getFolderById(target.id);
+      if (folder) folder.title = newTitle;
+      Object.values(foldersCache).forEach(children => {
+        children.forEach(child => {
+          if (child.id === target.id) child.title = newTitle;
+        });
+      });
+    } else {
+      Object.keys(bookmarksCache).forEach(parentId => {
+        if (parentId === 'all') return;
+        bookmarksCache[parentId].forEach(bookmark => {
+          if (bookmark.id === target.id) bookmark.title = newTitle;
+        });
+      });
+    }
+  });
+  bookmarksCache.all = getAllFlatBookmarks();
+  dialog?.close('renamed');
+  renderSidebar();
+  refreshVisualManagementSurface();
+  showToast(isZh ? `已按原顺序批量修改 ${plan.length} 项名称（链接未变）` : `Renamed ${plan.length} items in order (URLs unchanged)`);
+}
+
+function handleBatchOpenSelected() {
+  const bookmarks = getOrderedSelectedTargets()
+    .filter(target => target.type === 'bookmark')
+    .map(target => target.item);
+  if (!bookmarks.length) return;
+
+  const isZh = currentLang.startsWith('zh');
+  if (bookmarks.length > 10) {
+    const ok = confirm(
+      isZh
+        ? `即将一次打开 ${bookmarks.length} 个网页标签，确认继续吗？`
+        : `Open ${bookmarks.length} tabs at once?`
+    );
+    if (!ok) return;
+  }
+
+  bookmarks.forEach(bookmark => {
+    window.open(bookmark.url, '_blank', 'noopener');
+    recordRecentVisit(bookmark);
+  });
+}
+
+function setupEnhancedManagementDialogs() {
+  if (enhancedDialogsInitialized) return;
+  enhancedDialogsInitialized = true;
+
+  const moveDialog = document.getElementById('move-items-dialog');
+  const renameDialog = document.getElementById('batch-rename-dialog');
+  const createFolderDialog = document.getElementById('create-folder-dialog');
+  const dialogs = [moveDialog, renameDialog, createFolderDialog].filter(Boolean);
+
+  dialogs.forEach(dialog => {
+    dialog.querySelectorAll('[data-dialog-close]').forEach(btn => {
+      btn.addEventListener('click', () => dialog.close('cancel'));
+    });
+    dialog.addEventListener('close', () => {
+      dialog.returnValue = '';
+    });
+  });
+
+  if (!('closedBy' in HTMLDialogElement.prototype)) {
+    const outsideDialog = (event, dialog) => {
+      const rect = dialog.getBoundingClientRect();
+      return event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom;
+    };
+    dialogs.forEach(dialog => {
+      let pressedOutside = false;
+      dialog.addEventListener('pointerdown', event => { pressedOutside = outsideDialog(event, dialog); });
+      dialog.addEventListener('pointerup', event => {
+        if (pressedOutside && outsideDialog(event, dialog)) dialog.close('dismiss');
+      });
+    });
+  }
+
+  const moveSearch = document.getElementById('move-folder-search');
+  const moveConfirm = document.getElementById('move-dialog-confirm-btn');
+  moveSearch?.addEventListener('input', () => {
+    renderMoveFolderList(moveSearch.value);
+  });
+  moveConfirm?.addEventListener('click', () => {
+    if (!moveDialogSelectedFolderId || !moveDialogTargets.length) return;
+    const targets = moveDialogTargets.slice();
+    const destId = moveDialogSelectedFolderId;
+    moveDialog?.close('confirm');
+    moveMultipleItems(targets, destId);
+  });
+
+  const ackBtn = document.getElementById('batch-rename-ack-btn');
+  const resetRemindBtn = document.getElementById('batch-rename-reset-remind-btn');
+  const renameForm = document.getElementById('batch-rename-form-panel');
+  const prefixInput = document.getElementById('batch-rename-prefix');
+  const prefixError = document.getElementById('batch-rename-prefix-error');
+
+  ackBtn?.addEventListener('click', () => {
+    const chosen = renameDialog?.querySelector('input[name="batch-rename-remind-pref"]:checked')?.value;
+    if (chosen === 'once') {
+      batchRenameWarnSuppress = true;
+      setStorageItem(BATCH_RENAME_WARN_SUPPRESS_KEY, 'true');
+      if (resetRemindBtn) resetRemindBtn.hidden = false;
+    }
+    const warnPanel = document.getElementById('batch-rename-warning-panel');
+    if (warnPanel) warnPanel.hidden = true;
+    if (renameForm) renameForm.hidden = false;
+    renderBatchRenamePreview();
+    prefixInput?.focus();
+  });
+
+  resetRemindBtn?.addEventListener('click', () => {
+    batchRenameWarnSuppress = false;
+    setStorageItem(BATCH_RENAME_WARN_SUPPRESS_KEY, 'false');
+    resetRemindBtn.hidden = true;
+    showToast(currentLang.startsWith('zh') ? '已恢复每次批量改名前提醒' : 'Reminder restored for every batch rename');
+  });
+
+  ['batch-rename-prefix', 'batch-rename-separator', 'batch-rename-start', 'batch-rename-pad'].forEach(id => {
+    const el = document.getElementById(id);
+    el?.addEventListener('input', () => {
+      if (id === 'batch-rename-prefix' && prefixError) {
+        prefixError.hidden = true;
+        prefixInput?.classList.remove('user-invalid-fallback');
+        prefixInput?.setAttribute('aria-invalid', 'false');
+      }
+      renderBatchRenamePreview();
+    });
+    el?.addEventListener('change', renderBatchRenamePreview);
+  });
+
+  renameForm?.addEventListener('submit', event => {
+    event.preventDefault();
+    executeBatchRename();
+  });
+
+  const createFolderForm = document.getElementById('create-folder-form');
+  const createFolderInput = document.getElementById('create-folder-name-input');
+  const createFolderErr = document.getElementById('create-folder-name-error');
+  createFolderInput?.addEventListener('input', () => {
+    if (createFolderErr) createFolderErr.hidden = true;
+    createFolderInput.classList.remove('user-invalid-fallback');
+    createFolderInput.setAttribute('aria-invalid', 'false');
+  });
+  createFolderForm?.addEventListener('submit', event => {
+    event.preventDefault();
+    executeCreateFolderFromDialog();
+  });
+
+  attachEmptyGridDropTarget('cards-grid');
+  attachEmptyGridDropTarget('modal-cards-grid');
+
+  document.addEventListener('click', event => {
+    if (!activeInlineEdit) return;
+    if (!event.target.closest('.is-inline-editing') && !event.target.closest('.custom-context-menu')) {
+      cancelInlineCardEdit();
+    }
+  });
+}
+
+
+// ================= 拖拽至新建文件夹、返回上一级连续悬停返回与网格空白落点 =================
+function clearBackCardSpringTimer() {
+  if (backCardSpringTimer) {
+    clearTimeout(backCardSpringTimer);
+    backCardSpringTimer = null;
+  }
+}
+
+function captureDragPayload(type, id) {
+  if (isBatchSelectionMode && selectedVisualItemKeys.has(getVisualItemKey(type, id))) {
+    const selected = getOrderedSelectedTargets().map(t => ({ type: t.type, id: t.id }));
+    if (selected.length) {
+      activeDragPayload = selected;
+      return;
+    }
+  }
+  activeDragPayload = [{ type, id }];
+}
+
+function resolveDroppedTargets(dataTransfer) {
+  const resolveList = list => list
+    .map(({ type, id }) => getVisualTarget(type, id))
+    .filter(Boolean);
+
+  if (dataTransfer) {
+    const batchKeysRaw = dataTransfer.getData('batchKeys');
+    if (batchKeysRaw) {
+      try {
+        const parsed = JSON.parse(batchKeysRaw).map(key => {
+          const [type, id] = String(key).split(':');
+          return { type, id };
+        });
+        const resolved = resolveList(parsed);
+        if (resolved.length) return resolved;
+      } catch (_) {}
+    }
+    const bookmarkId = dataTransfer.getData('bookmarkId');
+    if (bookmarkId) {
+      const target = getVisualTarget('bookmark', bookmarkId);
+      if (target) return [target];
+    }
+    const folderId = dataTransfer.getData('folderId');
+    if (folderId) {
+      const target = getVisualTarget('folder', folderId);
+      if (target) return [target];
+    }
+  }
+
+  if (Array.isArray(activeDragPayload) && activeDragPayload.length) {
+    return resolveList(activeDragPayload);
+  }
+  return [];
+}
+
+function getParentTargetIdForSurface(targetContainerId) {
+  if (targetContainerId === 'modal-cards-grid') {
+    if (modalActiveFolderId === modalRootFolderId) {
+      const rootNode = getFolderById(modalRootFolderId);
+      return rootNode?.parentId && rootNode.parentId !== '0' ? rootNode.parentId : '1';
+    }
+    return getFolderById(modalActiveFolderId)?.parentId || '1';
+  }
+  if (currentMode === 'visual' && visualActiveFolderId) {
+    const cur = getFolderById(visualActiveFolderId);
+    return cur?.parentId && cur.parentId !== '0' ? cur.parentId : '1';
+  }
+  return getFolderById(activeFolderId)?.parentId || '1';
+}
+
+function attachBackCardDragAndDrop(backFolderCard, targetContainerId) {
+  const isZh = currentLang.startsWith('zh');
+  const defaultLabel = i18n[currentLang].tooltipBack;
+  const hoverLabel = isZh ? '即将返回上一级…' : 'Going up…';
+
+  const resetVisual = () => {
+    clearBackCardSpringTimer();
+    backFolderCard.classList.remove('drag-over');
+    backFolderCard.querySelector('.spring-load-ring')?.remove();
+    const lbl = backFolderCard.querySelector('.new-folder-card-label');
+    if (lbl) lbl.textContent = defaultLabel;
+  };
+
+  backFolderCard.addEventListener('dragover', event => {
+    event.preventDefault();
+    event.stopPropagation();
+    backFolderCard.classList.add('drag-over');
+
+    if (!backCardSpringTimer) {
+      const lbl = backFolderCard.querySelector('.new-folder-card-label');
+      if (lbl) lbl.textContent = hoverLabel;
+      if (!backFolderCard.querySelector('.spring-load-ring')) {
+        const ring = document.createElement('span');
+        ring.className = 'spring-load-ring';
+        ring.setAttribute('aria-hidden', 'true');
+        ring.innerHTML = `
+          <svg viewBox="0 0 32 32">
+            <circle class="spring-load-ring-track" cx="16" cy="16" r="14"></circle>
+            <circle class="spring-load-ring-fill" cx="16" cy="16" r="14"></circle>
+          </svg>
+        `;
+        backFolderCard.appendChild(ring);
+      }
+
+      backCardSpringTimer = window.setTimeout(() => {
+        backCardSpringTimer = null;
+        if (targetContainerId === 'modal-cards-grid') {
+          if (modalActiveFolderId === modalRootFolderId) {
+            const wasBatch = isBatchSelectionMode;
+            const preservedKeys = Array.from(selectedVisualItemKeys);
+            visualActiveFolderId = null;
+  closeFolderModal();
+            if (wasBatch) {
+              isBatchSelectionMode = true;
+              preservedKeys.forEach(k => selectedVisualItemKeys.add(k));
+              refreshVisualManagementSurface();
+            }
+          } else {
+            handleModalBack(true);
+          }
+        } else if (currentMode === 'visual' && visualActiveFolderId) {
+          const currentFolder = getFolderById(visualActiveFolderId);
+          const parentId = currentFolder?.parentId;
+          if (!parentId || ['0', '1', '2', '3', 'root'].includes(parentId)) {
+            const wasBatch = isBatchSelectionMode;
+            const preservedKeys = Array.from(selectedVisualItemKeys);
+            loadVisualRootLayer();
+            if (wasBatch) {
+              isBatchSelectionMode = true;
+              preservedKeys.forEach(k => selectedVisualItemKeys.add(k));
+              refreshVisualManagementSurface();
+            }
+          } else {
+            openVisualFolderInPlace(parentId, true);
+          }
+        } else {
+          const currentFolder = getFolderById(activeFolderId);
+          if (currentFolder?.parentId) {
+            selectFolder(currentFolder.parentId, false, true);
+          }
+        }
+      }, 750);
+    }
+  });
+
+  backFolderCard.addEventListener('dragleave', event => {
+    if (event.relatedTarget && backFolderCard.contains(event.relatedTarget)) return;
+    resetVisual();
+  });
+
+  backFolderCard.addEventListener('drop', event => {
+    event.preventDefault();
+    event.stopPropagation();
+    resetVisual();
+    const targets = resolveDroppedTargets(event.dataTransfer);
+    activeDragPayload = null;
+    if (!targets.length) return;
+    const parentTargetId = getParentTargetIdForSurface(targetContainerId);
+    moveMultipleItems(targets, parentTargetId);
+  });
+}
+
+function attachNewFolderCardDragAndDrop(newFolderCard, targetContainerId) {
+  const isZh = currentLang.startsWith('zh');
+  const defaultLabel = isZh ? '新建文件夹' : 'New Folder';
+  const dropLabel = isZh ? '松开新建并移入' : 'Drop to create & move';
+
+  const resetVisual = () => {
+    newFolderCard.classList.remove('drag-over');
+    const lbl = newFolderCard.querySelector('.new-folder-card-label');
+    if (lbl) lbl.textContent = defaultLabel;
+  };
+
+  newFolderCard.addEventListener('dragover', event => {
+    event.preventDefault();
+    event.stopPropagation();
+    newFolderCard.classList.add('drag-over');
+    const lbl = newFolderCard.querySelector('.new-folder-card-label');
+    if (lbl) lbl.textContent = dropLabel;
+  });
+
+  newFolderCard.addEventListener('dragleave', event => {
+    if (event.relatedTarget && newFolderCard.contains(event.relatedTarget)) return;
+    resetVisual();
+  });
+
+  newFolderCard.addEventListener('drop', event => {
+    event.preventDefault();
+    event.stopPropagation();
+    resetVisual();
+    const targets = resolveDroppedTargets(event.dataTransfer);
+    activeDragPayload = null;
+    if (!targets.length) return;
+
+    let parentId = '1';
+    if (targetContainerId === 'modal-cards-grid') {
+      parentId = modalActiveFolderId || '1';
+    } else if (currentMode === 'visual' && visualActiveFolderId) {
+      parentId = visualActiveFolderId;
+    } else if (currentMode === 'manage') {
+      parentId = activeFolderId || '1';
+    }
+    openCreateFolderDialog(parentId, targets);
+  });
+}
+
+function attachEmptyGridDropTarget(gridId) {
+  const grid = document.getElementById(gridId);
+  if (!grid || grid.dataset.emptyDropBound === 'true') return;
+  grid.dataset.emptyDropBound = 'true';
+
+  grid.addEventListener('dragover', event => {
+    if (event.target.closest('.folder-card, .back-folder-card, .new-folder-card')) {
+      grid.classList.remove('drag-over-surface');
+      return;
+    }
+    if (!activeDragPayload && !event.dataTransfer?.types?.length) return;
+    event.preventDefault();
+    grid.classList.add('drag-over-surface');
+  });
+
+  grid.addEventListener('dragleave', event => {
+    if (event.relatedTarget && grid.contains(event.relatedTarget)) return;
+    grid.classList.remove('drag-over-surface');
+  });
+
+  grid.addEventListener('drop', event => {
+    grid.classList.remove('drag-over-surface');
+    if (event.target.closest('.folder-card, .back-folder-card, .new-folder-card')) return;
+    event.preventDefault();
+    const targets = resolveDroppedTargets(event.dataTransfer);
+    activeDragPayload = null;
+    if (!targets.length) return;
+
+    const targetFolderId = gridId === 'modal-cards-grid'
+      ? (modalActiveFolderId || '1')
+      : (currentMode === 'visual' ? (visualActiveFolderId || '1') : (activeFolderId || '1'));
+    moveMultipleItems(targets, targetFolderId);
+  });
+}
+
+function openCreateFolderDialog(parentId, moveTargets = []) {
+  const dialog = document.getElementById('create-folder-dialog');
+  const titleEl = document.getElementById('create-folder-dialog-title');
+  const descEl = document.getElementById('create-folder-dialog-desc');
+  const nameLabel = document.getElementById('create-folder-name-label');
+  const input = document.getElementById('create-folder-name-input');
+  const errEl = document.getElementById('create-folder-name-error');
+  const cancelBtn = document.getElementById('create-folder-cancel-btn');
+  const submitBtn = document.getElementById('create-folder-submit-btn');
+  if (!dialog || !input) return;
+
+  const isZh = currentLang.startsWith('zh');
+  pendingCreateFolderContext = {
+    parentId: parentId || '1',
+    moveTargets: Array.isArray(moveTargets) ? moveTargets : []
+  };
+
+  const count = pendingCreateFolderContext.moveTargets.length;
+  if (titleEl) titleEl.textContent = isZh ? '新建文件夹' : 'New Folder';
+  if (descEl) {
+    descEl.textContent = count
+      ? (isZh ? `创建后将自动移入拖放的 ${count} 项内容。` : `Create folder and move ${count} dropped item(s) inside.`)
+      : (isZh ? '请输入新文件夹名称。' : 'Enter a name for the new folder.');
+  }
+  if (nameLabel) nameLabel.textContent = isZh ? '文件夹名称' : 'Folder name';
+  if (cancelBtn) cancelBtn.textContent = isZh ? '取消' : 'Cancel';
+  if (submitBtn) {
+    submitBtn.textContent = count
+      ? (isZh ? '创建并移入' : 'Create & move')
+      : (isZh ? '创建文件夹' : 'Create');
+  }
+  input.placeholder = isZh ? '例如：常用工具' : 'e.g. Workspace';
+  input.value = isZh ? '新建文件夹' : 'New Folder';
+  input.classList.remove('user-invalid-fallback');
+  input.setAttribute('aria-invalid', 'false');
+  if (errEl) errEl.hidden = true;
+
+  if (typeof dialog.showModal === 'function') dialog.showModal();
+  input.focus();
+  input.select();
+}
+
+function executeCreateFolderFromDialog() {
+  const dialog = document.getElementById('create-folder-dialog');
+  const input = document.getElementById('create-folder-name-input');
+  const errEl = document.getElementById('create-folder-name-error');
+  const isZh = currentLang.startsWith('zh');
+  const title = (input?.value || '').trim();
+
+  if (!title) {
+    if (errEl) {
+      errEl.textContent = isZh ? '请输入文件夹名称。' : 'Please enter a folder name.';
+      errEl.hidden = false;
+    }
+    input?.classList.add('user-invalid-fallback');
+    input?.setAttribute('aria-invalid', 'true');
+    input?.focus();
+    return;
+  }
+
+  const ctx = pendingCreateFolderContext || { parentId: '1', moveTargets: [] };
+  pendingCreateFolderContext = null;
+  dialog?.close('create');
+
+  if (typeof chrome !== 'undefined' && chrome.bookmarks?.create) {
+    chrome.bookmarks.create({ parentId: ctx.parentId, title }, createdFolder => {
+      if (ctx.moveTargets.length && createdFolder?.id) {
+        moveMultipleItems(ctx.moveTargets, createdFolder.id);
+      } else {
+        loadBookmarksTree();
+        showToast(isZh ? `已创建文件夹「${title}」` : `Created folder "${title}"`);
+      }
+    });
+    return;
+  }
+
+  const newId = `custom-${Date.now()}`;
+  allFolders.push({ id: newId, title, parentId: ctx.parentId });
+  if (!foldersCache[ctx.parentId]) foldersCache[ctx.parentId] = [];
+  foldersCache[ctx.parentId].push({ id: newId, title, parentId: ctx.parentId });
+  foldersCache[newId] = [];
+  bookmarksCache[newId] = [];
+
+  if (ctx.moveTargets.length) {
+    moveMultipleItems(ctx.moveTargets, newId);
+  } else {
+    renderSidebar();
+    refreshVisualManagementSurface();
+    showToast(isZh ? `已创建文件夹「${title}」` : `Created folder "${title}"`);
   }
 }

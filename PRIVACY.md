@@ -1,6 +1,6 @@
 # CanvasTab Privacy Policy
 
-**Last Updated: July 2026**
+**Last Updated: December 2026**
 
 ## Overview
 
@@ -41,7 +41,7 @@ All data saved by CanvasTab stays **100% on your local device**:
 
 CanvasTab does **not** use third-party analytics, advertising, or tracking services, and it does not send bookmark or preference data to an application backend.
 
-The dashboard and popup currently load the Inter font from Google Fonts (`fonts.googleapis.com`). Those requests connect the browser to Google's servers and are subject to Google's network and privacy policies. When the Chrome extension APIs are unavailable (for example, in a mock/browser-preview context), the favicon fallback can request a favicon from Google's favicon service using a bookmark hostname. In normal installed-extension operation, CanvasTab uses Chrome's extension favicon endpoint instead.
+The dashboard and popup use an offline-first system font stack and make no Google Fonts requests. Optional wallpaper accent extraction runs strictly locally on-device using the browser's `<canvas>` API. When the Chrome extension APIs are unavailable (for example, in a mock/browser-preview context), the favicon fallback can request a favicon from Google's favicon service using a bookmark hostname. In normal installed-extension operation, CanvasTab uses Chrome's extension favicon endpoint instead.
 
 ## Data Sharing
 

@@ -12,12 +12,12 @@
 
 ---
 
-## 🆕 What’s New (v2.4.0)
+## 🆕 What’s New (v2.5.0)
 
-- **In-Place Bookmark & Folder Editing** — Edit bookmark titles, URLs (with automatic link validation), and folder names directly inside each card via the quick edit button or right-click menu without shifting your layout
-- **Unified Browse & Batch Mode** — Compact **Browse / Batch** switcher with clear mode status, multi-select, **Move to Folder**, **Batch Open**, **Delete Selected**, and **Title-Only Batch Rename** (preserves original item order, keeps URLs safe, and includes a configurable warning preference)
-- **In-Place Drag-and-Drop Folder Navigation** — Navigate into and out of folders directly within the main grid while dragging, drop onto **New Folder** to create and move items in one step, or hover over **Back to Parent** to smoothly climb up multiple folder levels
-- **Smoother Long-Press & Context Menu** — Gentle radial hold indicator for picking up cards without accidentally opening folders or entering edit mode, unified card right-click actions across Visual and Manager views, and `v2.4.0` labels across all 30 languages
+- **Fluid Living UI & Zero-Flicker Transitions** — Zero-DOM-teardown in-place Batch Mode, Auto-FLIP card morphing across Card/List/Icon views and sidebar collapse, circular origin wave theme transitions, directional folder transitions, and `@starting-style` spring dialogs
+- **Command Palette, Draggable Breadcrumbs & 1-Click Controls** — `Cmd/Ctrl + K` frosted Command Palette, drag-droppable ancestor breadcrumbs, inline `[ Card | List | Icon ]` quick switcher pill, 1-click Day/Night theme toggle (`Alt+T`), and keyboard shortcuts (`Alt+1/2/3`, `Alt+←` / `Backspace`)
+- **Visual Polish, Responsive Mobile Dock & Theme-Synced Popup** — Refined slim sidebar edge handle, 2-line card titles, 2×2 folder favicon mosaics, unified top-right hover action capsule, redesigned monochrome-SVG Control Center with 2-column theme swatches, preview-first bilingual Wallpaper Manager with optional local Canvas adaptive accent, floating mobile Batch Action Dock (`<= 768px`), and full 9-theme synced toolbar popup
+- **Offline-First & MV3 CSP Clean** — Removed external Google Fonts links in favor of offline system typography, and replaced all inline `onerror=` attributes with CSP-compliant capturing error delegation (`0` Chrome Extension CSP errors)
 
 ---
 
@@ -60,7 +60,7 @@ Works on any Chromium-based browser including **Google Chrome** and **Microsoft 
 
 ## 🔒 Privacy
 
-CanvasTab does not collect or transmit bookmark and preference data to an application backend. See [PRIVACY.md](./PRIVACY.md) for full details, including third-party font requests.
+CanvasTab does not collect or transmit bookmark and preference data to an application backend. See [PRIVACY.md](./PRIVACY.md) for full details.
 
 ## 📦 Installation
 

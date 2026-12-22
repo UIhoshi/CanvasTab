@@ -1,0 +1,5 @@
+{"symAnchor":"background.js::updatePopupState","structHash":"a98b12e4be","rule":"Keep Chrome native New Tab cancel target and Edge about:blank fallback to prevent static New Tab override loops.","edge":""}
+{"symAnchor":"dashboard.js::openVisualFolderInPlace","structHash":"391019b0f3","rule":"Preserve folder scope (currentFolderId / modalActiveFolderId) across subfolder creation and post-mutation bookmark reloads.","edge":""}
+{"symAnchor":"dashboard.js::renderItems","structHash":"c7bc4ecae0","rule":"Never emit inline HTML event handlers (onerror/onclick) in MV3 markup; use data-fallback-display with capturing document error delegation.","edge":""}
+{"symAnchor":"dashboard.js::setMainMode","structHash":"5d26f8c682","rule":"Update drawer-mode active states inside setMainMode() only; never reference mode inside renderItems().","edge":""}
+{"symAnchor":"dashboard.js::setTheme","structHash":"c59e42b0bc","rule":"Immediately re-sync control-drawer theme button active states and keep .wallpaper-mask backed by var(--bg-primary).","edge":""}

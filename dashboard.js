@@ -50,7 +50,7 @@ const i18n = {
     "viewIcon": "📱 Icon",
     "searchPlaceholder": "Search bookmarks, links or folders...",
     "loadingFolders": "Loading folders...",
-    "versionTag": "v2.4.0 | Wallpaper Slideshow",
+    "versionTag": "v2.5.0 | Wallpaper Slideshow",
     "allBookmarks": "All Bookmarks",
     "folderStatsAll": "Total of {count} bookmark links collected",
     "folderStatsFolder": "Contains {folders} folders, {links} links",
@@ -118,7 +118,7 @@ const i18n = {
     "viewIcon": "📱 图标",
     "searchPlaceholder": "搜索书签、链接或关键词...",
     "loadingFolders": "加载文件夹中...",
-    "versionTag": "v2.4.0 | 幻灯壁纸版",
+    "versionTag": "v2.5.0 | 幻灯壁纸版",
     "allBookmarks": "所有书签",
     "folderStatsAll": "共收录了 {count} 个网页链接",
     "folderStatsFolder": "包含 {folders} 个子目录，{links} 个网页链接",
@@ -186,7 +186,7 @@ const i18n = {
     "viewIcon": "📱 圖標",
     "searchPlaceholder": "搜尋書籤、連結或關鍵詞...",
     "loadingFolders": "載入資料夾中...",
-    "versionTag": "v2.4.0 | 幻燈壁紙版",
+    "versionTag": "v2.5.0 | 幻燈壁紙版",
     "allBookmarks": "所有書籤",
     "folderStatsAll": "共收錄了 {count} 個網頁連結",
     "folderStatsFolder": "包含 {folders} 個子目錄，{links} 個網頁連結",
@@ -254,7 +254,7 @@ const i18n = {
     "viewIcon": "📱 Iconos",
     "searchPlaceholder": "Buscar marcadores, enlaces o carpetas...",
     "loadingFolders": "Cargando carpetas...",
-    "versionTag": "v2.4.0 | Presentación de fondo",
+    "versionTag": "v2.5.0 | Presentación de fondo",
     "allBookmarks": "Todos los marcadores",
     "folderStatsAll": "Total de {count} enlaces recopilados",
     "folderStatsFolder": "Contiene {folders} carpetas, {links} enlaces",
@@ -322,7 +322,7 @@ const i18n = {
     "viewIcon": "📱 アイコン",
     "searchPlaceholder": "ブックマーク、リンク、フォルダを検索...",
     "loadingFolders": "フォルダを読み込み中...",
-    "versionTag": "v2.4.0 | スライドショー背景",
+    "versionTag": "v2.5.0 | スライドショー背景",
     "allBookmarks": "すべてのブックマーク",
     "folderStatsAll": "合計 {count} 個のリンクが登録されています",
     "folderStatsFolder": "内訳: {folders} フォルダ、{links} リンク",
@@ -390,7 +390,7 @@ const i18n = {
     "viewIcon": "📱 아이콘",
     "searchPlaceholder": "북마크, 링크 또는 폴더 검색...",
     "loadingFolders": "폴더 로드 중...",
-    "versionTag": "v2.4.0 | 슬라이드쇼 배경",
+    "versionTag": "v2.5.0 | 슬라이드쇼 배경",
     "allBookmarks": "모든 북마크",
     "folderStatsAll": "총 {count}개의 북마크 링크 수집됨",
     "folderStatsFolder": "{folders}개 폴더, {links}개 링크 포함",
@@ -458,7 +458,7 @@ const i18n = {
     "viewIcon": "📱 Icônes",
     "searchPlaceholder": "Rechercher des favoris, liens ou dossiers...",
     "loadingFolders": "Chargement des dossiers...",
-    "versionTag": "v2.4.0 | Diaporama",
+    "versionTag": "v2.5.0 | Diaporama",
     "allBookmarks": "Tous les signets",
     "folderStatsAll": "Total de {count} liens collectés",
     "folderStatsFolder": "Contient {folders} dossiers, {links} liens",
@@ -526,7 +526,7 @@ const i18n = {
     "viewIcon": "📱 Symbole",
     "searchPlaceholder": "Lesezeichen, Links oder Ordner suchen...",
     "loadingFolders": "Ordner werden geladen...",
-    "versionTag": "v2.4.0 | Hintergrund-Diashow",
+    "versionTag": "v2.5.0 | Hintergrund-Diashow",
     "allBookmarks": "Alle Lesezeichen",
     "folderStatsAll": "Insgesamt {count} Links gesammelt",
     "folderStatsFolder": "Enthält {folders} Ordner, {links} Links",
@@ -594,7 +594,7 @@ const i18n = {
     "viewIcon": "📱 Icone",
     "searchPlaceholder": "Cerca segnalibri, link o cartelle...",
     "loadingFolders": "Caricamento cartelle...",
-    "versionTag": "v2.4.0 | Presentazione sfondo",
+    "versionTag": "v2.5.0 | Presentazione sfondo",
     "allBookmarks": "Tutti i segnalibri",
     "folderStatsAll": "Totale di {count} collegamenti raccolti",
     "folderStatsFolder": "Contiene {folders} cartelle, {links} link",
@@ -662,7 +662,7 @@ const i18n = {
     "viewIcon": "📱 Значки",
     "searchPlaceholder": "Поиск закладок, ссылок или папок...",
     "loadingFolders": "Загрузка папок...",
-    "versionTag": "v2.4.0 | Слайд-шоу обоев",
+    "versionTag": "v2.5.0 | Слайд-шоу обоев",
     "allBookmarks": "Все закладки",
     "folderStatsAll": "Всего собрано {count} ссылок",
     "folderStatsFolder": "Содержит {folders} папок, {links} ссылок",
@@ -730,7 +730,7 @@ const i18n = {
     "viewIcon": "📱 Ícones",
     "searchPlaceholder": "Pesquisar favoritos, links ou pastas...",
     "loadingFolders": "Carregando pastas...",
-    "versionTag": "v2.4.0 | Slideshow de fundo",
+    "versionTag": "v2.5.0 | Slideshow de fundo",
     "allBookmarks": "Todos os favoritos",
     "folderStatsAll": "Total de {count} links coletados",
     "folderStatsFolder": "Contém {folders} pastas, {links} links",
@@ -798,7 +798,7 @@ const i18n = {
     "viewIcon": "📱 Pictogrammen",
     "searchPlaceholder": "Zoek bladwijzers, links of mappen...",
     "loadingFolders": "Mappen laden...",
-    "versionTag": "v2.4.0 | Diavoorstelling achtergrond",
+    "versionTag": "v2.5.0 | Diavoorstelling achtergrond",
     "allBookmarks": "Alle bladwijzers",
     "folderStatsAll": "Totaal {count} links verzameld",
     "folderStatsFolder": "Bevat {folders} mappen, {links} links",
@@ -866,7 +866,7 @@ const i18n = {
     "viewIcon": "📱 Ikony",
     "searchPlaceholder": "Szukaj zakładek, linków lub folderów...",
     "loadingFolders": "Ładowanie folderów...",
-    "versionTag": "v2.4.0 | Pokaz slajdów tapet",
+    "versionTag": "v2.5.0 | Pokaz slajdów tapet",
     "allBookmarks": "Wszystkie zakładki",
     "folderStatsAll": "Łącznie zebrano {count} linków",
     "folderStatsFolder": "Zawiera {folders} folderów, {links} linków",
@@ -934,7 +934,7 @@ const i18n = {
     "viewIcon": "📱 Simge",
     "searchPlaceholder": "Yer imlerini, bağlantıları veya klasörleri ara...",
     "loadingFolders": "Klasörler yükleniyor...",
-    "versionTag": "v2.4.0 | Duvar Kağıdı Slayt Gösterisi",
+    "versionTag": "v2.5.0 | Duvar Kağıdı Slayt Gösterisi",
     "allBookmarks": "Tüm Yer İmleri",
     "folderStatsAll": "Toplam {count} bağlantı toplandı",
     "folderStatsFolder": "{folders} klasör, {links} bağlantı içeriyor",
@@ -1002,7 +1002,7 @@ const i18n = {
     "viewIcon": "📱 أيقونات",
     "searchPlaceholder": "البحث عن الإشارات المرجعية، الروابط أو المجلدات...",
     "loadingFolders": "جاري تحميل المجلدات...",
-    "versionTag": "v2.4.0 | عرض خلفيات متسلسل",
+    "versionTag": "v2.5.0 | عرض خلفيات متسلسل",
     "allBookmarks": "جميع الإشارات المرجعية",
     "folderStatsAll": "تم جمع إجمالي {count} من الروابط",
     "folderStatsFolder": "يحتوي على {folders} مجلدات، {links} روابط",
@@ -1070,7 +1070,7 @@ const i18n = {
     "viewIcon": "📱 चिह्न",
     "searchPlaceholder": "बुकमार्क, लिंक या फ़ोल्डर खोजें...",
     "loadingFolders": "फ़ोल्डर लोड हो रहे हैं...",
-    "versionTag": "v2.4.0 | वॉलपेपर स्लाइड शो",
+    "versionTag": "v2.5.0 | वॉलपेपर स्लाइड शो",
     "allBookmarks": "सभी बुकमार्क",
     "folderStatsAll": "कुल {count} लिंक एकत्रित किए गए",
     "folderStatsFolder": "इसमें {folders} फ़ोल्डर, {links} लिंक शामिल हैं",
@@ -1138,7 +1138,7 @@ const i18n = {
     "viewIcon": "📱 ไอคอน",
     "searchPlaceholder": "ค้นหาบุ๊กมาร์ก ลิงก์ หรือโฟลเดอร์...",
     "loadingFolders": "กำลังโหลดโฟลเดอร์...",
-    "versionTag": "v2.4.0 | สไลด์โชว์พื้นหลัง",
+    "versionTag": "v2.5.0 | สไลด์โชว์พื้นหลัง",
     "allBookmarks": "บุ๊กมาร์กทั้งหมด",
     "folderStatsAll": "รวบรวมลิงก์ทั้งหมด {count} รายการ",
     "folderStatsFolder": "มี {folders} โฟลเดอร์, {links} ลิงก์",
@@ -1206,7 +1206,7 @@ const i18n = {
     "viewIcon": "📱 Biểu tượng",
     "searchPlaceholder": "Tìm kiếm dấu trang, liên kết hoặc thư mục...",
     "loadingFolders": "Đang tải thư mục...",
-    "versionTag": "v2.4.0 | Trình chiếu hình nền",
+    "versionTag": "v2.5.0 | Trình chiếu hình nền",
     "allBookmarks": "Tất cả dấu trang",
     "folderStatsAll": "Tổng cộng thu thập {count} liên kết",
     "folderStatsFolder": "Chứa {folders} thư mục, {links} liên kết",
@@ -1274,7 +1274,7 @@ const i18n = {
     "viewIcon": "📱 Ikon",
     "searchPlaceholder": "Cari markah, tautan, atau folder...",
     "loadingFolders": "Memuat folder...",
-    "versionTag": "v2.4.0 | Slideshow Latar Belakang",
+    "versionTag": "v2.5.0 | Slideshow Latar Belakang",
     "allBookmarks": "Semua Markah",
     "folderStatsAll": "Total {count} tautan terkumpul",
     "folderStatsFolder": "Berisi {folders} folder, {links} tautan",
@@ -1342,7 +1342,7 @@ const i18n = {
     "viewIcon": "📱 Ikon",
     "searchPlaceholder": "Cari penanda buku, pautan, atau folder...",
     "loadingFolders": "Memuatkan folder...",
-    "versionTag": "v2.4.0 | Tayangan Slaid Latar Belakang",
+    "versionTag": "v2.5.0 | Tayangan Slaid Latar Belakang",
     "allBookmarks": "Semua Penanda Buku",
     "folderStatsAll": "Jumlah {count} pautan dikumpulkan",
     "folderStatsFolder": "Mengandungi {folders} folder, {links} pautan",
@@ -1410,7 +1410,7 @@ const i18n = {
     "viewIcon": "📱 Ikoner",
     "searchPlaceholder": "Sök efter bokmärken, länkar eller mappar...",
     "loadingFolders": "Laddar mappar...",
-    "versionTag": "v2.4.0 | Bakgrundsbilder bildspel",
+    "versionTag": "v2.5.0 | Bakgrundsbilder bildspel",
     "allBookmarks": "Alla bokmärken",
     "folderStatsAll": "Totalt {count} bokmärkeslänkar samlade",
     "folderStatsFolder": "Innehåller {folders} mappar, {links} länkar",
@@ -1478,7 +1478,7 @@ const i18n = {
     "viewIcon": "📱 Ikoner",
     "searchPlaceholder": "Søk etter bokmerker, lenker eller mapper...",
     "loadingFolders": "Laster mapper...",
-    "versionTag": "v2.4.0 | Bakgrunnsbilde lysbildefremvisning",
+    "versionTag": "v2.5.0 | Bakgrunnsbilde lysbildefremvisning",
     "allBookmarks": "Alle bokmerker",
     "folderStatsAll": "Totalt {count} bokmerkelenker samlet",
     "folderStatsFolder": "Innehåller {folders} mapper, {links} lenker",
@@ -1546,7 +1546,7 @@ const i18n = {
     "viewIcon": "📱 Ikoner",
     "searchPlaceholder": "Søg i bogmærker, links eller mapper...",
     "loadingFolders": "Indlæser mapper...",
-    "versionTag": "v2.4.0 | Baggrunds-diasshow",
+    "versionTag": "v2.5.0 | Baggrunds-diasshow",
     "allBookmarks": "Alle bogmærker",
     "folderStatsAll": "I alt {count} bogmærkelinks indsamlet",
     "folderStatsFolder": "Indeholder {folders} mapper, {links} links",
@@ -1614,7 +1614,7 @@ const i18n = {
     "viewIcon": "📱 Kuvakkeet",
     "searchPlaceholder": "Etsi kirjanmerkkejä, linkkejä tai kansioita...",
     "loadingFolders": "Ladataan kansioita...",
-    "versionTag": "v2.4.0 | Taustakuvan diaesitys",
+    "versionTag": "v2.5.0 | Taustakuvan diaesitys",
     "allBookmarks": "Kaikki kirjanmerkit",
     "folderStatsAll": "Yhteensä {count} kirjanmerkkilinkkiä kerätty",
     "folderStatsFolder": "Sisältää {folders} kansiota, {links} linkkiä",
@@ -1682,7 +1682,7 @@ const i18n = {
     "viewIcon": "📱 Ikony",
     "searchPlaceholder": "Hledat záložky, odkazy nebo složky...",
     "loadingFolders": "Načítání složek...",
-    "versionTag": "v2.4.0 | Prezentace tapet",
+    "versionTag": "v2.5.0 | Prezentace tapet",
     "allBookmarks": "Všechny záložky",
     "folderStatsAll": "Celkem shromážděno {count} odkazů záložek",
     "folderStatsFolder": "Obsahuje {folders} složek, {links} odkazů",
@@ -1750,7 +1750,7 @@ const i18n = {
     "viewIcon": "📱 Εικονίδια",
     "searchPlaceholder": "Αναζήτηση σελιδοδεικτών, συνδέσμων ή φακέλων...",
     "loadingFolders": "Φόρτωση φακέλων...",
-    "versionTag": "v2.4.0 | Παρουσίαση φόντου",
+    "versionTag": "v2.5.0 | Παρουσίαση φόντου",
     "allBookmarks": "Όλοι οι σελιδοδείκτες",
     "folderStatsAll": "Συνολικά συλλέχθηκαν {count} σύνδεσμοι σελιδοδεικτών",
     "folderStatsFolder": "Περιέχει {folders} φακέλους, {links} συνδέσμους",
@@ -1818,7 +1818,7 @@ const i18n = {
     "viewIcon": "📱 סמלים",
     "searchPlaceholder": "חיפוש סימניות, קישורים או תיקיות...",
     "loadingFolders": "טוען תיקיות...",
-    "versionTag": "v2.4.0 | מצגת רקעים",
+    "versionTag": "v2.5.0 | מצגת רקעים",
     "allBookmarks": "כל הסימניות",
     "folderStatsAll": "סך הכל נאספו {count} קישורי סימניות",
     "folderStatsFolder": "מכיל {folders} תיקיות, {links} קישורים",
@@ -1886,7 +1886,7 @@ const i18n = {
     "viewIcon": "📱 Ikonok",
     "searchPlaceholder": "Könyvjelzők, linkek vagy mappák keresése...",
     "loadingFolders": "Mappák betöltése...",
-    "versionTag": "v2.4.0 | Háttérkép diavetítés",
+    "versionTag": "v2.5.0 | Háttérkép diavetítés",
     "allBookmarks": "Összes könyvjelző",
     "folderStatsAll": "Összesen {count} könyvjelző link összegyűjtve",
     "folderStatsFolder": "{folders} mappát, {links} linket tartalmaz",
@@ -1954,7 +1954,7 @@ const i18n = {
     "viewIcon": "📱 Pictograme",
     "searchPlaceholder": "Caută semne de carte, linkuri sau dosare...",
     "loadingFolders": "Se încarcă dosarele...",
-    "versionTag": "v2.4.0 | Prezentare imagini de fundal",
+    "versionTag": "v2.5.0 | Prezentare imagini de fundal",
     "allBookmarks": "Toate semnele de carte",
     "folderStatsAll": "Total de {count} linkuri colectate",
     "folderStatsFolder": "Conține {folders} dosare, {links} linkuri",
@@ -2022,7 +2022,7 @@ const i18n = {
     "viewIcon": "📱 Значки",
     "searchPlaceholder": "Пошук закладок, посилань або папок...",
     "loadingFolders": "Завантаження папок...",
-    "versionTag": "v2.4.0 | Слайд-шоу шпалер",
+    "versionTag": "v2.5.0 | Слайд-шоу шпалер",
     "allBookmarks": "Усі закладки",
     "folderStatsAll": "Всього зібрано {count} посилань",
     "folderStatsFolder": "Містить {folders} папок, {links} посилань",
@@ -2105,15 +2105,15 @@ const SVGS = {
 };
 
 const THEMES_LIST = [
-  { id: 'auto', name: 'Auto (Day/Night)', nameZh: '日夜自动', color: 'linear-gradient(135deg, #ffffff 50%, #06070a 50%)' },
-  { id: 'dark', name: 'Midnight Dark', nameZh: '极夜暗黑', color: '#06070a' },
-  { id: 'light', name: 'Light Glass', nameZh: '晨曦明亮', color: '#ffffff' },
-  { id: 'aurora', name: 'Neon Aurora', nameZh: '极光流彩', color: '#ec4899' },
-  { id: 'ocean', name: 'Deep Ocean', nameZh: '深海幽蓝', color: '#06b6d4' },
-  { id: 'forest', name: 'Forest Green', nameZh: '森野绿意', color: '#10b981' },
-  { id: 'sunset', name: 'Sunset Orange', nameZh: '落日余晖', color: '#f97316' },
-  { id: 'sakura', name: 'Sakura Rose', nameZh: '樱色浪漫', color: '#db2777' },
-  { id: 'cyberpunk', name: 'Cyberpunk Neon', nameZh: '赛博朋克', color: '#facc15' }
+  { id: 'auto', name: 'Auto (Day/Night)', nameZh: '日夜自动', color: 'linear-gradient(135deg, #ffffff 50%, #06070a 50%)', bg: '#f0f2f5', accent: '#0d0f18' },
+  { id: 'dark', name: 'Midnight Dark', nameZh: '极夜暗黑', color: '#06070a', bg: '#0b0d14', accent: '#8b5cf6' },
+  { id: 'light', name: 'Light Glass', nameZh: '晨曦明亮', color: '#ffffff', bg: '#eef2f6', accent: '#6366f1' },
+  { id: 'aurora', name: 'Neon Aurora', nameZh: '极光流彩', color: '#ec4899', bg: '#0b0c18', accent: '#ec4899' },
+  { id: 'ocean', name: 'Deep Ocean', nameZh: '深海幽蓝', color: '#06b6d4', bg: '#071422', accent: '#06b6d4' },
+  { id: 'forest', name: 'Forest Green', nameZh: '森野绿意', color: '#10b981', bg: '#061910', accent: '#10b981' },
+  { id: 'sunset', name: 'Sunset Orange', nameZh: '落日余晖', color: '#f97316', bg: '#1a0c0c', accent: '#f97316' },
+  { id: 'sakura', name: 'Sakura Rose', nameZh: '樱色浪漫', color: '#db2777', bg: '#1a0a14', accent: '#ec4899' },
+  { id: 'cyberpunk', name: 'Cyberpunk Neon', nameZh: '赛博朋克', color: '#facc15', bg: '#041421', accent: '#facc15' }
 ];
 
 const LANGUAGES_LIST = [
@@ -2474,10 +2474,17 @@ function applyTranslations() {
   const txtSecModeDesc = document.getElementById('txt-sec-mode-desc');
   if (txtSecModeDesc) txtSecModeDesc.textContent = t.secModeDesc;
 
-  const manageBtn = document.querySelector('#drawer-mode-switcher [data-mode="manage"]');
-  if (manageBtn) manageBtn.textContent = t.manageMode;
-  const visualBtn = document.querySelector('#drawer-mode-switcher [data-mode="visual"]');
-  if (visualBtn) visualBtn.textContent = t.visualMode;
+  const setBtnLabel = (selector, textVal) => {
+    const btn = document.querySelector(selector);
+    if (!btn) return;
+    const cleaned = String(textVal || '').replace(/^[\p{Extended_Pictographic}\uFE0F\u200D\s]+/u, '').trim() || textVal;
+    const labelEl = btn.querySelector('.drawer-opt-label');
+    if (labelEl) labelEl.textContent = cleaned;
+    else btn.textContent = cleaned;
+  };
+
+  setBtnLabel('#drawer-mode-switcher [data-mode="manage"]', t.manageMode);
+  setBtnLabel('#drawer-mode-switcher [data-mode="visual"]', t.visualMode);
 
   // 搜索栏布局
   const txtSecLayout = document.getElementById('txt-sec-layout');
@@ -2485,12 +2492,9 @@ function applyTranslations() {
   const txtSecLayoutDesc = document.getElementById('txt-sec-layout-desc');
   if (txtSecLayoutDesc) txtSecLayoutDesc.textContent = t.secLayoutDesc;
 
-  const layoutBtn1 = document.querySelector('#drawer-layout-switcher [data-layout="google-visual"]');
-  if (layoutBtn1) layoutBtn1.textContent = t.layoutGoogleVisual;
-  const layoutBtn2 = document.querySelector('#drawer-layout-switcher [data-layout="google-collapse"]');
-  if (layoutBtn2) layoutBtn2.textContent = t.layoutGoogleCollapse;
-  const layoutBtn3 = document.querySelector('#drawer-layout-switcher [data-layout="pure-visual"]');
-  if (layoutBtn3) layoutBtn3.textContent = t.layoutPureVisual;
+  setBtnLabel('#drawer-layout-switcher [data-layout="google-visual"]', t.layoutGoogleVisual);
+  setBtnLabel('#drawer-layout-switcher [data-layout="google-collapse"]', t.layoutGoogleCollapse);
+  setBtnLabel('#drawer-layout-switcher [data-layout="pure-visual"]', t.layoutPureVisual);
 
   // 书签显示样式
   const txtSecView = document.getElementById('txt-sec-view');
@@ -2498,12 +2502,9 @@ function applyTranslations() {
   const txtSecViewDesc = document.getElementById('txt-sec-view-desc');
   if (txtSecViewDesc) txtSecViewDesc.textContent = t.secViewDesc;
 
-  const viewCardBtn = document.querySelector('#drawer-view-switcher [data-view="card"]');
-  if (viewCardBtn) viewCardBtn.textContent = t.viewCard;
-  const viewListBtn = document.querySelector('#drawer-view-switcher [data-view="list"]');
-  if (viewListBtn) viewListBtn.textContent = t.viewList;
-  const viewIconBtn = document.querySelector('#drawer-view-switcher [data-view="icon"]');
-  if (viewIconBtn) viewIconBtn.textContent = t.viewIcon;
+  setBtnLabel('#drawer-view-switcher [data-view="card"]', t.viewCard);
+  setBtnLabel('#drawer-view-switcher [data-view="list"]', t.viewList);
+  setBtnLabel('#drawer-view-switcher [data-view="icon"]', t.viewIcon);
 
   // 个性化主题
   const txtSecTheme = document.getElementById('txt-sec-theme');
@@ -2521,10 +2522,19 @@ function applyTranslations() {
   const txtWpDrawerDesc = document.getElementById('txt-wallpaper-drawer-desc');
   if (txtWpDrawerDesc) txtWpDrawerDesc.textContent = t.wallpaperDrawerDesc;
 
-  const btnUploadBg = document.getElementById('drawer-bg-upload-trigger');
-  if (btnUploadBg) btnUploadBg.textContent = t.btnUploadBg;
-  const btnManageBg = document.getElementById('drawer-bg-manage-btn');
-  if (btnManageBg) btnManageBg.textContent = t.btnManageBg;
+  const btnUploadBgLabel = document.querySelector('#drawer-bg-upload-trigger .drawer-opt-label') || document.getElementById('drawer-bg-upload-trigger');
+  if (btnUploadBgLabel) btnUploadBgLabel.textContent = t.btnUploadBg;
+  const btnManageBgLabel = document.querySelector('#drawer-bg-manage-btn .drawer-opt-label') || document.getElementById('drawer-bg-manage-btn');
+  if (btnManageBgLabel) btnManageBgLabel.textContent = t.btnManageBg;
+  const txtSecTools = document.getElementById('txt-sec-tools');
+  if (txtSecTools) txtSecTools.textContent = currentLang.startsWith('zh') ? '标签页与工具' : 'Tabs & Tools';
+  const cmdInput = document.getElementById('cmd-palette-input');
+  if (cmdInput) cmdInput.placeholder = currentLang.startsWith('zh') ? '搜索书签或输入命令...' : 'Search bookmarks or type a command...';
+  const cmdHint = currentLang.startsWith('zh') ? '命令面板 (Ctrl/Cmd+K)' : 'Command Palette (Ctrl/Cmd+K)';
+  ['cmd-k-trigger-btn', 'search-cmd-k-btn'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.title = cmdHint;
+  });
 
   const newtabStatusRowLabel = document.querySelector('#drawer-homepage-status-row span:first-child');
   if (newtabStatusRowLabel) newtabStatusRowLabel.textContent = t.newtabStatusLabel;
@@ -2539,10 +2549,12 @@ function applyTranslations() {
 
   // 4. 壁纸管理弹窗 (Gallery Manager Modal) 翻译
   const txtWpManagerTitle = document.getElementById('txt-wp-manager-title');
-  if (txtWpManagerTitle) txtWpManagerTitle.textContent = t.drawerTitle;
+  if (txtWpManagerTitle) txtWpManagerTitle.textContent = currentLang.startsWith('zh') ? '背景壁纸库管理' : 'Wallpaper Gallery';
 
   const txtWpManagerDesc = document.getElementById('txt-wp-manager-desc');
-  if (txtWpManagerDesc) txtWpManagerDesc.textContent = t.wallpaperDrawerDesc;
+  if (txtWpManagerDesc) txtWpManagerDesc.textContent = currentLang.startsWith('zh')
+    ? '最多可上传 15 张自定义壁纸，支持自动轮播与提取壁纸主色。'
+    : 'Upload up to 15 custom wallpapers with auto slideshow and optional adaptive accent color.';
 
   const wpManagerText = (id, textVal) => {
     const el = document.getElementById(id);
@@ -2550,8 +2562,10 @@ function applyTranslations() {
   };
 
   wpManagerText('txt-wp-playback-title', currentLang.startsWith('zh') ? '播放设置' : 'Playback settings');
-  wpManagerText('txt-wp-playback-desc', currentLang.startsWith('zh') ? '在二处控制壁纸循环模式' : 'Configure wallpaper automatic loop.');
-  wpManagerText('txt-wp-display-title', t.secWallpaper);
+  wpManagerText('txt-wp-playback-desc', currentLang.startsWith('zh') ? '在此配置壁纸自动切换' : 'Configure automatic wallpaper switching.');
+  wpManagerText('txt-wp-display-title', currentLang.startsWith('zh') ? '壁纸显示' : 'Wallpaper display');
+  wpManagerText('txt-wp-adaptive-accent', currentLang.startsWith('zh') ? '提取壁纸主色' : 'Adaptive accent');
+  wpManagerText('wp-manager-quick-upload-btn', t.btnUploadBg);
   wpManagerText('txt-wp-display-desc', t.wallpaperDrawerDesc);
   wpManagerText('txt-wp-enable', currentLang.startsWith('zh') ? '启用壁纸' : 'Enable wallpaper');
   wpManagerText('txt-wp-fit', currentLang.startsWith('zh') ? '背景模式' : 'Background mode');
@@ -2659,9 +2673,13 @@ function renderNewtabState(isEnabled) {
   const drawerNewtabToggle = document.getElementById('drawer-btn-newtab-toggle');
   const t = i18n[currentLang] || i18n.en;
 
-  // 1. 始终保持顶部主按钮显示，更新内容与状态类名以展示已设置/取消接管交互
+  // 1. 已接管时隐藏顶部绿色勾选按钮以精简界面；未接管时显示方便一键开启
+  const floatingGroup = document.getElementById('floating-control-group');
+  if (floatingGroup) {
+    floatingGroup.classList.toggle('is-homepage-taken-over', Boolean(isEnabled));
+  }
   if (btn) {
-    btn.style.display = 'flex';
+    btn.style.display = isEnabled ? 'none' : 'flex';
     if (isEnabled) {
       btn.classList.add('is-homepage-active'); // 复用原本的 CSS 高亮样式
       btn.innerHTML = `
@@ -3352,7 +3370,7 @@ function renderRecentVisits() {
     card.title = item.title;
     card.innerHTML = `
       <span class="recent-visit-favicon">
-        <img src="${escapeHtml(getBookmarkFaviconUrl(item.url, hostname))}" alt="" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <img src="${escapeHtml(getBookmarkFaviconUrl(item.url, hostname))}" alt="" data-fallback-display="flex">
         <span class="recent-visit-fallback">${escapeHtml((item.title || '?').charAt(0).toUpperCase())}</span>
       </span>
       <span class="recent-visit-copy">
@@ -3504,28 +3522,45 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
 
     const isSystemFolder = isSystemFolderNode(folder);
     const isSelected = selectedVisualItemKeys.has(getVisualItemKey('folder', folder.id));
+    const folderPreviewItems = getFolderPreviewBookmarks(folder.id, 4);
+    const folderIconHtml = folderPreviewItems.length >= 2
+      ? `<div class="folder-mosaic-grid" aria-hidden="true">${folderPreviewItems.map(item => {
+          const h = getBookmarkHostname(item.url);
+          const fUrl = getBookmarkFaviconUrl(item.url, h);
+          const ch = escapeHtml((item.title || h || '?').charAt(0).toUpperCase());
+          return `<span class="folder-mosaic-cell"><img class="folder-mosaic-img" src="${fUrl}" data-fallback-display="inline" alt=""><span class="folder-mosaic-letter" style="display:none;">${ch}</span></span>`;
+        }).join('')}</div>`
+      : folderPreviewItems.length === 1
+        ? (() => {
+            const item = folderPreviewItems[0];
+            const h = getBookmarkHostname(item.url);
+            const fUrl = getBookmarkFaviconUrl(item.url, h);
+            const ch = escapeHtml((item.title || h || '?').charAt(0).toUpperCase());
+            return `<div class="folder-single-preview" aria-hidden="true"><img src="${fUrl}" data-fallback-display="inline" alt=""><span class="folder-single-preview-letter" style="display:none;">${ch}</span></div>`;
+          })()
+        : `<div class="favicon-wrapper"><span class="favicon-fallback">${SVGS.folder}</span></div>`;
 
     card.innerHTML = `
-      <div class="card-actions" style="position: absolute; top: 12px; right: 12px; display: flex; gap: 6px; opacity: 0; transition: opacity 0.2s ease; z-index: 10;">
-        <button class="card-action-btn add-subfolder-btn" title="${currentLang.startsWith('zh') ? '新建子文件夹' : 'Create Subfolder'}" data-id="${folder.id}">
-          <svg style="width:13px;height:13px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      <div class="card-actions card-action-pill">
+        <button class="card-action-btn add-subfolder-btn" type="button" title="${currentLang.startsWith('zh') ? '新建子文件夹' : 'Create Subfolder'}" data-id="${folder.id}">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
         </button>
         ${!isSystemFolder ? `
-        <button class="card-action-btn rename-folder-btn" title="${currentLang.startsWith('zh') ? '重命名文件夹' : 'Rename Folder'}" data-id="${folder.id}">
-          <svg style="width:13px;height:13px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        <button class="card-action-btn rename-folder-btn" type="button" title="${currentLang.startsWith('zh') ? '重命名文件夹' : 'Rename Folder'}" data-id="${folder.id}">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
         </button>
-        ${!isVisualManagementSurface ? `
-          <button class="card-action-btn delete-folder-btn" title="${currentLang.startsWith('zh') ? '删除此文件夹' : 'Delete Folder'}" data-id="${folder.id}">
-            <svg style="width:13px;height:13px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2 2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+        ${isVisualManagementSurface ? `
+          <button class="visual-delete-corner" type="button" title="${currentLang.startsWith('zh') ? '删除此文件夹' : 'Delete folder'}" aria-label="${currentLang.startsWith('zh') ? '删除此文件夹' : 'Delete folder'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
+        ` : `
+          <button class="card-action-btn delete-folder-btn" type="button" title="${currentLang.startsWith('zh') ? '删除此文件夹' : 'Delete Folder'}" data-id="${folder.id}">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
           </button>
-        ` : ''}
+        `}
         ` : ''}
       </div>
-      ${(isVisualManagementSurface || (isBatchSelectionMode && isBatchManagementSurface)) && !isSystemFolder ? `<span class="visual-selection-marker ${isSelected ? 'is-selected' : ''}" aria-hidden="true">${SVGS.check}</span>${isVisualManagementSurface ? `<button class="visual-delete-corner" type="button" title="${currentLang.startsWith('zh') ? '删除此文件夹' : 'Delete folder'}" aria-label="${currentLang.startsWith('zh') ? '删除此文件夹' : 'Delete folder'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2 2V6m3 0V4a2 2 0 0 1 2 2v2"/></svg></button>` : ''}` : ''}
+      ${isBatchManagementSurface && !isSystemFolder ? `<span class="visual-selection-marker ${isSelected ? 'is-selected' : ''}" aria-hidden="true">${SVGS.check}</span>` : ''}
       <div class="card-top">
-        <div class="favicon-wrapper">
-          <span class="favicon-fallback">${SVGS.folder}</span>
-        </div>
+        ${folderIconHtml}
         <div class="bookmark-title">${escapeHtml(folder.title || '...')}</div>
       </div>
       <div class="folder-card-indicator">${textBadge}</div>
@@ -3623,19 +3658,20 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
 
     grid.appendChild(card);
 
-    if (isVisualManagementSurface) {
+    if (isVisualManagementSurface && !isSystemFolder) {
       card.classList.toggle('is-visual-selected', isSelected);
       card.classList.add('visual-management-card');
       card.classList.toggle('is-batch-selectable', isBatchSelectionMode);
-      card.querySelector('.visual-delete-corner').addEventListener('click', event => {
+      const delBtn = card.querySelector('.visual-delete-corner');
+      if (delBtn) delBtn.addEventListener('click', event => {
         event.preventDefault();
         event.stopPropagation();
         handleDeleteVisualFolder(folder.id);
       });
-    } else if (isBatchSelectionMode && isBatchManagementSurface && !isSystemFolder) {
+    } else if (isBatchManagementSurface && !isSystemFolder) {
       card.classList.toggle('is-visual-selected', isSelected);
       card.classList.add('visual-management-card');
-      card.classList.add('is-batch-selectable');
+      card.classList.toggle('is-batch-selectable', isBatchSelectionMode);
     }
     if (isBatchManagementSurface && !isSystemFolder) {
       attachLongPressToCard(card, 'folder', folder.id);
@@ -3695,7 +3731,7 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
     const bookmarkCardContent = `
       <div class="card-top">
         <div class="favicon-wrapper">
-          <img class="favicon-img" src="${faviconUrl}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="">
+          <img class="favicon-img" src="${faviconUrl}" data-fallback-display="flex" alt="">
           <span class="favicon-fallback" style="display: none;">${initial}</span>
         </div>
         <div class="bookmark-title">${escapeHtml(bookmark.title || 'No Title')}</div>
@@ -3704,17 +3740,18 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
     `;
 
     const editBookmarkBtnHtml = isBatchManagementSurface
-      ? `<div class="card-actions" style="position: absolute; top: 12px; right: 12px; display: flex; gap: 6px; opacity: 0; transition: opacity 0.2s ease; z-index: 10;">
+      ? `<div class="card-actions card-action-pill">
           <button class="card-action-btn edit-card-btn" type="button" title="${currentLang.startsWith('zh') ? '编辑名称与链接' : 'Edit'}" data-id="${bookmark.id}">
-            <svg style="width:13px;height:13px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
           </button>
+          ${isVisualManagementSurface ? `<button class="visual-delete-corner" type="button" title="${currentLang.startsWith('zh') ? '删除此链接' : 'Delete link'}" aria-label="${currentLang.startsWith('zh') ? '删除此链接' : 'Delete link'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>` : ''}
         </div>`
       : '';
     card.innerHTML = isManagedBookmarkSurface
-      ? `${editBookmarkBtnHtml}<a class="visual-bookmark-link" href="${escapeHtml(bookmark.url)}" target="_blank" rel="noopener">${bookmarkCardContent}</a>${(isVisualManagementSurface || isBatchSelectionMode) ? `<span class="visual-selection-marker ${isSelected ? 'is-selected' : ''}" aria-hidden="true">${SVGS.check}</span>` : ''}${isVisualManagementSurface ? `<button class="visual-delete-corner" type="button" title="${currentLang.startsWith('zh') ? '删除此链接' : 'Delete link'}" aria-label="${currentLang.startsWith('zh') ? '删除此链接' : 'Delete link'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2 2V6m3 0V4a2 2 0 0 1 2 2v2"/></svg></button>` : ''}`
+      ? `${editBookmarkBtnHtml}<a class="visual-bookmark-link" href="${escapeHtml(bookmark.url)}" target="_blank" rel="noopener">${bookmarkCardContent}</a><span class="visual-selection-marker ${isSelected ? 'is-selected' : ''}" aria-hidden="true">${SVGS.check}</span>`
       : bookmarkCardContent;
 
-    if (isVisualManagementSurface) {
+    if (isManagedBookmarkSurface) {
       card.classList.toggle('is-visual-selected', isSelected);
       card.classList.add('visual-management-card');
       card.classList.toggle('is-batch-selectable', isBatchSelectionMode);
@@ -3731,29 +3768,14 @@ function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
         }
         recordRecentVisit(bookmark);
       });
-      card.querySelector('.visual-delete-corner').addEventListener('click', event => {
-        event.preventDefault();
-        event.stopPropagation();
-        handleDeleteBookmark(bookmark.id);
-      });
-    } else if (isBatchSelectionMode && isBatchManagementSurface) {
-      card.classList.toggle('is-visual-selected', isSelected);
-      card.classList.add('visual-management-card');
-      card.classList.add('is-batch-selectable');
-      card.querySelector('.visual-bookmark-link').addEventListener('click', event => {
-        event.preventDefault();
-        if (Date.now() < suppressCardClickUntil || card.classList.contains('is-inline-editing')) return;
-        toggleVisualItemSelection('bookmark', bookmark.id);
-      });
-    } else if (isBatchManagementSurface) {
-      card.querySelector('.visual-bookmark-link').addEventListener('click', event => {
-        if (Date.now() < suppressCardClickUntil || card.classList.contains('is-inline-editing')) {
+      if (isVisualManagementSurface) {
+        const delBtn = card.querySelector('.visual-delete-corner');
+        if (delBtn) delBtn.addEventListener('click', event => {
           event.preventDefault();
           event.stopPropagation();
-          return;
-        }
-        recordRecentVisit(bookmark);
-      });
+          handleDeleteBookmark(bookmark.id);
+        });
+      }
     } else {
       card.addEventListener('click', () => recordRecentVisit(bookmark));
     }
@@ -3840,23 +3862,52 @@ function refreshVisualManagementSurface() {
   }
 }
 
+function getActiveCardSurfaceGrid() {
+  const modalOverlay = document.getElementById('folder-modal-overlay');
+  if (modalOverlay?.classList.contains('active') && modalActiveFolderId) {
+    return { grid: document.getElementById('modal-cards-grid'), id: 'modal-cards-grid' };
+  }
+  return { grid: document.getElementById('cards-grid'), id: 'cards-grid' };
+}
+
+function syncBatchModeInPlace() {
+  const { grid, id } = getActiveCardSurfaceGrid();
+  if (!grid) return;
+  grid.querySelectorAll('.bookmark-card[data-id], .folder-card[data-id]').forEach(card => {
+    const type = card.dataset.type;
+    const itemId = card.dataset.id;
+    if (!type || !itemId) return;
+    if (type === 'folder') {
+      const folder = getFolderById(itemId);
+      if (isSystemFolderNode(folder)) return;
+    }
+    const isSel = isBatchSelectionMode && selectedVisualItemKeys.has(getVisualItemKey(type, itemId));
+    card.classList.toggle('is-batch-selectable', isBatchSelectionMode);
+    card.classList.toggle('is-visual-selected', isSel);
+    const marker = card.querySelector('.visual-selection-marker');
+    if (marker) marker.classList.toggle('is-selected', isSel);
+  });
+  const isBatchSurface = id === 'cards-grid' || (currentMode === 'visual' && id === 'modal-cards-grid');
+  renderBatchModeToolbar(grid, id, isBatchSurface);
+}
+
 function toggleVisualItemSelection(type, id) {
   const target = getVisualTarget(type, id);
   if (!target) return;
   const key = getVisualItemKey(type, id);
   if (selectedVisualItemKeys.has(key)) selectedVisualItemKeys.delete(key);
   else selectedVisualItemKeys.add(key);
-  refreshVisualManagementSurface();
+  syncBatchModeInPlace();
 }
 
 function enterBatchSelection() {
   isBatchSelectionMode = true;
-  refreshVisualManagementSurface();
+  syncBatchModeInPlace();
 }
 
 function exitBatchSelection() {
   clearBatchSelectionForNavigation();
-  refreshVisualManagementSurface();
+  syncBatchModeInPlace();
 }
 
 function renderBatchModeToolbar(grid, targetContainerId, isBatchManagementSurface) {
@@ -3867,76 +3918,137 @@ function renderBatchModeToolbar(grid, targetContainerId, isBatchManagementSurfac
     return;
   }
 
-  const toolbar = previousToolbar || document.createElement('div');
-  toolbar.id = toolbarId;
-  toolbar.className = `batch-mode-toolbar ${isBatchSelectionMode ? 'is-active' : ''}`;
+  const isZh = currentLang.startsWith('zh');
   const orderedSelected = getOrderedSelectedTargets();
   const selectedCount = orderedSelected.length;
   const selectedBookmarksCount = orderedSelected.filter(item => item.type === 'bookmark').length;
   const allSelected = currentRenderedOrder.length > 0 && currentRenderedOrder.every(item =>
     selectedVisualItemKeys.has(getVisualItemKey(item.type, item.id))
   );
-  const isZh = currentLang.startsWith('zh');
+  const viewIdx = viewMode === 'list' ? 1 : (viewMode === 'icon' ? 2 : 0);
 
-  const segmentedHtml = `
-    <div class="mode-segmented-control" role="group" aria-label="${isZh ? '操作模式切换' : 'Operation mode'}">
-      <button type="button" class="mode-seg-btn ${!isBatchSelectionMode ? 'is-active' : ''}" data-batch-mode-action="browse" aria-pressed="${!isBatchSelectionMode}">
-        ${isZh ? '浏览模式' : 'Browse'}
-      </button>
-      <button type="button" class="mode-seg-btn ${isBatchSelectionMode ? 'is-active' : ''}" data-batch-mode-action="batch" aria-pressed="${isBatchSelectionMode}">
-        ${isZh ? '批量模式' : 'Batch'}
-      </button>
-    </div>
-  `;
-
-  if (isBatchSelectionMode) {
+  let toolbar = previousToolbar;
+  if (!toolbar || toolbar.dataset.toolbarBuilt !== '1') {
+    toolbar = toolbar || document.createElement('div');
+    toolbar.id = toolbarId;
+    toolbar.dataset.toolbarBuilt = '1';
     toolbar.innerHTML = `
-      ${segmentedHtml}
-      <span class="batch-selection-count">${isZh ? `已选 ${selectedCount} 项` : `${selectedCount} selected`}</span>
-      <span class="mode-bar-divider" aria-hidden="true"></span>
-      <div class="batch-actions-group">
-        <button type="button" class="batch-action-btn" data-batch-mode-action="toggle-all" ${currentRenderedOrder.length ? '' : 'disabled'}>
-          ${allSelected ? (isZh ? '取消全选' : 'Clear all') : (isZh ? '全选' : 'Select all')}
-        </button>
-        <button type="button" class="batch-action-btn" data-batch-mode-action="rename" ${selectedCount ? '' : 'disabled'}>
-          ${isZh ? '批量改名' : 'Batch rename'}
-        </button>
-        <button type="button" class="batch-action-btn" data-batch-mode-action="move" ${selectedCount ? '' : 'disabled'}>
-          ${isZh ? '移动到…' : 'Move to…'}
-        </button>
-        <button type="button" class="batch-action-btn" data-batch-mode-action="open" ${selectedBookmarksCount ? '' : 'disabled'}>
-          ${isZh ? '批量打开' : 'Open links'}
-        </button>
-        <button type="button" class="batch-action-btn is-danger" data-batch-mode-action="delete" ${selectedCount ? '' : 'disabled'}>
-          ${isZh ? '删除已选' : 'Delete'}
-        </button>
-        <button type="button" class="batch-action-btn" data-batch-mode-action="exit">
-          ${isZh ? '退出' : 'Exit'} <kbd class="batch-action-kbd">Esc</kbd>
-        </button>
+      <div class="mode-segmented-control" role="group" aria-label="${isZh ? '操作模式切换' : 'Operation mode'}">
+        <span class="mode-seg-indicator" aria-hidden="true"></span>
+        <button type="button" class="mode-seg-btn" data-batch-mode-action="browse"></button>
+        <button type="button" class="mode-seg-btn" data-batch-mode-action="batch"></button>
       </div>
+      <div class="quick-view-switcher" data-view-idx="${viewIdx}" role="group" aria-label="${isZh ? '视图样式切换' : 'View mode'}">
+        <span class="quick-view-indicator" aria-hidden="true"></span>
+        <button type="button" class="quick-view-btn" data-quick-view="card" title="${isZh ? '卡片视图 (Alt+1)' : 'Card view (Alt+1)'}" aria-label="${isZh ? '卡片视图' : 'Card view'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="4" width="8" height="7" rx="1.5"/><rect x="3" y="13" width="8" height="7" rx="1.5"/><rect x="13" y="13" width="8" height="7" rx="1.5"/></svg></button>
+        <button type="button" class="quick-view-btn" data-quick-view="list" title="${isZh ? '列表视图 (Alt+2)' : 'List view (Alt+2)'}" aria-label="${isZh ? '列表视图' : 'List view'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="20" y2="12"/><line x1="8" y1="18" x2="20" y2="18"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg></button>
+        <button type="button" class="quick-view-btn" data-quick-view="icon" title="${isZh ? '图标视图 (Alt+3)' : 'Icon view (Alt+3)'}" aria-label="${isZh ? '图标视图' : 'Icon view'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.2"/><circle cx="12" cy="6" r="2.2"/><circle cx="18" cy="6" r="2.2"/><circle cx="6" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="18" cy="12" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="12" cy="18" r="2.2"/><circle cx="18" cy="18" r="2.2"/></svg></button>
+      </div>
+      <div class="mode-bar-dynamic-slot"></div>
     `;
-  } else {
-    toolbar.innerHTML = `
-      ${segmentedHtml}
-      <span class="mode-bar-divider" aria-hidden="true"></span>
-      <span class="mode-bar-hint">${isZh ? '右键编辑 · 拖动整理' : 'Right-click edit · Drag to organize'}</span>
-    `;
+    toolbar.onclick = event => {
+      const qv = event.target.closest('[data-quick-view]')?.dataset.quickView;
+      if (qv) {
+        setViewMode(qv);
+        return;
+      }
+      const action = event.target.closest('[data-batch-mode-action]')?.dataset.batchModeAction;
+      if (!action) return;
+      if (action === 'browse' || action === 'exit') exitBatchSelection();
+      else if (action === 'batch') enterBatchSelection();
+      else if (action === 'toggle-all') toggleSelectAllCurrentItems();
+      else if (action === 'rename') openBatchRenameDialog();
+      else if (action === 'move') {
+        const targets = getOrderedSelectedTargets();
+        if (targets.length) openMoveItemsDialog(targets);
+      } else if (action === 'open') handleBatchOpenSelected();
+      else if (action === 'delete') handleDeleteSelectedVisualItems();
+    };
   }
 
-  if (!previousToolbar) grid.before(toolbar);
-  toolbar.onclick = event => {
-    const action = event.target.closest('[data-batch-mode-action]')?.dataset.batchModeAction;
-    if (!action) return;
-    if (action === 'browse' || action === 'exit') exitBatchSelection();
-    else if (action === 'batch') enterBatchSelection();
-    else if (action === 'toggle-all') toggleSelectAllCurrentItems();
-    else if (action === 'rename') openBatchRenameDialog();
-    else if (action === 'move') {
-      const targets = getOrderedSelectedTargets();
-      if (targets.length) openMoveItemsDialog(targets);
-    } else if (action === 'open') handleBatchOpenSelected();
-    else if (action === 'delete') handleDeleteSelectedVisualItems();
-  };
+  toolbar.className = `batch-mode-toolbar ${isBatchSelectionMode ? 'is-active' : ''}`;
+  if (!toolbar.parentElement || toolbar.nextElementSibling !== grid) {
+    grid.before(toolbar);
+  }
+
+  // Update persistent sliding mode pill in-place (triggers smooth FLIP slide!)
+  const segCtrl = toolbar.querySelector('.mode-segmented-control');
+  if (segCtrl) segCtrl.classList.toggle('is-batch', isBatchSelectionMode);
+  const browseBtn = toolbar.querySelector('[data-batch-mode-action="browse"]');
+  const batchBtn = toolbar.querySelector('[data-batch-mode-action="batch"]');
+  if (browseBtn) {
+    browseBtn.classList.toggle('is-active', !isBatchSelectionMode);
+    browseBtn.setAttribute('aria-pressed', String(!isBatchSelectionMode));
+    browseBtn.textContent = isZh ? '浏览模式' : 'Browse';
+  }
+  if (batchBtn) {
+    batchBtn.classList.toggle('is-active', isBatchSelectionMode);
+    batchBtn.setAttribute('aria-pressed', String(isBatchSelectionMode));
+    batchBtn.textContent = isZh ? '批量模式' : 'Batch';
+  }
+
+  // Update persistent quick view switcher pill in-place
+  const qvCtrl = toolbar.querySelector('.quick-view-switcher');
+  if (qvCtrl) {
+    qvCtrl.setAttribute('data-view-idx', String(viewIdx));
+    qvCtrl.querySelectorAll('.quick-view-btn').forEach(btn => {
+      const active = btn.dataset.quickView === viewMode;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+  }
+
+  // Update dynamic slot (breadcrumbs + contextual batch actions or hint)
+  const slot = toolbar.querySelector('.mode-bar-dynamic-slot');
+  if (slot) {
+    const trail = getCurrentBreadcrumbTrail(targetContainerId);
+    const breadcrumbHtml = trail.length > 0
+      ? `<nav class="breadcrumb-trail" aria-label="${isZh ? '文件夹路径' : 'Folder path'}">${trail.map((crumb, idx) => {
+          const isCurrent = idx === trail.length - 1;
+          const sep = idx > 0 ? '<span class="breadcrumb-sep" aria-hidden="true">/</span>' : '';
+          return `${sep}<button type="button" class="breadcrumb-item ${isCurrent ? 'is-current' : ''}" data-crumb-id="${escapeHtml(String(crumb.id || ''))}" data-crumb-root="${crumb.isRoot ? '1' : '0'}" ${isCurrent ? 'aria-current="page"' : ''}>${escapeHtml(crumb.title)}</button>`;
+        }).join('')}</nav>`
+      : '';
+
+    if (isBatchSelectionMode) {
+      slot.innerHTML = `
+        ${breadcrumbHtml}
+        <span class="batch-selection-count">${isZh ? `已选 ${selectedCount} 项` : `${selectedCount} selected`}</span>
+        <span class="mode-bar-divider" aria-hidden="true"></span>
+        <div class="batch-actions-group">
+          <button type="button" class="batch-action-btn" data-batch-mode-action="toggle-all" ${currentRenderedOrder.length ? '' : 'disabled'}>
+            ${allSelected ? (isZh ? '取消全选' : 'Clear all') : (isZh ? '全选' : 'Select all')}
+          </button>
+          <button type="button" class="batch-action-btn" data-batch-mode-action="rename" ${selectedCount ? '' : 'disabled'}>
+            ${isZh ? '批量改名' : 'Batch rename'}
+          </button>
+          <button type="button" class="batch-action-btn" data-batch-mode-action="move" ${selectedCount ? '' : 'disabled'}>
+            ${isZh ? '移动到…' : 'Move to…'}
+          </button>
+          <button type="button" class="batch-action-btn" data-batch-mode-action="open" ${selectedBookmarksCount ? '' : 'disabled'}>
+            ${isZh ? '批量打开' : 'Open links'}
+          </button>
+          <button type="button" class="batch-action-btn is-danger" data-batch-mode-action="delete" ${selectedCount ? '' : 'disabled'}>
+            ${isZh ? '删除已选' : 'Delete'}
+          </button>
+          <button type="button" class="batch-action-btn" data-batch-mode-action="exit">
+            ${isZh ? '退出' : 'Exit'} <kbd class="batch-action-kbd">Esc</kbd>
+          </button>
+        </div>
+      `;
+    } else {
+      slot.innerHTML = `
+        ${breadcrumbHtml ? `<span class="mode-bar-divider" aria-hidden="true"></span>${breadcrumbHtml}` : ''}
+        <span class="mode-bar-divider" aria-hidden="true"></span>
+        <span class="mode-bar-hint">${isZh ? '⌘K 命令 · 右键编辑 · 长按多选' : '⌘K commands · Right-click edit · Hold to select'}</span>
+      `;
+    }
+    bindBreadcrumbInteractions(slot, targetContainerId);
+  }
+
+  if (targetContainerId === 'cards-grid') {
+    syncMobileBatchDock(selectedCount, selectedBookmarksCount);
+  }
 }
 
 function getNormalizedVisualSelection() {
@@ -4219,60 +4331,89 @@ function moveBookmark(bookmarkId, targetFolderId) {
 }
 
 // ================= 主题控制 (性能优化：瞬间秒切消除卡顿) =================
-function setTheme(newTheme) {
-  theme = newTheme;
-  if (autoThemeRefreshTimer) {
-    clearTimeout(autoThemeRefreshTimer);
-    autoThemeRefreshTimer = null;
-  }
-
-  // 【性能调优】：临时挂载禁用 transition 的类，消除百余张卡片背景/阴影/边框渐变动画造成的严重卡顿
-  document.body.classList.add('disable-transitions');
-  
-  let appliedTheme = newTheme;
-  if (newTheme === 'auto') {
-    const now = new Date();
-    const hour = now.getHours();
-    appliedTheme = (hour >= 6 && hour < 18) ? 'light' : 'dark';
-
-    // Auto is a real day/night mode, not a one-time decision made at load.
-    // Re-evaluate at the next 06:00 or 18:00 boundary in the browser's locale.
-    const nextBoundary = new Date(now);
-    if (hour < 6) {
-      nextBoundary.setHours(6, 0, 0, 0);
-    } else if (hour < 18) {
-      nextBoundary.setHours(18, 0, 0, 0);
-    } else {
-      nextBoundary.setDate(nextBoundary.getDate() + 1);
-      nextBoundary.setHours(6, 0, 0, 0);
+function setTheme(newTheme, originEvent = null) {
+  const applyThemeCore = () => {
+    theme = newTheme;
+    if (autoThemeRefreshTimer) {
+      clearTimeout(autoThemeRefreshTimer);
+      autoThemeRefreshTimer = null;
     }
-    autoThemeRefreshTimer = setTimeout(() => setTheme('auto'), Math.max(1000, nextBoundary - now));
+
+    // 临时挂载禁用 transition 类，消除百余张卡片背景/阴影渐变卡顿
+    document.body.classList.add('disable-transitions');
+
+    let appliedTheme = newTheme;
+    if (newTheme === 'auto') {
+      const now = new Date();
+      const hour = now.getHours();
+      appliedTheme = (hour >= 6 && hour < 18) ? 'light' : 'dark';
+      const nextBoundary = new Date(now);
+      if (hour < 6) nextBoundary.setHours(6, 0, 0, 0);
+      else if (hour < 18) nextBoundary.setHours(18, 0, 0, 0);
+      else {
+        nextBoundary.setDate(nextBoundary.getDate() + 1);
+        nextBoundary.setHours(6, 0, 0, 0);
+      }
+      autoThemeRefreshTimer = setTimeout(() => setTheme('auto'), Math.max(1000, nextBoundary - now));
+    }
+
+    document.body.setAttribute('data-theme', appliedTheme);
+    localStorage.setItem('theme', newTheme);
+    if (typeof chrome !== 'undefined' && chrome.storage && chrome.storage.local) {
+      chrome.storage.local.set({ theme: newTheme });
+    }
+
+    // Invariant: immediately re-sync control-drawer theme button active states
+    document.querySelectorAll('#drawer-theme-grid .theme-dot-btn').forEach(themeBtn => {
+      themeBtn.classList.toggle('active', themeBtn.dataset.theme === newTheme);
+    });
+
+    document.body.offsetHeight;
+    requestAnimationFrame(() => {
+      document.body.classList.remove('disable-transitions');
+    });
+
+    const container = document.getElementById('theme-dropdown-container');
+    if (container) container.classList.remove('active');
+    const btn = document.getElementById('theme-toggle-btn');
+    if (btn) btn.classList.remove('active');
+
+    renderThemeSelector();
+  };
+
+  const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const canVt = typeof document.startViewTransition === 'function' && !reduced;
+  if (!canVt) {
+    applyThemeCore();
+    return;
   }
-  
-  document.body.setAttribute('data-theme', appliedTheme);
-  localStorage.setItem('theme', newTheme);
 
-  // The drawer stays open while a theme is selected, so update its existing buttons
-  // instead of leaving the previous selection highlighted until the next full sync.
-  document.querySelectorAll('#drawer-theme-grid .theme-dot-btn').forEach(themeBtn => {
-    themeBtn.classList.toggle('active', themeBtn.dataset.theme === newTheme);
-  });
+  let x = lastPointerCoords.x;
+  let y = lastPointerCoords.y;
+  if (originEvent && typeof originEvent.clientX === 'number' && (originEvent.clientX || originEvent.clientY)) {
+    x = originEvent.clientX;
+    y = originEvent.clientY;
+  } else if (originEvent?.currentTarget?.getBoundingClientRect) {
+    const r = originEvent.currentTarget.getBoundingClientRect();
+    x = r.left + r.width / 2;
+    y = r.top + r.height / 2;
+  }
+  const radius = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
+  const root = document.documentElement;
+  root.dataset.vtKind = 'theme';
+  root.style.setProperty('--vt-x', `${x}px`);
+  root.style.setProperty('--vt-y', `${y}px`);
+  root.style.setProperty('--vt-r', `${Math.ceil(radius)}px`);
 
-  // 强制触发重绘 (reflow) 使其立刻应用新变量而不生成 CSS 过渡
-  document.body.offsetHeight;
-
-  // 下一帧立刻移去类名，不影响后续 Hover 等常规动作
-  requestAnimationFrame(() => {
-    document.body.classList.remove('disable-transitions');
-  });
-
-  // 收起下拉
-  const container = document.getElementById('theme-dropdown-container');
-  if (container) container.classList.remove('active');
-  const btn = document.getElementById('theme-toggle-btn');
-  if (btn) btn.classList.remove('active');
-
-  renderThemeSelector();
+  try {
+    const vt = document.startViewTransition(() => applyThemeCore());
+    vt.finished.finally(() => {
+      if (root.dataset.vtKind === 'theme') delete root.dataset.vtKind;
+    });
+  } catch (_) {
+    if (root.dataset.vtKind === 'theme') delete root.dataset.vtKind;
+    applyThemeCore();
+  }
 }
 
 // ================= 语言和主题下拉菜单控制 =================
@@ -4458,6 +4599,8 @@ function applyBackgroundSettings() {
       wpOverlay.style.opacity = 0;
     }
   }
+  updateWallpaperManagerPreview();
+  applyAdaptiveWallpaperAccent(hasWallpaperState ? customBgList[currentBgIndex] : null);
 
   // 独立控制遮罩层的透明度，彻底避免触发全局布局计算，保障性能
   if (wpMask) {
@@ -5018,34 +5161,39 @@ function setViewMode(mode) {
   viewMode = mode;
   localStorage.setItem('viewMode', mode);
 
-  // 1. 更新按钮高亮
+  // 1. 立即同步所有视图按钮与模式栏内的 FLIP 滑块
   document.querySelectorAll('.view-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.mode === mode);
   });
   document.querySelectorAll('#drawer-view-switcher .drawer-opt-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.view === mode);
   });
+  const viewIdx = mode === 'list' ? 1 : (mode === 'icon' ? 2 : 0);
+  document.querySelectorAll('.quick-view-switcher').forEach(sw => {
+    sw.setAttribute('data-view-idx', String(viewIdx));
+    sw.querySelectorAll('.quick-view-btn').forEach(btn => {
+      const active = btn.dataset.quickView === mode;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+  });
 
   const grid = document.getElementById('cards-grid');
   const modalGrid = document.getElementById('modal-cards-grid');
 
-  // 2. 启用淡出过渡效果，防止闪烁
-  if (grid) grid.classList.add('view-switching');
-  if (modalGrid) modalGrid.classList.add('view-switching');
-
-  // 120ms 后执行类名变更并淡入，消除布局跃变，保障 60fps 极速响应
-  setTimeout(() => {
-    if (grid) {
-      grid.className = 'cards-grid';
+  // 2. Auto-FLIP 物理形变过渡（无 120ms 空白闪烁）
+  if (grid) {
+    runFlipLayout(grid, () => {
+      grid.classList.remove('view-mode-card', 'view-mode-list', 'view-mode-icon', 'view-switching');
       grid.classList.add(`view-mode-${mode}`);
-      grid.classList.remove('view-switching');
-    }
-    if (modalGrid) {
-      modalGrid.className = 'cards-grid';
+    });
+  }
+  if (modalGrid) {
+    runFlipLayout(modalGrid, () => {
+      modalGrid.classList.remove('view-mode-card', 'view-mode-list', 'view-mode-icon', 'view-switching');
       modalGrid.classList.add(`view-mode-${mode}`);
-      modalGrid.classList.remove('view-switching');
-    }
-  }, 120);
+    });
+  }
 }
 
 // ================= 弹窗管理 =================
@@ -5664,8 +5812,13 @@ function setupEventListeners() {
   const sidebar = document.getElementById('sidebar');
   if (toggleBtn && sidebar) {
     toggleBtn.addEventListener('click', () => {
-      sidebar.classList.toggle('collapsed');
-      localStorage.setItem('sidebarCollapsed', sidebar.classList.contains('collapsed'));
+      const grid = document.getElementById('cards-grid');
+      const applyToggle = () => {
+        sidebar.classList.toggle('collapsed');
+        localStorage.setItem('sidebarCollapsed', sidebar.classList.contains('collapsed'));
+      };
+      if (grid) runFlipLayout(grid, applyToggle);
+      else applyToggle();
     });
   }
 
@@ -6125,9 +6278,14 @@ function syncDrawerControls() {
       const langPack = i18n[currentLang] || i18n.en;
       const localizedName = langPack['theme_' + item.id] || item.name;
       
+      const swBg = item.bg || '#0d0f18';
+      const swAccent = item.accent || item.color || '#8b5cf6';
       btn.innerHTML = `
-        <span class="theme-color-dot" style="background:${item.color}"></span>
-        <span class="theme-dot-name">${localizedName}</span>
+        <span class="theme-swatch-preview" style="background:${swBg};">
+          <span class="theme-swatch-accent" style="background:${swAccent};"></span>
+          <span class="theme-swatch-check" aria-hidden="true">${SVGS.check}</span>
+        </span>
+        <span class="theme-dot-name">${escapeHtml(localizedName)}</span>
       `;
       btn.classList.toggle('active', item.id === theme);
       btn.addEventListener('click', () => setTheme(item.id));
@@ -6408,7 +6566,7 @@ function toggleSelectAllCurrentItems() {
       selectedVisualItemKeys.add(getVisualItemKey(item.type, item.id));
     });
   }
-  refreshVisualManagementSurface();
+  syncBatchModeInPlace();
 }
 
 function normalizeAndValidateBookmarkUrl(rawUrl) {
@@ -7563,3 +7721,602 @@ function executeCreateFolderFromDialog() {
     showToast(isZh ? `已创建文件夹「${title}」` : `Created folder "${title}"`);
   }
 }
+
+// ================= CanvasTab v2.5 Living Workspace Helpers =================
+
+function getFolderPreviewBookmarks(folderId, maxCount = 4) {
+  const result = [];
+  const visited = new Set();
+  const walk = (id) => {
+    if (!id || visited.has(id) || result.length >= maxCount) return;
+    visited.add(id);
+    const links = bookmarksCache[id] || [];
+    for (const item of links) {
+      if (result.length >= maxCount) return;
+      result.push(item);
+    }
+    const children = foldersCache[id] || [];
+    for (const child of children) {
+      if (result.length >= maxCount) return;
+      walk(child.id);
+    }
+  };
+  walk(folderId);
+  return result;
+}
+
+function getCurrentBreadcrumbTrail(targetContainerId) {
+  const isZh = currentLang.startsWith('zh');
+  const rootTitle = isZh ? '书签栏' : 'Bookmarks';
+  if (targetContainerId === 'modal-cards-grid') {
+    if (!modalActiveFolderId) return [];
+    const chain = [];
+    let cur = getFolderById(modalActiveFolderId);
+    const guard = new Set();
+    while (cur && !guard.has(cur.id)) {
+      guard.add(cur.id);
+      chain.unshift({ id: cur.id, title: cur.title || rootTitle, isRoot: false });
+      cur = cur.parentId && cur.parentId !== '0' ? getFolderById(cur.parentId) : null;
+    }
+    return chain;
+  }
+  if (currentMode === 'visual') {
+    const chain = [{ id: '', title: rootTitle, isRoot: true }];
+    if (visualActiveFolderId) {
+      const sub = [];
+      let cur = getFolderById(visualActiveFolderId);
+      const guard = new Set();
+      while (cur && !guard.has(cur.id) && cur.parentId !== '0') {
+        guard.add(cur.id);
+        sub.unshift({ id: cur.id, title: cur.title || rootTitle, isRoot: false });
+        cur = getFolderById(cur.parentId);
+      }
+      return chain.concat(sub);
+    }
+    return chain;
+  }
+  const chain = [];
+  let cur = getFolderById(activeFolderId || '1');
+  const guard = new Set();
+  while (cur && !guard.has(cur.id)) {
+    guard.add(cur.id);
+    chain.unshift({ id: cur.id, title: cur.title || rootTitle, isRoot: cur.parentId === '0' });
+    cur = cur.parentId && cur.parentId !== '0' ? getFolderById(cur.parentId) : null;
+  }
+  return chain.length ? chain : [{ id: '1', title: rootTitle, isRoot: true }];
+}
+
+function bindBreadcrumbInteractions(toolbar, targetContainerId) {
+  toolbar.querySelectorAll('.breadcrumb-item:not(.is-current)').forEach(btn => {
+    const crumbId = btn.dataset.crumbId;
+    const isRoot = btn.dataset.crumbRoot === '1';
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (targetContainerId === 'modal-cards-grid') {
+        if (crumbId) navigateInsideModal(crumbId, btn.textContent || '');
+      } else if (currentMode === 'visual') {
+        if (isRoot || !crumbId) loadVisualRootLayer();
+        else openVisualFolderInPlace(crumbId);
+      } else {
+        selectFolder(crumbId || '1');
+      }
+    });
+    btn.addEventListener('dragover', (e) => {
+      const targetId = isRoot ? '1' : crumbId;
+      if (!targetId) return;
+      e.preventDefault();
+      btn.classList.add('is-drag-target');
+    });
+    btn.addEventListener('dragleave', () => btn.classList.remove('is-drag-target'));
+    btn.addEventListener('drop', (e) => {
+      e.preventDefault();
+      btn.classList.remove('is-drag-target');
+      const targetId = isRoot ? '1' : crumbId;
+      if (!targetId) return;
+      const droppedTargets = resolveDroppedTargets(e.dataTransfer);
+      activeDragPayload = null;
+      if (droppedTargets.length) {
+        moveMultipleItems(droppedTargets, targetId);
+        return;
+      }
+      const bookmarkId = e.dataTransfer.getData('bookmarkId');
+      const folderId = e.dataTransfer.getData('folderId');
+      if (bookmarkId) moveBookmark(bookmarkId, targetId);
+      else if (folderId && folderId !== targetId && !isDescendant(folderId, targetId)) {
+        moveFolder(folderId, targetId);
+      }
+    });
+  });
+}
+
+function syncMobileBatchDock(selectedCount, selectedBookmarksCount) {
+  const dock = document.getElementById('mobile-batch-dock');
+  if (!dock) return;
+  if (!isBatchSelectionMode) {
+    dock.setAttribute('hidden', '');
+    return;
+  }
+  const isZh = currentLang.startsWith('zh');
+  dock.removeAttribute('hidden');
+  dock.innerHTML = `
+    <span class="dock-count-badge" aria-label="${isZh ? `已选 ${selectedCount} 项` : `${selectedCount} selected`}">${selectedCount}</span>
+    <button type="button" class="dock-action-btn" data-dock-action="rename" ${selectedCount ? '' : 'disabled'}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+      <span>${isZh ? '改名' : 'Rename'}</span>
+    </button>
+    <button type="button" class="dock-action-btn" data-dock-action="move" ${selectedCount ? '' : 'disabled'}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/><polyline points="12 11 16 14 12 17"/></svg>
+      <span>${isZh ? '移动' : 'Move'}</span>
+    </button>
+    <button type="button" class="dock-action-btn" data-dock-action="open" ${selectedBookmarksCount ? '' : 'disabled'}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      <span>${isZh ? '打开' : 'Open'}</span>
+    </button>
+    <button type="button" class="dock-action-btn is-danger" data-dock-action="delete" ${selectedCount ? '' : 'disabled'}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/></svg>
+      <span>${isZh ? '删除' : 'Delete'}</span>
+    </button>
+    <button type="button" class="dock-action-btn" data-dock-action="exit">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <span>${isZh ? '退出' : 'Exit'}</span>
+    </button>
+  `;
+  dock.onclick = (event) => {
+    const action = event.target.closest('[data-dock-action]')?.dataset.dockAction;
+    if (!action) return;
+    if (action === 'exit') exitBatchSelection();
+    else if (action === 'rename') openBatchRenameDialog();
+    else if (action === 'move') {
+      const targets = getOrderedSelectedTargets();
+      if (targets.length) openMoveItemsDialog(targets);
+    } else if (action === 'open') handleBatchOpenSelected();
+    else if (action === 'delete') handleDeleteSelectedVisualItems();
+  };
+}
+
+function updateWallpaperManagerPreview() {
+  const thumb = document.getElementById('wp-preview-thumb');
+  const emptyLabel = document.getElementById('wp-preview-empty-label');
+  const titleEl = document.getElementById('wp-preview-title');
+  const statsEl = document.getElementById('wp-preview-stats');
+  if (!thumb || !titleEl || !statsEl) return;
+  const isZh = currentLang.startsWith('zh');
+  const hasWp = wallpaperEnabled && customBgList.length > 0;
+  const fitMap = {
+    cover: isZh ? '填充' : 'Cover',
+    contain: isZh ? '适应' : 'Contain',
+    repeat: isZh ? '平铺' : 'Tile'
+  };
+  if (hasWp) {
+    const idx = Math.min(currentBgIndex, customBgList.length - 1);
+    thumb.style.backgroundImage = `url(${customBgList[idx]})`;
+    if (emptyLabel) emptyLabel.style.display = 'none';
+    titleEl.textContent = isZh ? `已启用自定义壁纸（${customBgList.length} 张）` : `Custom wallpaper active (${customBgList.length})`;
+  } else {
+    thumb.style.backgroundImage = 'none';
+    if (emptyLabel) {
+      emptyLabel.style.display = 'inline';
+      emptyLabel.textContent = isZh ? '暂无壁纸' : 'No wallpaper';
+    }
+    titleEl.textContent = isZh ? '当前未启用自定义壁纸' : 'No custom wallpaper active';
+  }
+  statsEl.textContent = isZh
+    ? `清晰度 ${wallpaperOpacity}% · ${fitMap[wallpaperFit] || fitMap.cover}`
+    : `Clarity ${wallpaperOpacity}% · ${fitMap[wallpaperFit] || fitMap.cover}`;
+}
+
+function isAdaptiveWallpaperAccentEnabled() {
+  return localStorage.getItem('adaptiveWallpaperAccent') === 'true';
+}
+
+function applyAdaptiveWallpaperAccent(dataUrl) {
+  const toggle = document.getElementById('wp-manager-adaptive-accent-toggle');
+  if (toggle) toggle.checked = isAdaptiveWallpaperAccentEnabled();
+  if (!dataUrl || !isAdaptiveWallpaperAccentEnabled()) {
+    document.body.style.removeProperty('--accent-color');
+    document.body.style.removeProperty('--accent-glow');
+    return;
+  }
+  const img = new Image();
+  img.onload = () => {
+    try {
+      const canvas = document.createElement('canvas');
+      canvas.width = 16;
+      canvas.height = 16;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+      ctx.drawImage(img, 0, 0, 16, 16);
+      const data = ctx.getImageData(0, 0, 16, 16).data;
+      let r = 0, g = 0, b = 0, count = 0;
+      for (let i = 0; i < data.length; i += 4) {
+        if (data[i + 3] < 128) continue;
+        r += data[i]; g += data[i + 1]; b += data[i + 2]; count++;
+      }
+      if (!count) return;
+      r = Math.round(r / count); g = Math.round(g / count); b = Math.round(b / count);
+      const maxC = Math.max(r, g, b, 1);
+      const boost = maxC < 150 ? 150 / maxC : 1;
+      const rr = Math.min(240, Math.round(r * boost));
+      const gg = Math.min(240, Math.round(g * boost));
+      const bb = Math.min(240, Math.round(b * boost));
+      document.body.style.setProperty('--accent-color', `rgb(${rr}, ${gg}, ${bb})`);
+      document.body.style.setProperty('--accent-glow', `rgba(${rr}, ${gg}, ${bb}, 0.28)`);
+    } catch (_) {}
+  };
+  img.src = dataUrl;
+}
+
+function setupLivingCardEffects() {
+  if (typeof window === 'undefined' || !window.matchMedia) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!window.matchMedia('(hover: hover)').matches) return;
+
+  const bindGrid = (gridId) => {
+    const grid = document.getElementById(gridId);
+    if (!grid || grid.dataset.livingBound === 'true') return;
+    grid.dataset.livingBound = 'true';
+    grid.addEventListener('pointermove', (e) => {
+      const card = e.target.closest('.bookmark-card, .folder-card');
+      if (!card || card.classList.contains('is-inline-editing')) return;
+      const rect = card.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const x = ((e.clientX - rect.left) / rect.width);
+      const y = ((e.clientY - rect.top) / rect.height);
+      card.style.setProperty('--pointer-x', `${(x * 100).toFixed(1)}%`);
+      card.style.setProperty('--pointer-y', `${(y * 100).toFixed(1)}%`);
+      const tiltY = ((x - 0.5) * 3.0).toFixed(2);
+      const tiltX = ((0.5 - y) * 3.0).toFixed(2);
+      card.style.setProperty('--tilt-x', `${tiltX}deg`);
+      card.style.setProperty('--tilt-y', `${tiltY}deg`);
+    });
+    grid.addEventListener('pointerleave', () => {
+      grid.querySelectorAll('.bookmark-card, .folder-card').forEach(c => {
+        c.style.setProperty('--tilt-x', '0deg');
+        c.style.setProperty('--tilt-y', '0deg');
+      });
+    });
+    grid.addEventListener('pointerout', (e) => {
+      const card = e.target.closest('.bookmark-card, .folder-card');
+      if (!card || card.contains(e.relatedTarget)) return;
+      card.style.setProperty('--tilt-x', '0deg');
+      card.style.setProperty('--tilt-y', '0deg');
+    });
+  };
+  bindGrid('cards-grid');
+  bindGrid('modal-cards-grid');
+}
+
+// ================= Cmd/Ctrl+K 磨砂命令面板 =================
+let cmdPaletteItems = [];
+let cmdPaletteActiveIdx = 0;
+
+function getCommandPaletteActions() {
+  const isZh = currentLang.startsWith('zh');
+  return [
+    { kind: 'action', id: 'theme-dark', title: isZh ? '切换至暗黑主题' : 'Switch to Dark Theme', sub: isZh ? '外观' : 'Theme', kbd: '', run: () => setTheme('dark') },
+    { kind: 'action', id: 'theme-light', title: isZh ? '切换至晨曦浅色主题' : 'Switch to Light Theme', sub: isZh ? '外观' : 'Theme', kbd: '', run: () => setTheme('light') },
+    { kind: 'action', id: 'theme-aurora', title: isZh ? '切换至极光主题' : 'Switch to Aurora Theme', sub: isZh ? '外观' : 'Theme', kbd: '', run: () => setTheme('aurora') },
+    { kind: 'action', id: 'mode-toggle', title: currentMode === 'visual' ? (isZh ? '切换至极简管理模式' : 'Switch to Manage Mode') : (isZh ? '切换至无界视觉模式' : 'Switch to Visual Mode'), sub: isZh ? '布局' : 'Mode', kbd: '', run: () => setMainMode(currentMode === 'visual' ? 'manage' : 'visual') },
+    { kind: 'action', id: 'batch-toggle', title: isBatchSelectionMode ? (isZh ? '退出批量模式' : 'Exit Batch Mode') : (isZh ? '进入批量模式' : 'Enter Batch Mode'), sub: isZh ? '操作' : 'Action', kbd: '⌘B', run: () => isBatchSelectionMode ? exitBatchSelection() : enterBatchSelection() },
+    { kind: 'action', id: 'new-folder', title: isZh ? '新建文件夹' : 'New Folder', sub: isZh ? '操作' : 'Action', kbd: '', run: () => document.getElementById('add-folder-global-btn')?.click() },
+    { kind: 'action', id: 'open-drawer', title: isZh ? '打开控制中心' : 'Open Control Center', sub: isZh ? '设置' : 'Settings', kbd: '', run: () => openControlDrawer() },
+    { kind: 'action', id: 'open-wp', title: isZh ? '打开壁纸库管理' : 'Open Wallpaper Gallery', sub: isZh ? '设置' : 'Settings', kbd: '', run: () => document.getElementById('drawer-bg-manage-btn')?.click() }
+  ];
+}
+
+function renderCommandPaletteResults(rawQuery = '') {
+  const container = document.getElementById('cmd-palette-results');
+  if (!container) return;
+  const q = rawQuery.trim().toLowerCase();
+  const isZh = currentLang.startsWith('zh');
+  const allBookmarks = bookmarksCache['all'] || [];
+  const matchedBookmarks = allBookmarks
+    .filter(b => !q || (b.title || '').toLowerCase().includes(q) || (b.url || '').toLowerCase().includes(q))
+    .slice(0, q ? 8 : 5)
+    .map(b => ({ kind: 'bookmark', title: b.title || b.url, sub: getBookmarkHostname(b.url) || b.url, url: b.url, bookmark: b }));
+  const matchedActions = getCommandPaletteActions()
+    .filter(a => !q || a.title.toLowerCase().includes(q) || a.sub.toLowerCase().includes(q));
+
+  cmdPaletteItems = [...matchedBookmarks, ...matchedActions];
+  cmdPaletteActiveIdx = 0;
+
+  if (!cmdPaletteItems.length) {
+    container.innerHTML = `<div class="cmd-palette-empty">${isZh ? '未找到匹配的书签或命令' : 'No matching bookmarks or commands'}</div>`;
+    return;
+  }
+
+  let html = '';
+  let idx = 0;
+  if (matchedBookmarks.length) {
+    html += `<div class="cmd-palette-group-label">${isZh ? '书签' : 'Bookmarks'}</div>`;
+    for (const item of matchedBookmarks) {
+      const fUrl = getBookmarkFaviconUrl(item.url, item.sub);
+      const ch = escapeHtml((item.title || '?').charAt(0).toUpperCase());
+      html += `<button type="button" class="cmd-palette-item ${idx === 0 ? 'is-active' : ''}" role="option" data-cmd-idx="${idx}">
+        <span class="cmd-palette-item-icon"><img src="${fUrl}" data-fallback-display="inline" alt=""><span style="display:none;font-size:11px;font-weight:700;">${ch}</span></span>
+        <span class="cmd-palette-item-main"><span class="cmd-palette-item-title">${escapeHtml(item.title)}</span><span class="cmd-palette-item-sub">${escapeHtml(item.sub)}</span></span>
+      </button>`;
+      idx++;
+    }
+  }
+  if (matchedActions.length) {
+    html += `<div class="cmd-palette-group-label">${isZh ? '快捷操作' : 'Quick Actions'}</div>`;
+    for (const item of matchedActions) {
+      html += `<button type="button" class="cmd-palette-item ${idx === 0 ? 'is-active' : ''}" role="option" data-cmd-idx="${idx}">
+        <span class="cmd-palette-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></span>
+        <span class="cmd-palette-item-main"><span class="cmd-palette-item-title">${escapeHtml(item.title)}</span><span class="cmd-palette-item-sub">${escapeHtml(item.sub)}</span></span>
+        ${item.kbd ? `<kbd class="cmd-palette-item-kbd">${escapeHtml(item.kbd)}</kbd>` : ''}
+      </button>`;
+      idx++;
+    }
+  }
+  container.innerHTML = html;
+}
+
+function executeCommandPaletteItem(idx) {
+  const item = cmdPaletteItems[idx];
+  if (!item) return;
+  closeCommandPalette();
+  if (item.kind === 'bookmark' && item.url) {
+    recordRecentVisit(item.bookmark);
+    window.open(item.url, '_blank', 'noopener');
+  } else if (typeof item.run === 'function') {
+    item.run();
+  }
+}
+
+function openCommandPalette() {
+  const dialog = document.getElementById('command-palette-dialog');
+  const input = document.getElementById('cmd-palette-input');
+  if (!dialog || !input) return;
+  input.value = '';
+  renderCommandPaletteResults('');
+  if (typeof dialog.showModal === 'function') {
+    if (!dialog.open) dialog.showModal();
+  } else {
+    dialog.setAttribute('open', '');
+  }
+  requestAnimationFrame(() => input.focus());
+}
+
+function closeCommandPalette() {
+  const dialog = document.getElementById('command-palette-dialog');
+  if (!dialog) return;
+  if (typeof dialog.close === 'function' && dialog.open) dialog.close();
+  else dialog.removeAttribute('open');
+}
+
+function setupV25Enhancements() {
+  setupLivingCardEffects();
+  updateWallpaperManagerPreview();
+
+  const dialog = document.getElementById('command-palette-dialog');
+  const input = document.getElementById('cmd-palette-input');
+  const results = document.getElementById('cmd-palette-results');
+  const triggers = ['cmd-k-trigger-btn', 'search-cmd-k-btn'];
+  triggers.forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); openCommandPalette(); });
+  });
+
+  const quickUploadBtn = document.getElementById('wp-manager-quick-upload-btn');
+  if (quickUploadBtn) {
+    quickUploadBtn.addEventListener('click', () => document.getElementById('drawer-bg-file-inputs')?.click());
+  }
+
+  const adaptiveToggle = document.getElementById('wp-manager-adaptive-accent-toggle');
+  if (adaptiveToggle) {
+    adaptiveToggle.checked = isAdaptiveWallpaperAccentEnabled();
+    adaptiveToggle.addEventListener('change', () => {
+      localStorage.setItem('adaptiveWallpaperAccent', String(adaptiveToggle.checked));
+      if (typeof chrome !== 'undefined' && chrome.storage && chrome.storage.local) {
+        chrome.storage.local.set({ adaptiveWallpaperAccent: adaptiveToggle.checked });
+      }
+      const hasWp = wallpaperEnabled && customBgList.length > 0;
+      applyAdaptiveWallpaperAccent(hasWp ? customBgList[Math.min(currentBgIndex, customBgList.length - 1)] : null);
+    });
+  }
+
+  if (input && results) {
+    input.addEventListener('input', () => renderCommandPaletteResults(input.value));
+    input.addEventListener('keydown', (e) => {
+      const items = results.querySelectorAll('.cmd-palette-item');
+      if (!items.length) return;
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        cmdPaletteActiveIdx = (cmdPaletteActiveIdx + 1) % items.length;
+        items.forEach((el, i) => el.classList.toggle('is-active', i === cmdPaletteActiveIdx));
+        items[cmdPaletteActiveIdx].scrollIntoView({ block: 'nearest' });
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        cmdPaletteActiveIdx = (cmdPaletteActiveIdx - 1 + items.length) % items.length;
+        items.forEach((el, i) => el.classList.toggle('is-active', i === cmdPaletteActiveIdx));
+        items[cmdPaletteActiveIdx].scrollIntoView({ block: 'nearest' });
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        executeCommandPaletteItem(cmdPaletteActiveIdx);
+      }
+    });
+    results.addEventListener('click', (e) => {
+      const btn = e.target.closest('.cmd-palette-item');
+      if (!btn) return;
+      executeCommandPaletteItem(Number(btn.dataset.cmdIdx));
+    });
+  }
+
+  if (dialog) {
+    dialog.addEventListener('click', (e) => {
+      if (e.target === dialog) closeCommandPalette();
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      if (dialog && dialog.open) closeCommandPalette();
+      else openCommandPalette();
+    }
+  });
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', setupV25Enhancements);
+} else {
+  setupV25Enhancements();
+}
+
+// ================= CanvasTab v2.5.0 Fluid Motion Engine =================
+
+let lastPointerCoords = { x: window.innerWidth - 40, y: 80 };
+document.addEventListener('pointerdown', (e) => {
+  if (typeof e.clientX === 'number') {
+    lastPointerCoords = { x: e.clientX, y: e.clientY };
+  }
+}, { capture: true, passive: true });
+
+function runFlipLayout(container, mutateFn, durationMs = 320) {
+  if (!container) {
+    mutateFn();
+    return;
+  }
+  const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const items = reduced ? [] : Array.from(container.children).slice(0, 48).filter(el => el.nodeType === 1);
+  const firstRects = new Map();
+  for (const el of items) {
+    const r = el.getBoundingClientRect();
+    if (r.width > 0 && r.height > 0) firstRects.set(el, r);
+  }
+
+  mutateFn();
+  if (reduced || !firstRects.size) return;
+
+  const moving = [];
+  for (const [el, first] of firstRects.entries()) {
+    if (!el.isConnected) continue;
+    const last = el.getBoundingClientRect();
+    if (!last.width || !last.height) continue;
+    const dx = first.left - last.left;
+    const dy = first.top - last.top;
+    const sx = first.width / last.width;
+    const sy = first.height / last.height;
+    if (Math.abs(dx) < 0.8 && Math.abs(dy) < 0.8 && Math.abs(sx - 1) < 0.02 && Math.abs(sy - 1) < 0.02) continue;
+    el.style.transformOrigin = 'top left';
+    el.style.transition = 'none';
+    el.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) scale(${sx.toFixed(3)}, ${sy.toFixed(3)})`;
+    moving.push(el);
+  }
+  if (!moving.length) return;
+
+  // Force single layout read then animate smoothly to final positions
+  container.getBoundingClientRect();
+  requestAnimationFrame(() => {
+    for (const el of moving) {
+      el.style.transition = `transform ${durationMs}ms cubic-bezier(0.22, 1, 0.36, 1)`;
+      el.style.transform = '';
+      const cleanup = () => {
+        el.style.transition = '';
+        el.style.transformOrigin = '';
+        el.removeEventListener('transitionend', cleanup);
+      };
+      el.addEventListener('transitionend', cleanup);
+      window.setTimeout(cleanup, durationMs + 60);
+    }
+  });
+}
+
+function runDirectionalViewTransition(dir, mutateFn) {
+  const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const canVt = typeof document.startViewTransition === 'function' && !reduced && !activeDragPayload;
+  if (!canVt) {
+    mutateFn();
+    return;
+  }
+  const root = document.documentElement;
+  root.dataset.vtKind = 'nav';
+  root.dataset.navDir = dir || 'lateral';
+  try {
+    const vt = document.startViewTransition(() => mutateFn());
+    vt.finished.finally(() => {
+      if (root.dataset.vtKind === 'nav') {
+        delete root.dataset.vtKind;
+        delete root.dataset.navDir;
+      }
+    });
+  } catch (_) {
+    delete root.dataset.vtKind;
+    delete root.dataset.navDir;
+    mutateFn();
+  }
+}
+
+function navigateUpOneFolder() {
+  const modalOverlay = document.getElementById('folder-modal-overlay');
+  if (modalOverlay?.classList.contains('active') && modalActiveFolderId) {
+    if (modalActiveFolderId !== modalRootFolderId) handleModalBack();
+    return;
+  }
+  if (currentMode === 'visual' && visualActiveFolderId) {
+    const cur = getFolderById(visualActiveFolderId);
+    const parentId = cur?.parentId;
+    if (!parentId || ['0', '1', '2', '3', 'root'].includes(parentId)) {
+      runDirectionalViewTransition('back', () => loadVisualRootLayer());
+    } else {
+      runDirectionalViewTransition('back', () => openVisualFolderInPlace(parentId));
+    }
+  } else if (currentMode === 'manage' && activeFolderId && !['1', '2', '3', '0', 'root'].includes(activeFolderId)) {
+    const cur = getFolderById(activeFolderId);
+    if (cur?.parentId) runDirectionalViewTransition('back', () => selectFolder(cur.parentId));
+  }
+}
+
+function setupV251ControlsAndShortcuts() {
+  const quickThemeBtn = document.getElementById('quick-theme-toggle-btn');
+  if (quickThemeBtn && quickThemeBtn.dataset.bound !== 'true') {
+    quickThemeBtn.dataset.bound = 'true';
+    quickThemeBtn.addEventListener('click', (e) => {
+      const currentApplied = document.body.getAttribute('data-theme');
+      const next = currentApplied === 'light' ? 'dark' : 'light';
+      setTheme(next, e);
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+    const typing = tag === 'input' || tag === 'textarea' || tag === 'select' || (e.target && e.target.isContentEditable);
+    if (typing) return;
+    if (document.querySelector('dialog[open]')) return;
+
+    if (e.altKey && !e.ctrlKey && !e.metaKey) {
+      if (e.key === '1') { e.preventDefault(); setViewMode('card'); }
+      else if (e.key === '2') { e.preventDefault(); setViewMode('list'); }
+      else if (e.key === '3') { e.preventDefault(); setViewMode('icon'); }
+      else if (e.key.toLowerCase() === 't') {
+        e.preventDefault();
+        const next = document.body.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+        const btn = document.getElementById('quick-theme-toggle-btn');
+        setTheme(next, btn ? { currentTarget: btn } : null);
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        navigateUpOneFolder();
+      }
+    } else if (e.key === 'Backspace' && !e.altKey && !e.ctrlKey && !e.metaKey) {
+      navigateUpOneFolder();
+    }
+  });
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', setupV251ControlsAndShortcuts);
+} else {
+  setupV251ControlsAndShortcuts();
+}
+
+// CSP-safe capturing image error delegation (replaces inline onerror= handlers in MV3)
+document.addEventListener('error', (event) => {
+  const img = event.target;
+  if (!img || img.tagName !== 'IMG' || !img.dataset || !img.dataset.fallbackDisplay) return;
+  img.style.display = 'none';
+  const fallback = img.nextElementSibling;
+  if (fallback) fallback.style.display = img.dataset.fallbackDisplay;
+}, true);

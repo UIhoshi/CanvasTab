@@ -1,6 +1,6 @@
 # Code Map
 
-> **Freshness:** Release `v2.4.0` (`bookmark-edit-batch-ux`) | Updated: `2026-12-10`
+> **Freshness:** Release `v2.5.0` (`ui-overhaul-v25`) | Updated: `2026-12-22`
 >
 > This is a source-backed navigation aid, not runtime proof. Re-read the named source and run the
 > matching validation before making behavior claims.
@@ -27,7 +27,8 @@
 | `dashboard.js` | `saveWallpaperManagerSettings()`, `applyBackgroundSettings()`, `nextSlide()` | Owns wallpaper-manager persistence and slideshow behavior. |
 | `dashboard.js` | `triggerWebSearch()`, `selectSearchEngine()` | Runs browser/default/custom search flows. |
 | `dashboard.js` | `setupEventListeners()`, `setupSyncListeners()`, `setupControlSurface()` | Binds dashboard DOM events, bookmark sync, and the settings drawer. |
-| `popup.js` | `loadBookmarksTree()`, `renderBookmarks()`, `setupEventListeners()` | Popup bookmark loading, rendering, and interactions. |
+| `dashboard.js` | `getFolderPreviewBookmarks()`, `getCurrentBreadcrumbTrail()`, `bindBreadcrumbInteractions()`, `syncMobileBatchDock()`, `updateWallpaperManagerPreview()`, `applyAdaptiveWallpaperAccent()`, `setupLivingCardEffects()`, `openCommandPalette()`, `setupV25Enhancements()`, `runFlipLayout()`, `syncBatchModeInPlace()`, `runDirectionalViewTransition()`, `navigateUpOneFolder()`, `setupV251ControlsAndShortcuts()` | v2.5.0 Living Workspace enhancements: zero-flicker in-place Batch Mode (`sameCardNode`), Auto-FLIP card morphing (`setViewMode` / sidebar toggle), circular origin wave `setTheme` View Transition, directional folder View Transitions, `@starting-style` dialogs, 1-click quick view switcher pill & day/night theme toggle FAB (`#quick-theme-toggle-btn`), keyboard shortcuts (`Alt+1/2/3`, `Alt+T`, `Alt+←` / `Backspace`), 2×2 folder mosaic, drag-droppable breadcrumbs, responsive floating mobile Batch Dock, preview-first bilingual wallpaper manager, and `Cmd/Ctrl + K` Command Palette. |
+| `popup.js` | `loadBookmarksTree()`, `renderBookmarks()`, `setupEventListeners()`, `applyPopupTheme()` | Popup bookmark loading, rendering, interactions, and live theme sync from `chrome.storage.local` / `localStorage`. |
 
 ## State and Storage
 
@@ -52,5 +53,4 @@
 
 ## Known Gaps
 
-- Favicon error fallback still uses inline `onerror` handlers; defer its CSP-compatible fix until
-  the next store release.
+- None currently open for MV3 CSP inline event handlers (all 6 inline `onerror=` favicon attributes were replaced with capturing `error` delegation via `data-fallback-display`).

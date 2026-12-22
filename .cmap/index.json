@@ -1,0 +1,8274 @@
+{
+  "schema": "@cmap/1",
+  "generatedAt": "2026-12-22T07:12:37.318Z",
+  "noGit": false,
+  "scope": "all",
+  "stats": {
+    "files": 12,
+    "blocks": 174,
+    "shards": 1,
+    "orphans": 0,
+    "tinySkip": false
+  },
+  "files": {
+    ".learnings/ERRORS.md": {
+      "mtimeMs": 1797923235558,
+      "size": 5651,
+      "blocks": [
+        {
+          "relPath": ".learnings/ERRORS.md",
+          "startLine": 1,
+          "len": 11,
+          "sym": "Project Error Log+1",
+          "syms": [
+            "Project Error Log",
+            "2026-09-05 — Dashboard card rendering failed after a mode-control update"
+          ],
+          "hdr": "",
+          "tok": 295,
+          "contentHash": "d96248",
+          "structHash": "3dc7bcbb0f",
+          "flags": "W"
+        },
+        {
+          "relPath": ".learnings/ERRORS.md",
+          "startLine": 12,
+          "len": 7,
+          "sym": "2026-07-20 — Browser-specific New Tab redirect failed in Edge",
+          "syms": [
+            "2026-07-20 — Browser-specific New Tab redirect failed in Edge"
+          ],
+          "hdr": "",
+          "tok": 247,
+          "contentHash": "85f0ea",
+          "structHash": "e280f92503",
+          "flags": ""
+        },
+        {
+          "relPath": ".learnings/ERRORS.md",
+          "startLine": 19,
+          "len": 7,
+          "sym": "2026-08-20 — Visual-folder navigation was implemented on the wrong surface",
+          "syms": [
+            "2026-08-20 — Visual-folder navigation was implemented on the wrong surface"
+          ],
+          "hdr": "",
+          "tok": 370,
+          "contentHash": "82e16e",
+          "structHash": "ee2c53aafe",
+          "flags": "N"
+        },
+        {
+          "relPath": ".learnings/ERRORS.md",
+          "startLine": 26,
+          "len": 7,
+          "sym": "2026-08-20 — Theme selection state and wallpaper clarity did not cover all themes",
+          "syms": [
+            "2026-08-20 — Theme selection state and wallpaper clarity did not cover all themes"
+          ],
+          "hdr": "",
+          "tok": 294,
+          "contentHash": "de9a0b",
+          "structHash": "26ed116978",
+          "flags": "W"
+        },
+        {
+          "relPath": ".learnings/ERRORS.md",
+          "startLine": 33,
+          "len": 7,
+          "sym": "2026-12-22 — MV3 CSP blocked inline onerror favicon fallback handlers",
+          "syms": [
+            "2026-12-22 — MV3 CSP blocked inline onerror favicon fallback handlers"
+          ],
+          "hdr": "",
+          "tok": 277,
+          "contentHash": "a6794a",
+          "structHash": "0986cddf0a",
+          "flags": "A"
+        }
+      ]
+    },
+    "AGENTS.md": {
+      "mtimeMs": 1797920699279,
+      "size": 1727,
+      "blocks": [
+        {
+          "relPath": "AGENTS.md",
+          "startLine": 1,
+          "len": 32,
+          "sym": "CanvasTab Project Instructions+4",
+          "syms": [
+            "CanvasTab Project Instructions",
+            "Entry points",
+            "Local checks",
+            "Project boundaries",
+            "AgentLogic Governance"
+          ],
+          "hdr": "",
+          "tok": 447,
+          "contentHash": "3f9739",
+          "structHash": "010722fcef",
+          "flags": "WA"
+        }
+      ]
+    },
+    "CODE_MAP.md": {
+      "mtimeMs": 1797923539867,
+      "size": 8019,
+      "blocks": [
+        {
+          "relPath": "CODE_MAP.md",
+          "startLine": 1,
+          "len": 16,
+          "sym": "Code Map+1",
+          "syms": [
+            "Code Map",
+            "Entry Points"
+          ],
+          "hdr": "",
+          "tok": 230,
+          "contentHash": "1a2903",
+          "structHash": "4a5a886ae5",
+          "flags": "W"
+        },
+        {
+          "relPath": "CODE_MAP.md",
+          "startLine": 17,
+          "len": 16,
+          "sym": "Module and Symbol Ownership",
+          "syms": [
+            "Module and Symbol Ownership"
+          ],
+          "hdr": "",
+          "tok": 969,
+          "contentHash": "586db1",
+          "structHash": "fe8390e30d",
+          "flags": "W"
+        },
+        {
+          "relPath": "CODE_MAP.md",
+          "startLine": 33,
+          "len": 10,
+          "sym": "State and Storage",
+          "syms": [
+            "State and Storage"
+          ],
+          "hdr": "",
+          "tok": 384,
+          "contentHash": "e918c9",
+          "structHash": "3f3c0fff96",
+          "flags": "N"
+        },
+        {
+          "relPath": "CODE_MAP.md",
+          "startLine": 43,
+          "len": 15,
+          "sym": "Interfaces and Validation+1",
+          "syms": [
+            "Interfaces and Validation",
+            "Known Gaps"
+          ],
+          "hdr": "",
+          "tok": 516,
+          "contentHash": "497a82",
+          "structHash": "5f169dc188",
+          "flags": "W"
+        }
+      ]
+    },
+    "DESIGN.md": {
+      "mtimeMs": 1797920954806,
+      "size": 9252,
+      "blocks": [
+        {
+          "relPath": "DESIGN.md",
+          "startLine": 1,
+          "len": 102,
+          "sym": "CanvasTab v2.5 UI/UX Design Specification (DESIGN.md)+2",
+          "syms": [
+            "DESIGN.md:head",
+            "CanvasTab v2.5 UI/UX Design Specification (DESIGN.md)",
+            "Overview"
+          ],
+          "hdr": "",
+          "tok": 784,
+          "contentHash": "0e7a9d",
+          "structHash": "5158fc0f05",
+          "flags": ""
+        },
+        {
+          "relPath": "DESIGN.md",
+          "startLine": 103,
+          "len": 5,
+          "sym": "Colors & Offline Typography",
+          "syms": [
+            "Colors & Offline Typography"
+          ],
+          "hdr": "",
+          "tok": 270,
+          "contentHash": "ec3d30",
+          "structHash": "8f94bed6e9",
+          "flags": "W"
+        },
+        {
+          "relPath": "DESIGN.md",
+          "startLine": 108,
+          "len": 8,
+          "sym": "Living UI Motion & Atmosphere",
+          "syms": [
+            "Living UI Motion & Atmosphere"
+          ],
+          "hdr": "",
+          "tok": 306,
+          "contentHash": "64709a",
+          "structHash": "e97ce36789",
+          "flags": ""
+        },
+        {
+          "relPath": "DESIGN.md",
+          "startLine": 116,
+          "len": 27,
+          "sym": "Key v2.5 Components",
+          "syms": [
+            "Key v2.5 Components"
+          ],
+          "hdr": "",
+          "tok": 904,
+          "contentHash": "f6e281",
+          "structHash": "1009a7f3fa",
+          "flags": "WA"
+        },
+        {
+          "relPath": "DESIGN.md",
+          "startLine": 143,
+          "len": 7,
+          "sym": "Preserved v2.4.0 Interactions & Invariants",
+          "syms": [
+            "Preserved v2.4.0 Interactions & Invariants"
+          ],
+          "hdr": "",
+          "tok": 172,
+          "contentHash": "43f3a0",
+          "structHash": "fade8a05da",
+          "flags": ""
+        }
+      ]
+    },
+    "NEXT_STEPS.md": {
+      "mtimeMs": 1788562409691,
+      "size": 1981,
+      "blocks": [
+        {
+          "relPath": "NEXT_STEPS.md",
+          "startLine": 1,
+          "len": 31,
+          "sym": "CanvasTab Next Steps+4",
+          "syms": [
+            "NEXT_STEPS.md:head",
+            "CanvasTab Next Steps",
+            "Completed: Real Chrome Regression Test",
+            "Test checklist",
+            "Status"
+          ],
+          "hdr": "",
+          "tok": 304,
+          "contentHash": "27b3fc",
+          "structHash": "1590ba1386",
+          "flags": "N"
+        },
+        {
+          "relPath": "NEXT_STEPS.md",
+          "startLine": 32,
+          "len": 13,
+          "sym": "Deferred Until The Next Store Release",
+          "syms": [
+            "Deferred Until The Next Store Release"
+          ],
+          "hdr": "",
+          "tok": 206,
+          "contentHash": "4c8dae",
+          "structHash": "858f859834",
+          "flags": ""
+        }
+      ]
+    },
+    "PRIVACY.md": {
+      "mtimeMs": 1797923539535,
+      "size": 2418,
+      "blocks": [
+        {
+          "relPath": "PRIVACY.md",
+          "startLine": 1,
+          "len": 61,
+          "sym": "CanvasTab Privacy Policy+8",
+          "syms": [
+            "CanvasTab Privacy Policy",
+            "Overview",
+            "Data Collection",
+            "Local Storage Only",
+            "Permissions Used",
+            "Third-Party Services",
+            "Data Sharing",
+            "Changes to This Policy",
+            "Contact"
+          ],
+          "hdr": "",
+          "tok": 622,
+          "contentHash": "647df6",
+          "structHash": "26e50beec6",
+          "flags": "WA"
+        }
+      ]
+    },
+    "PROJECT_MAP.md": {
+      "mtimeMs": 1797923539708,
+      "size": 4542,
+      "blocks": [
+        {
+          "relPath": "PROJECT_MAP.md",
+          "startLine": 1,
+          "len": 15,
+          "sym": "Project Map+2",
+          "syms": [
+            "Project Map",
+            "L1 — Entry & Surface",
+            "L2 — Flow & Lifecycle"
+          ],
+          "hdr": "",
+          "tok": 270,
+          "contentHash": "b6d520",
+          "structHash": "797797b5c7",
+          "flags": "W"
+        },
+        {
+          "relPath": "PROJECT_MAP.md",
+          "startLine": 16,
+          "len": 10,
+          "sym": "L3 — Control & Verification",
+          "syms": [
+            "L3 — Control & Verification"
+          ],
+          "hdr": "",
+          "tok": 751,
+          "contentHash": "375a25",
+          "structHash": "8801b1a965",
+          "flags": "A"
+        },
+        {
+          "relPath": "PROJECT_MAP.md",
+          "startLine": 26,
+          "len": 10,
+          "sym": "L4 — Base & Dependencies+1",
+          "syms": [
+            "L4 — Base & Dependencies",
+            "Unconfirmed Points"
+          ],
+          "hdr": "",
+          "tok": 168,
+          "contentHash": "b79646",
+          "structHash": "42ada2dfc4",
+          "flags": ""
+        }
+      ]
+    },
+    "README.md": {
+      "mtimeMs": 1797923539373,
+      "size": 4613,
+      "blocks": [
+        {
+          "relPath": "README.md",
+          "startLine": 1,
+          "len": 23,
+          "sym": "CanvasTab: Wallpaper Canvas & Bookmark Organizer+1",
+          "syms": [
+            "CanvasTab: Wallpaper Canvas & Bookmark Organizer",
+            "🆕 What’s New (v2.5.0)"
+          ],
+          "hdr": "",
+          "tok": 484,
+          "contentHash": "954665",
+          "structHash": "92436e8266",
+          "flags": "NH"
+        },
+        {
+          "relPath": "README.md",
+          "startLine": 24,
+          "len": 12,
+          "sym": "✨ Features",
+          "syms": [
+            "✨ Features"
+          ],
+          "hdr": "",
+          "tok": 327,
+          "contentHash": "29db68",
+          "structHash": "d08d4634a0",
+          "flags": "H"
+        },
+        {
+          "relPath": "README.md",
+          "startLine": 36,
+          "len": 43,
+          "sym": "📸 Screenshots & Gallery+4",
+          "syms": [
+            "📸 Screenshots & Gallery",
+            "🌐 Compatibility",
+            "🔒 Privacy",
+            "📦 Installation",
+            "📄 License"
+          ],
+          "hdr": "",
+          "tok": 387,
+          "contentHash": "2c0fbf",
+          "structHash": "d4d40308b0",
+          "flags": "NH"
+        }
+      ]
+    },
+    "background.js": {
+      "mtimeMs": 1784492150902,
+      "size": 1433,
+      "blocks": [
+        {
+          "relPath": "background.js",
+          "startLine": 1,
+          "len": 37,
+          "sym": "updatePopupState+1",
+          "syms": [
+            "background.js:head",
+            "updatePopupState"
+          ],
+          "hdr": "",
+          "tok": 369,
+          "contentHash": "f5fd6e",
+          "structHash": "a98b12e4be",
+          "flags": "W"
+        }
+      ]
+    },
+    "dashboard.js": {
+      "mtimeMs": 1797923539312,
+      "size": 373616,
+      "blocks": [
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1,
+          "len": 24,
+          "sym": "escapeHtml+1",
+          "syms": [
+            "dashboard.js:head",
+            "escapeHtml"
+          ],
+          "hdr": "",
+          "tok": 257,
+          "contentHash": "78180d",
+          "structHash": "844f5fc98e",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 25,
+          "len": 92,
+          "sym": "setStorageItem#0",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1053,
+          "contentHash": "165b5f",
+          "structHash": "44191f5046",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 117,
+          "len": 81,
+          "sym": "setStorageItem#1",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1049,
+          "contentHash": "4e23c2",
+          "structHash": "da403ddfc1",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 198,
+          "len": 84,
+          "sym": "setStorageItem#2",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1045,
+          "contentHash": "8fe7e7",
+          "structHash": "99e778f534",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 282,
+          "len": 73,
+          "sym": "setStorageItem#3",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1053,
+          "contentHash": "af507d",
+          "structHash": "b3c1abaec5",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 355,
+          "len": 78,
+          "sym": "setStorageItem#4",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1054,
+          "contentHash": "c9434f",
+          "structHash": "3936f798e1",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 433,
+          "len": 82,
+          "sym": "setStorageItem#5",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1053,
+          "contentHash": "048314",
+          "structHash": "049bc515cb",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 515,
+          "len": 87,
+          "sym": "setStorageItem#6",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1064,
+          "contentHash": "af1984",
+          "structHash": "751e2a10e4",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 602,
+          "len": 76,
+          "sym": "setStorageItem#7",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1060,
+          "contentHash": "c671e1",
+          "structHash": "7578afbe65",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 678,
+          "len": 66,
+          "sym": "setStorageItem#8",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1060,
+          "contentHash": "2832cc",
+          "structHash": "39d90cb9c6",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 744,
+          "len": 83,
+          "sym": "setStorageItem#9",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1066,
+          "contentHash": "7e0cbb",
+          "structHash": "ab7364b48f",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 827,
+          "len": 83,
+          "sym": "setStorageItem#10",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1057,
+          "contentHash": "5a5429",
+          "structHash": "5180befbcb",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 910,
+          "len": 80,
+          "sym": "setStorageItem#11",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1062,
+          "contentHash": "1db81c",
+          "structHash": "4c9a0da0fe",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 990,
+          "len": 63,
+          "sym": "setStorageItem#12",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1059,
+          "contentHash": "f3d3b9",
+          "structHash": "9ae9f3f9ea",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1053,
+          "len": 53,
+          "sym": "setStorageItem#13",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1057,
+          "contentHash": "740ce8",
+          "structHash": "71eba87126",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1106,
+          "len": 53,
+          "sym": "setStorageItem#14",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1074,
+          "contentHash": "096af3",
+          "structHash": "1cfa9c48a0",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1159,
+          "len": 56,
+          "sym": "setStorageItem#15",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1065,
+          "contentHash": "abc2fc",
+          "structHash": "cb4e987b08",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1215,
+          "len": 77,
+          "sym": "setStorageItem#16",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1049,
+          "contentHash": "d2a834",
+          "structHash": "fbe3af8b7f",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1292,
+          "len": 84,
+          "sym": "setStorageItem#17",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1053,
+          "contentHash": "ff8eba",
+          "structHash": "d659376041",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1376,
+          "len": 84,
+          "sym": "setStorageItem#18",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1056,
+          "contentHash": "0884ee",
+          "structHash": "11da0f0200",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1460,
+          "len": 92,
+          "sym": "setStorageItem#19",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1055,
+          "contentHash": "77ddbf",
+          "structHash": "ba9a7926ec",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1552,
+          "len": 82,
+          "sym": "setStorageItem#20",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1051,
+          "contentHash": "e973ef",
+          "structHash": "9a40b464d7",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1634,
+          "len": 80,
+          "sym": "setStorageItem#21",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1058,
+          "contentHash": "c71123",
+          "structHash": "2aa0671543",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1714,
+          "len": 64,
+          "sym": "setStorageItem#22",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1038,
+          "contentHash": "35f59d",
+          "structHash": "bf4807a180",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1778,
+          "len": 61,
+          "sym": "setStorageItem#23",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1070,
+          "contentHash": "c1daa8",
+          "structHash": "f6c52ac42e",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1839,
+          "len": 72,
+          "sym": "setStorageItem#24",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1055,
+          "contentHash": "12ec8b",
+          "structHash": "0ed7f19067",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1911,
+          "len": 77,
+          "sym": "setStorageItem#25",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1054,
+          "contentHash": "c5da07",
+          "structHash": "3f67c3e726",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 1988,
+          "len": 67,
+          "sym": "setStorageItem#26",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1054,
+          "contentHash": "170c38",
+          "structHash": "ea2099f15b",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2055,
+          "len": 38,
+          "sym": "setStorageItem#27",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1033,
+          "contentHash": "da32d8",
+          "structHash": "5011ba3f27",
+          "flags": "HX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2093,
+          "len": 19,
+          "sym": "setStorageItem#28",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 1074,
+          "contentHash": "49147f",
+          "structHash": "c82c1ffd45",
+          "flags": "HX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2112,
+          "len": 172,
+          "sym": "setStorageItem#29",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 977,
+          "contentHash": "435485",
+          "structHash": "178788ad1e",
+          "flags": "HX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2284,
+          "len": 69,
+          "sym": "setStorageItem#30",
+          "syms": [
+            "setStorageItem"
+          ],
+          "hdr": "function setStorageItem(key, value) {",
+          "tok": 772,
+          "contentHash": "366bc6",
+          "structHash": "06fb87e080",
+          "flags": "HX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2353,
+          "len": 28,
+          "sym": "setupLanguage",
+          "syms": [
+            "setupLanguage"
+          ],
+          "hdr": "",
+          "tok": 207,
+          "contentHash": "ef3025",
+          "structHash": "aeb2fbb728",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2381,
+          "len": 93,
+          "sym": "applyTranslations#0",
+          "syms": [
+            "applyTranslations"
+          ],
+          "hdr": "function applyTranslations() {",
+          "tok": 1047,
+          "contentHash": "8f61f6",
+          "structHash": "0c923c03d9",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2474,
+          "len": 71,
+          "sym": "applyTranslations#1",
+          "syms": [
+            "applyTranslations"
+          ],
+          "hdr": "function applyTranslations() {",
+          "tok": 1052,
+          "contentHash": "d1e614",
+          "structHash": "784520f48c",
+          "flags": "HX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2545,
+          "len": 59,
+          "sym": "applyTranslations#2",
+          "syms": [
+            "applyTranslations"
+          ],
+          "hdr": "function applyTranslations() {",
+          "tok": 1067,
+          "contentHash": "a89a28",
+          "structHash": "ef750af9ad",
+          "flags": "HX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2604,
+          "len": 46,
+          "sym": "applyTranslations#3",
+          "syms": [
+            "applyTranslations"
+          ],
+          "hdr": "function applyTranslations() {",
+          "tok": 957,
+          "contentHash": "c7dba9",
+          "structHash": "9e5237bf73",
+          "flags": "HX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2650,
+          "len": 18,
+          "sym": "checkNewtabVisibility",
+          "syms": [
+            "checkNewtabVisibility"
+          ],
+          "hdr": "",
+          "tok": 210,
+          "contentHash": "f344ec",
+          "structHash": "f2e4c5f355",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2668,
+          "len": 58,
+          "sym": "renderNewtabState",
+          "syms": [
+            "renderNewtabState"
+          ],
+          "hdr": "",
+          "tok": 615,
+          "contentHash": "f3806c",
+          "structHash": "9585b1d0cc",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2726,
+          "len": 62,
+          "sym": "loadSavedSettings+1",
+          "syms": [
+            "loadSavedSettings",
+            "initApp"
+          ],
+          "hdr": "",
+          "tok": 587,
+          "contentHash": "d3d0e2",
+          "structHash": "773a218219",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2788,
+          "len": 90,
+          "sym": "loadBookmarksTree+2",
+          "syms": [
+            "loadBookmarksTree",
+            "parseBookmarkNode",
+            "getAllFlatBookmarks"
+          ],
+          "hdr": "",
+          "tok": 737,
+          "contentHash": "bbac59",
+          "structHash": "f3decd1f7b",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2878,
+          "len": 74,
+          "sym": "isOtherBookmarksFolder+5",
+          "syms": [
+            "isOtherBookmarksFolder",
+            "getOtherBookmarksFolderId",
+            "getOtherBookmarksFlat",
+            "mergeUniqueBookmarks",
+            "getDisplayBookmarksForFolder",
+            "renderSidebar"
+          ],
+          "hdr": "",
+          "tok": 620,
+          "contentHash": "6dc912",
+          "structHash": "c4437e0d7e",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 2952,
+          "len": 75,
+          "sym": "buildFolderTreeNode#0",
+          "syms": [
+            "buildFolderTreeNode"
+          ],
+          "hdr": "function buildFolderTreeNode(folder) {",
+          "tok": 1050,
+          "contentHash": "0bf6cf",
+          "structHash": "e8b0abf678",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3027,
+          "len": 87,
+          "sym": "buildFolderTreeNode#1",
+          "syms": [
+            "buildFolderTreeNode"
+          ],
+          "hdr": "function buildFolderTreeNode(folder) {",
+          "tok": 718,
+          "contentHash": "6a904e",
+          "structHash": "51e93d74d7",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3114,
+          "len": 24,
+          "sym": "expandToFolder",
+          "syms": [
+            "expandToFolder"
+          ],
+          "hdr": "",
+          "tok": 227,
+          "contentHash": "a08828",
+          "structHash": "fe312d9cf2",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3138,
+          "len": 48,
+          "sym": "setMainMode+1",
+          "syms": [
+            "setMainMode",
+            "refreshMainView"
+          ],
+          "hdr": "",
+          "tok": 378,
+          "contentHash": "cd335d",
+          "structHash": "5d26f8c682",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3186,
+          "len": 19,
+          "sym": "openVisualFolderInPlace",
+          "syms": [
+            "openVisualFolderInPlace"
+          ],
+          "hdr": "",
+          "tok": 217,
+          "contentHash": "5d1c2b",
+          "structHash": "391019b0f3",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3205,
+          "len": 36,
+          "sym": "loadVisualRootLayer",
+          "syms": [
+            "loadVisualRootLayer"
+          ],
+          "hdr": "",
+          "tok": 304,
+          "contentHash": "660141",
+          "structHash": "fbe005789a",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3241,
+          "len": 86,
+          "sym": "selectFolder+5",
+          "syms": [
+            "selectFolder",
+            "getBookmarkHostname",
+            "getBookmarkFaviconUrl",
+            "getRecentVisitsLabels",
+            "loadRecentVisits",
+            "saveRecentVisits"
+          ],
+          "hdr": "",
+          "tok": 774,
+          "contentHash": "0cd509",
+          "structHash": "ba77955ef0",
+          "flags": "WNH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3327,
+          "len": 59,
+          "sym": "recordRecentVisit+2",
+          "syms": [
+            "recordRecentVisit",
+            "clearRecentVisits",
+            "renderRecentVisits"
+          ],
+          "hdr": "",
+          "tok": 531,
+          "contentHash": "8f28bd",
+          "structHash": "a95af1f263",
+          "flags": "NH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3386,
+          "len": 92,
+          "sym": "renderItems#0",
+          "syms": [
+            "renderItems"
+          ],
+          "hdr": "function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {",
+          "tok": 1029,
+          "contentHash": "948eff",
+          "structHash": "c7bc4ecae0",
+          "flags": "HX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3478,
+          "len": 73,
+          "sym": "renderItems#1",
+          "syms": [
+            "renderItems"
+          ],
+          "hdr": "function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {",
+          "tok": 1063,
+          "contentHash": "a030f7",
+          "structHash": "6ede4f28ea",
+          "flags": "NHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3551,
+          "len": 90,
+          "sym": "renderItems#2",
+          "syms": [
+            "renderItems"
+          ],
+          "hdr": "function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {",
+          "tok": 1050,
+          "contentHash": "53a882",
+          "structHash": "a275078ca3",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3641,
+          "len": 98,
+          "sym": "renderItems#3",
+          "syms": [
+            "renderItems"
+          ],
+          "hdr": "function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {",
+          "tok": 1040,
+          "contentHash": "3107c4",
+          "structHash": "e34eb5d4c9",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3739,
+          "len": 56,
+          "sym": "renderItems#4",
+          "syms": [
+            "renderItems"
+          ],
+          "hdr": "function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {",
+          "tok": 786,
+          "contentHash": "e79edc",
+          "structHash": "06a5067e0c",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3795,
+          "len": 78,
+          "sym": "moveFolder+8",
+          "syms": [
+            "moveFolder",
+            "isDescendant",
+            "isSystemFolderNode",
+            "getVisualItemKey",
+            "getBookmarkById",
+            "getVisualTarget",
+            "clearBatchSelectionForNavigation",
+            "refreshVisualManagementSurface",
+            "getActiveCardSurfaceGrid"
+          ],
+          "hdr": "",
+          "tok": 690,
+          "contentHash": "19173c",
+          "structHash": "1e7dfb7f10",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3873,
+          "len": 40,
+          "sym": "syncBatchModeInPlace+3",
+          "syms": [
+            "syncBatchModeInPlace",
+            "toggleVisualItemSelection",
+            "enterBatchSelection",
+            "exitBatchSelection"
+          ],
+          "hdr": "",
+          "tok": 381,
+          "contentHash": "2f2593",
+          "structHash": "a3310dff02",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3913,
+          "len": 50,
+          "sym": "renderBatchModeToolbar#0",
+          "syms": [
+            "renderBatchModeToolbar"
+          ],
+          "hdr": "function renderBatchModeToolbar(grid, targetContainerId, isBatchManagementSurface) {",
+          "tok": 1059,
+          "contentHash": "c8558e",
+          "structHash": "4b78c3cb79",
+          "flags": "HX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 3963,
+          "len": 72,
+          "sym": "renderBatchModeToolbar#1",
+          "syms": [
+            "renderBatchModeToolbar"
+          ],
+          "hdr": "function renderBatchModeToolbar(grid, targetContainerId, isBatchManagementSurface) {",
+          "tok": 1049,
+          "contentHash": "2467cb",
+          "structHash": "2d8d88f2e6",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4035,
+          "len": 19,
+          "sym": "renderBatchModeToolbar#2",
+          "syms": [
+            "renderBatchModeToolbar"
+          ],
+          "hdr": "function renderBatchModeToolbar(grid, targetContainerId, isBatchManagementSurface) {",
+          "tok": 180,
+          "contentHash": "163b79",
+          "structHash": "4bb7f40090",
+          "flags": "HX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4054,
+          "len": 47,
+          "sym": "getNormalizedVisualSelection+3",
+          "syms": [
+            "getNormalizedVisualSelection",
+            "getFolderTreeImpact",
+            "getFolderById",
+            "getSiblingFolderParentId"
+          ],
+          "hdr": "",
+          "tok": 460,
+          "contentHash": "7d333a",
+          "structHash": "ee17a88609",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4101,
+          "len": 33,
+          "sym": "handleRenameFolder+1",
+          "syms": [
+            "handleRenameFolder",
+            "handleCreateSiblingFolder"
+          ],
+          "hdr": "",
+          "tok": 259,
+          "contentHash": "ba5b83",
+          "structHash": "5d7de6d951",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4134,
+          "len": 39,
+          "sym": "handleDeleteFolder+2",
+          "syms": [
+            "handleDeleteFolder",
+            "handleDeleteVisualFolder",
+            "handleDeleteBookmark"
+          ],
+          "hdr": "",
+          "tok": 331,
+          "contentHash": "4fed5b",
+          "structHash": "b596c592c6",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4173,
+          "len": 74,
+          "sym": "requestVisualDeletion+3",
+          "syms": [
+            "requestVisualDeletion",
+            "removeMockBookmark",
+            "removeMockFolderTree",
+            "handleDeleteSelectedVisualItems"
+          ],
+          "hdr": "",
+          "tok": 716,
+          "contentHash": "dc55c1",
+          "structHash": "053ecdf886",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4247,
+          "len": 41,
+          "sym": "handleCreateSubfolder",
+          "syms": [
+            "handleCreateSubfolder"
+          ],
+          "hdr": "",
+          "tok": 360,
+          "contentHash": "78c5b1",
+          "structHash": "0797358657",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4288,
+          "len": 46,
+          "sym": "moveBookmark",
+          "syms": [
+            "moveBookmark"
+          ],
+          "hdr": "",
+          "tok": 402,
+          "contentHash": "2e7cb9",
+          "structHash": "f53d890365",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4334,
+          "len": 86,
+          "sym": "setTheme",
+          "syms": [
+            "setTheme"
+          ],
+          "hdr": "",
+          "tok": 853,
+          "contentHash": "c75350",
+          "structHash": "645f35717e",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4420,
+          "len": 37,
+          "sym": "renderLanguageSelector+1",
+          "syms": [
+            "renderLanguageSelector",
+            "selectLanguage"
+          ],
+          "hdr": "",
+          "tok": 302,
+          "contentHash": "217906",
+          "structHash": "3331294207",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4457,
+          "len": 46,
+          "sym": "renderThemeSelector+2",
+          "syms": [
+            "renderThemeSelector",
+            "setWallpaperManagerDirty",
+            "syncWallpaperManagerPlaybackControls"
+          ],
+          "hdr": "",
+          "tok": 427,
+          "contentHash": "7e40f4",
+          "structHash": "b3fb53de13",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4503,
+          "len": 32,
+          "sym": "syncWallpaperManagerControls+1",
+          "syms": [
+            "syncWallpaperManagerControls",
+            "showWallpaperManagerSaveStatus"
+          ],
+          "hdr": "",
+          "tok": 394,
+          "contentHash": "c480a0",
+          "structHash": "a95b3dec00",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4535,
+          "len": 24,
+          "sym": "saveWallpaperManagerSettings",
+          "syms": [
+            "saveWallpaperManagerSettings"
+          ],
+          "hdr": "",
+          "tok": 365,
+          "contentHash": "2338a0",
+          "structHash": "a5abaca14f",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4559,
+          "len": 67,
+          "sym": "applyBackgroundSettings",
+          "syms": [
+            "applyBackgroundSettings"
+          ],
+          "hdr": "",
+          "tok": 697,
+          "contentHash": "57e046",
+          "structHash": "629fd2a2d2",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4626,
+          "len": 123,
+          "sym": "renderSearchEngineSelector",
+          "syms": [
+            "renderSearchEngineSelector"
+          ],
+          "hdr": "",
+          "tok": 1352,
+          "contentHash": "dac463",
+          "structHash": "ffe3d63796",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4749,
+          "len": 24,
+          "sym": "selectSearchEngine",
+          "syms": [
+            "selectSearchEngine"
+          ],
+          "hdr": "",
+          "tok": 251,
+          "contentHash": "950800",
+          "structHash": "2be36fab2c",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4773,
+          "len": 63,
+          "sym": "promptAddCustomEngine",
+          "syms": [
+            "promptAddCustomEngine"
+          ],
+          "hdr": "",
+          "tok": 735,
+          "contentHash": "bebd2f",
+          "structHash": "530646453a",
+          "flags": "WNH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4836,
+          "len": 35,
+          "sym": "deleteCustomSearchEngine+1",
+          "syms": [
+            "deleteCustomSearchEngine",
+            "triggerWebSearch"
+          ],
+          "hdr": "",
+          "tok": 354,
+          "contentHash": "9dab2f",
+          "structHash": "1fa57d74a4",
+          "flags": "WNH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4871,
+          "len": 28,
+          "sym": "nextSlide",
+          "syms": [
+            "nextSlide"
+          ],
+          "hdr": "",
+          "tok": 235,
+          "contentHash": "836f84",
+          "structHash": "e4c6a2cf14",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4899,
+          "len": 68,
+          "sym": "handleBgUploads+1",
+          "syms": [
+            "handleBgUploads",
+            "deleteWallpaper"
+          ],
+          "hdr": "",
+          "tok": 523,
+          "contentHash": "5f943a",
+          "structHash": "e9150f6e99",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 4967,
+          "len": 46,
+          "sym": "renderThumbnails",
+          "syms": [
+            "renderThumbnails"
+          ],
+          "hdr": "",
+          "tok": 481,
+          "contentHash": "6ff383",
+          "structHash": "b171dcfca5",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 5013,
+          "len": 50,
+          "sym": "applyWallpaperPreview",
+          "syms": [
+            "applyWallpaperPreview"
+          ],
+          "hdr": "",
+          "tok": 467,
+          "contentHash": "b1ff4c",
+          "structHash": "6e940e2f63",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 5063,
+          "len": 96,
+          "sym": "showImageLightbox",
+          "syms": [
+            "showImageLightbox"
+          ],
+          "hdr": "",
+          "tok": 820,
+          "contentHash": "f0c057",
+          "structHash": "0a7072aebe",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 5159,
+          "len": 81,
+          "sym": "setViewMode+3",
+          "syms": [
+            "setViewMode",
+            "openFolderModal",
+            "navigateInsideModal",
+            "loadModalFolderContent"
+          ],
+          "hdr": "",
+          "tok": 770,
+          "contentHash": "7f09d6",
+          "structHash": "32f97407e6",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 5240,
+          "len": 40,
+          "sym": "handleModalBack+2",
+          "syms": [
+            "handleModalBack",
+            "closeFolderModal",
+            "hideFolderContextMenu"
+          ],
+          "hdr": "",
+          "tok": 390,
+          "contentHash": "0c4710",
+          "structHash": "673d54ca70",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 5280,
+          "len": 31,
+          "sym": "showFolderContextMenu",
+          "syms": [
+            "showFolderContextMenu"
+          ],
+          "hdr": "",
+          "tok": 389,
+          "contentHash": "d3315a",
+          "structHash": "c06e57b3a3",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 5311,
+          "len": 80,
+          "sym": "showVisualContextMenu",
+          "syms": [
+            "showVisualContextMenu"
+          ],
+          "hdr": "",
+          "tok": 955,
+          "contentHash": "3b613a",
+          "structHash": "4df9d20f17",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 5391,
+          "len": 18,
+          "sym": "getSidebarContextFolderId+1",
+          "syms": [
+            "getSidebarContextFolderId",
+            "markSidebarFolderActive"
+          ],
+          "hdr": "",
+          "tok": 164,
+          "contentHash": "99389b",
+          "structHash": "7e854081f1",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 5409,
+          "len": 87,
+          "sym": "setupEventListeners#0",
+          "syms": [
+            "setupEventListeners"
+          ],
+          "hdr": "function setupEventListeners() {",
+          "tok": 1055,
+          "contentHash": "7ba5ad",
+          "structHash": "ac27f028d9",
+          "flags": "HX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 5496,
+          "len": 105,
+          "sym": "setupEventListeners#1",
+          "syms": [
+            "setupEventListeners"
+          ],
+          "hdr": "function setupEventListeners() {",
+          "tok": 1030,
+          "contentHash": "5fd2fc",
+          "structHash": "df4ce1f3d0",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 5601,
+          "len": 101,
+          "sym": "setupEventListeners#2",
+          "syms": [
+            "setupEventListeners"
+          ],
+          "hdr": "function setupEventListeners() {",
+          "tok": 1042,
+          "contentHash": "5f5c1b",
+          "structHash": "391d302e54",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 5702,
+          "len": 115,
+          "sym": "setupEventListeners#3",
+          "syms": [
+            "setupEventListeners"
+          ],
+          "hdr": "function setupEventListeners() {",
+          "tok": 1024,
+          "contentHash": "ead179",
+          "structHash": "991a6cf595",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 5817,
+          "len": 117,
+          "sym": "setupEventListeners#4",
+          "syms": [
+            "setupEventListeners"
+          ],
+          "hdr": "function setupEventListeners() {",
+          "tok": 1028,
+          "contentHash": "4474e0",
+          "structHash": "a326d4b4c5",
+          "flags": "HX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 5934,
+          "len": 90,
+          "sym": "setupEventListeners#5",
+          "syms": [
+            "setupEventListeners"
+          ],
+          "hdr": "function setupEventListeners() {",
+          "tok": 1037,
+          "contentHash": "0d3aaf",
+          "structHash": "0e1bb8d63d",
+          "flags": "HX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6024,
+          "len": 114,
+          "sym": "setupEventListeners#6",
+          "syms": [
+            "setupEventListeners"
+          ],
+          "hdr": "function setupEventListeners() {",
+          "tok": 1030,
+          "contentHash": "42f444",
+          "structHash": "3e74b92368",
+          "flags": "WHX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6138,
+          "len": 32,
+          "sym": "setupEventListeners#7",
+          "syms": [
+            "setupEventListeners"
+          ],
+          "hdr": "function setupEventListeners() {",
+          "tok": 297,
+          "contentHash": "d257c1",
+          "structHash": "c2699f92ad",
+          "flags": "HX"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6170,
+          "len": 79,
+          "sym": "setupSyncListeners+1",
+          "syms": [
+            "setupSyncListeners",
+            "loadMockData"
+          ],
+          "hdr": "",
+          "tok": 735,
+          "contentHash": "4a28ff",
+          "structHash": "340a8da72b",
+          "flags": "WNH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6249,
+          "len": 10,
+          "sym": "setSearchLayout",
+          "syms": [
+            "setSearchLayout"
+          ],
+          "hdr": "",
+          "tok": 110,
+          "contentHash": "6185f7",
+          "structHash": "eac5d181d7",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6259,
+          "len": 66,
+          "sym": "syncDrawerControls",
+          "syms": [
+            "syncDrawerControls"
+          ],
+          "hdr": "",
+          "tok": 764,
+          "contentHash": "3e4c71",
+          "structHash": "2bc8b07e3c",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6325,
+          "len": 20,
+          "sym": "openControlDrawer+1",
+          "syms": [
+            "openControlDrawer",
+            "closeControlDrawer"
+          ],
+          "hdr": "",
+          "tok": 195,
+          "contentHash": "f58e03",
+          "structHash": "8397265893",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6345,
+          "len": 128,
+          "sym": "setupControlSurface",
+          "syms": [
+            "setupControlSurface"
+          ],
+          "hdr": "",
+          "tok": 1219,
+          "contentHash": "1110f8",
+          "structHash": "a7c749f41a",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6473,
+          "len": 26,
+          "sym": "updateBackFolderButtons",
+          "syms": [
+            "updateBackFolderButtons"
+          ],
+          "hdr": "",
+          "tok": 276,
+          "contentHash": "6a4ea9",
+          "structHash": "736e48ae39",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6499,
+          "len": 73,
+          "sym": "showToast+2",
+          "syms": [
+            "showToast",
+            "getOrderedSelectedTargets",
+            "toggleSelectAllCurrentItems"
+          ],
+          "hdr": "",
+          "tok": 605,
+          "contentHash": "fc4c3b",
+          "structHash": "2cb4b5a831",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6572,
+          "len": 38,
+          "sym": "normalizeAndValidateBookmarkUrl+1",
+          "syms": [
+            "normalizeAndValidateBookmarkUrl",
+            "cancelLongPressTimer"
+          ],
+          "hdr": "",
+          "tok": 441,
+          "contentHash": "c3ccd9",
+          "structHash": "fa2699b46c",
+          "flags": "WNH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6610,
+          "len": 31,
+          "sym": "bindLongPressGlobalListeners",
+          "syms": [
+            "bindLongPressGlobalListeners"
+          ],
+          "hdr": "",
+          "tok": 272,
+          "contentHash": "67be0f",
+          "structHash": "59af9f2563",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6641,
+          "len": 101,
+          "sym": "attachLongPressToCard",
+          "syms": [
+            "attachLongPressToCard"
+          ],
+          "hdr": "",
+          "tok": 970,
+          "contentHash": "6cc47e",
+          "structHash": "5d6ca25d67",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6742,
+          "len": 41,
+          "sym": "updateBookmarkOrFolder+1",
+          "syms": [
+            "updateBookmarkOrFolder",
+            "cancelInlineCardEdit"
+          ],
+          "hdr": "",
+          "tok": 327,
+          "contentHash": "94afef",
+          "structHash": "67eaa86b60",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6783,
+          "len": 113,
+          "sym": "startInlineCardEdit",
+          "syms": [
+            "startInlineCardEdit"
+          ],
+          "hdr": "",
+          "tok": 1169,
+          "contentHash": "a19084",
+          "structHash": "249c245de6",
+          "flags": "WNH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6896,
+          "len": 33,
+          "sym": "moveMockBookmark+1",
+          "syms": [
+            "moveMockBookmark",
+            "moveMockFolder"
+          ],
+          "hdr": "",
+          "tok": 353,
+          "contentHash": "8833eb",
+          "structHash": "8d8ef1079a",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 6929,
+          "len": 76,
+          "sym": "moveMultipleItems+1",
+          "syms": [
+            "moveMultipleItems",
+            "getOrderedFolderOptionsForMove"
+          ],
+          "hdr": "",
+          "tok": 701,
+          "contentHash": "0d6451",
+          "structHash": "f3ca80c802",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7005,
+          "len": 57,
+          "sym": "renderMoveFolderList",
+          "syms": [
+            "renderMoveFolderList"
+          ],
+          "hdr": "",
+          "tok": 589,
+          "contentHash": "f3dffb",
+          "structHash": "2efc96d48e",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7062,
+          "len": 28,
+          "sym": "openMoveItemsDialog",
+          "syms": [
+            "openMoveItemsDialog"
+          ],
+          "hdr": "",
+          "tok": 309,
+          "contentHash": "fccb2d",
+          "structHash": "de07968153",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7090,
+          "len": 21,
+          "sym": "computeBatchRenamedTitles",
+          "syms": [
+            "computeBatchRenamedTitles"
+          ],
+          "hdr": "",
+          "tok": 292,
+          "contentHash": "0863cf",
+          "structHash": "e8511bd65e",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7111,
+          "len": 18,
+          "sym": "renderBatchRenamePreview",
+          "syms": [
+            "renderBatchRenamePreview"
+          ],
+          "hdr": "",
+          "tok": 206,
+          "contentHash": "6913f1",
+          "structHash": "da79cb0c79",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7129,
+          "len": 64,
+          "sym": "openBatchRenameDialog",
+          "syms": [
+            "openBatchRenameDialog"
+          ],
+          "hdr": "",
+          "tok": 1037,
+          "contentHash": "bf31a8",
+          "structHash": "6390d9ecdf",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7193,
+          "len": 85,
+          "sym": "executeBatchRename+1",
+          "syms": [
+            "executeBatchRename",
+            "handleBatchOpenSelected"
+          ],
+          "hdr": "",
+          "tok": 767,
+          "contentHash": "bb9ba3",
+          "structHash": "6b029a1802",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7278,
+          "len": 116,
+          "sym": "setupEnhancedManagementDialogs",
+          "syms": [
+            "setupEnhancedManagementDialogs"
+          ],
+          "hdr": "",
+          "tok": 1266,
+          "contentHash": "687383",
+          "structHash": "8a271bdc57",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7394,
+          "len": 68,
+          "sym": "clearBackCardSpringTimer+3",
+          "syms": [
+            "clearBackCardSpringTimer",
+            "captureDragPayload",
+            "resolveDroppedTargets",
+            "getParentTargetIdForSurface"
+          ],
+          "hdr": "",
+          "tok": 570,
+          "contentHash": "8fec5c",
+          "structHash": "8727aeac23",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7462,
+          "len": 92,
+          "sym": "attachBackCardDragAndDrop",
+          "syms": [
+            "attachBackCardDragAndDrop"
+          ],
+          "hdr": "",
+          "tok": 933,
+          "contentHash": "c9266d",
+          "structHash": "a5d6f44e2a",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7554,
+          "len": 44,
+          "sym": "attachNewFolderCardDragAndDrop",
+          "syms": [
+            "attachNewFolderCardDragAndDrop"
+          ],
+          "hdr": "",
+          "tok": 405,
+          "contentHash": "90c470",
+          "structHash": "5e16c3307b",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7598,
+          "len": 35,
+          "sym": "attachEmptyGridDropTarget",
+          "syms": [
+            "attachEmptyGridDropTarget"
+          ],
+          "hdr": "",
+          "tok": 346,
+          "contentHash": "8c8a84",
+          "structHash": "9ee401470b",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7633,
+          "len": 42,
+          "sym": "openCreateFolderDialog",
+          "syms": [
+            "openCreateFolderDialog"
+          ],
+          "hdr": "",
+          "tok": 509,
+          "contentHash": "179080",
+          "structHash": "ea3defc6c1",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7675,
+          "len": 73,
+          "sym": "executeCreateFolderFromDialog+1",
+          "syms": [
+            "executeCreateFolderFromDialog",
+            "getFolderPreviewBookmarks"
+          ],
+          "hdr": "",
+          "tok": 640,
+          "contentHash": "982736",
+          "structHash": "8334ff2088",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7748,
+          "len": 41,
+          "sym": "getCurrentBreadcrumbTrail",
+          "syms": [
+            "getCurrentBreadcrumbTrail"
+          ],
+          "hdr": "",
+          "tok": 410,
+          "contentHash": "be0831",
+          "structHash": "56fcc49ee0",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7789,
+          "len": 44,
+          "sym": "bindBreadcrumbInteractions",
+          "syms": [
+            "bindBreadcrumbInteractions"
+          ],
+          "hdr": "",
+          "tok": 447,
+          "contentHash": "7061c9",
+          "structHash": "a295645dfc",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7833,
+          "len": 45,
+          "sym": "syncMobileBatchDock",
+          "syms": [
+            "syncMobileBatchDock"
+          ],
+          "hdr": "",
+          "tok": 802,
+          "contentHash": "e78499",
+          "structHash": "7438c56073",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7878,
+          "len": 35,
+          "sym": "updateWallpaperManagerPreview+1",
+          "syms": [
+            "updateWallpaperManagerPreview",
+            "isAdaptiveWallpaperAccentEnabled"
+          ],
+          "hdr": "",
+          "tok": 408,
+          "contentHash": "00ce06",
+          "structHash": "7f94327c78",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7913,
+          "len": 37,
+          "sym": "applyAdaptiveWallpaperAccent",
+          "syms": [
+            "applyAdaptiveWallpaperAccent"
+          ],
+          "hdr": "",
+          "tok": 398,
+          "contentHash": "ad90d5",
+          "structHash": "cc3968b917",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7950,
+          "len": 44,
+          "sym": "setupLivingCardEffects",
+          "syms": [
+            "setupLivingCardEffects"
+          ],
+          "hdr": "",
+          "tok": 503,
+          "contentHash": "736fbf",
+          "structHash": "da5aeff156",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 7994,
+          "len": 14,
+          "sym": "getCommandPaletteActions",
+          "syms": [
+            "getCommandPaletteActions"
+          ],
+          "hdr": "",
+          "tok": 492,
+          "contentHash": "00576c",
+          "structHash": "4b0d8ae711",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 8008,
+          "len": 49,
+          "sym": "renderCommandPaletteResults",
+          "syms": [
+            "renderCommandPaletteResults"
+          ],
+          "hdr": "",
+          "tok": 731,
+          "contentHash": "3809bf",
+          "structHash": "1631947ef7",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 8057,
+          "len": 33,
+          "sym": "executeCommandPaletteItem+2",
+          "syms": [
+            "executeCommandPaletteItem",
+            "openCommandPalette",
+            "closeCommandPalette"
+          ],
+          "hdr": "",
+          "tok": 265,
+          "contentHash": "f48b5c",
+          "structHash": "9683125730",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 8090,
+          "len": 88,
+          "sym": "setupV25Enhancements",
+          "syms": [
+            "setupV25Enhancements"
+          ],
+          "hdr": "",
+          "tok": 931,
+          "contentHash": "bde305",
+          "structHash": "75815e08b8",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 8178,
+          "len": 50,
+          "sym": "runFlipLayout",
+          "syms": [
+            "runFlipLayout"
+          ],
+          "hdr": "",
+          "tok": 490,
+          "contentHash": "bfd8a3",
+          "structHash": "72e385b7b0",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 8228,
+          "len": 25,
+          "sym": "runDirectionalViewTransition",
+          "syms": [
+            "runDirectionalViewTransition"
+          ],
+          "hdr": "",
+          "tok": 200,
+          "contentHash": "9ba39d",
+          "structHash": "dc8dd78df8",
+          "flags": "WH"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 8253,
+          "len": 20,
+          "sym": "navigateUpOneFolder",
+          "syms": [
+            "navigateUpOneFolder"
+          ],
+          "hdr": "",
+          "tok": 244,
+          "contentHash": "2c06e7",
+          "structHash": "de95e180c4",
+          "flags": "H"
+        },
+        {
+          "relPath": "dashboard.js",
+          "startLine": 8273,
+          "len": 51,
+          "sym": "setupV251ControlsAndShortcuts",
+          "syms": [
+            "setupV251ControlsAndShortcuts"
+          ],
+          "hdr": "",
+          "tok": 572,
+          "contentHash": "1c8cd1",
+          "structHash": "f0fee3f5d6",
+          "flags": "H"
+        }
+      ]
+    },
+    "manifest.json": {
+      "mtimeMs": 1797923538720,
+      "size": 774,
+      "blocks": [
+        {
+          "relPath": "manifest.json",
+          "startLine": 1,
+          "len": 34,
+          "sym": "manifest_version+17",
+          "syms": [
+            "manifest.json:head",
+            "manifest_version",
+            "name",
+            "version",
+            "description",
+            "permissions",
+            "background",
+            "service_worker",
+            "icons",
+            "16",
+            "32",
+            "48",
+            "128",
+            "action",
+            "default_title",
+            "default_icon",
+            "chrome_url_overrides",
+            "newtab"
+          ],
+          "hdr": "",
+          "tok": 198,
+          "contentHash": "802d31",
+          "structHash": "fdb6c692ce",
+          "flags": "A"
+        }
+      ]
+    },
+    "popup.js": {
+      "mtimeMs": 1797923243933,
+      "size": 32893,
+      "blocks": [
+        {
+          "relPath": "popup.js",
+          "startLine": 1,
+          "len": 2,
+          "sym": "popup.js:head",
+          "syms": [
+            "popup.js:head"
+          ],
+          "hdr": "",
+          "tok": 22,
+          "contentHash": "d33f1c",
+          "structHash": "d33f1c1cc1",
+          "flags": ""
+        },
+        {
+          "relPath": "popup.js",
+          "startLine": 3,
+          "len": 94,
+          "sym": "escapeHtml#0",
+          "syms": [
+            "escapeHtml"
+          ],
+          "hdr": "function escapeHtml(str) {",
+          "tok": 1047,
+          "contentHash": "e79384",
+          "structHash": "1bc52ecd07",
+          "flags": "X"
+        },
+        {
+          "relPath": "popup.js",
+          "startLine": 97,
+          "len": 100,
+          "sym": "escapeHtml#1",
+          "syms": [
+            "escapeHtml"
+          ],
+          "hdr": "function escapeHtml(str) {",
+          "tok": 1044,
+          "contentHash": "17f3f6",
+          "structHash": "4dda1df702",
+          "flags": "X"
+        },
+        {
+          "relPath": "popup.js",
+          "startLine": 197,
+          "len": 84,
+          "sym": "escapeHtml#2",
+          "syms": [
+            "escapeHtml"
+          ],
+          "hdr": "function escapeHtml(str) {",
+          "tok": 1056,
+          "contentHash": "47bb76",
+          "structHash": "5a92a10463",
+          "flags": "X"
+        },
+        {
+          "relPath": "popup.js",
+          "startLine": 281,
+          "len": 102,
+          "sym": "escapeHtml#3",
+          "syms": [
+            "escapeHtml"
+          ],
+          "hdr": "function escapeHtml(str) {",
+          "tok": 1044,
+          "contentHash": "7493e1",
+          "structHash": "740a5b1230",
+          "flags": "X"
+        },
+        {
+          "relPath": "popup.js",
+          "startLine": 383,
+          "len": 65,
+          "sym": "escapeHtml#4",
+          "syms": [
+            "escapeHtml"
+          ],
+          "hdr": "function escapeHtml(str) {",
+          "tok": 708,
+          "contentHash": "e80b6c",
+          "structHash": "c0f8d05534",
+          "flags": "X"
+        },
+        {
+          "relPath": "popup.js",
+          "startLine": 448,
+          "len": 22,
+          "sym": "setupLanguage",
+          "syms": [
+            "setupLanguage"
+          ],
+          "hdr": "",
+          "tok": 152,
+          "contentHash": "0bec72",
+          "structHash": "aba76bd56b",
+          "flags": ""
+        },
+        {
+          "relPath": "popup.js",
+          "startLine": 470,
+          "len": 87,
+          "sym": "applyTranslations",
+          "syms": [
+            "applyTranslations"
+          ],
+          "hdr": "",
+          "tok": 955,
+          "contentHash": "b93195",
+          "structHash": "308e2a30f1",
+          "flags": ""
+        },
+        {
+          "relPath": "popup.js",
+          "startLine": 557,
+          "len": 87,
+          "sym": "applyPopupTheme+4",
+          "syms": [
+            "applyPopupTheme",
+            "initApp",
+            "loadBookmarksTree",
+            "parseBookmarkNode",
+            "getAllFlatBookmarks"
+          ],
+          "hdr": "",
+          "tok": 664,
+          "contentHash": "28eb1f",
+          "structHash": "b372c15662",
+          "flags": ""
+        },
+        {
+          "relPath": "popup.js",
+          "startLine": 644,
+          "len": 61,
+          "sym": "renderSidebar+2",
+          "syms": [
+            "renderSidebar",
+            "createSidebarItem",
+            "selectFolder"
+          ],
+          "hdr": "",
+          "tok": 478,
+          "contentHash": "4ccebc",
+          "structHash": "c3f3a1f8a4",
+          "flags": ""
+        },
+        {
+          "relPath": "popup.js",
+          "startLine": 705,
+          "len": 60,
+          "sym": "renderBookmarks",
+          "syms": [
+            "renderBookmarks"
+          ],
+          "hdr": "",
+          "tok": 511,
+          "contentHash": "251f3e",
+          "structHash": "00b526a7ea",
+          "flags": "N"
+        },
+        {
+          "relPath": "popup.js",
+          "startLine": 765,
+          "len": 48,
+          "sym": "setupEventListeners+1",
+          "syms": [
+            "setupEventListeners",
+            "setupSyncListeners"
+          ],
+          "hdr": "",
+          "tok": 415,
+          "contentHash": "f2b76e",
+          "structHash": "b32b613ac0",
+          "flags": "W"
+        },
+        {
+          "relPath": "popup.js",
+          "startLine": 813,
+          "len": 40,
+          "sym": "loadMockData",
+          "syms": [
+            "loadMockData"
+          ],
+          "hdr": "",
+          "tok": 339,
+          "contentHash": "46710b",
+          "structHash": "e9e6135538",
+          "flags": "N"
+        }
+      ]
+    }
+  },
+  "blocks": {
+    "00:00": {
+      "bid": "00:00",
+      "shardId": "00",
+      "relPath": ".learnings/ERRORS.md",
+      "startLine": 1,
+      "len": 11,
+      "tok": 295,
+      "sym": "Project Error Log+1",
+      "syms": [
+        "Project Error Log",
+        "2026-09-05 — Dashboard card rendering failed after a mode-control update"
+      ],
+      "hdr": "",
+      "flags": "W",
+      "contentHash": "d96248",
+      "structHash": "3dc7bcbb0f",
+      "calls": [
+        "00:23",
+        "00:1y",
+        "00:2y",
+        "00:2j"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:01": {
+      "bid": "00:01",
+      "shardId": "00",
+      "relPath": ".learnings/ERRORS.md",
+      "startLine": 12,
+      "len": 7,
+      "tok": 247,
+      "sym": "2026-07-20 — Browser-specific New Tab redirect failed in Edge",
+      "syms": [
+        "2026-07-20 — Browser-specific New Tab redirect failed in Edge"
+      ],
+      "hdr": "",
+      "flags": "",
+      "contentHash": "85f0ea",
+      "structHash": "e280f92503",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:02": {
+      "bid": "00:02",
+      "shardId": "00",
+      "relPath": ".learnings/ERRORS.md",
+      "startLine": 19,
+      "len": 7,
+      "tok": 370,
+      "sym": "2026-08-20 — Visual-folder navigation was implemented on the wrong surface",
+      "syms": [
+        "2026-08-20 — Visual-folder navigation was implemented on the wrong surface"
+      ],
+      "hdr": "",
+      "flags": "N",
+      "contentHash": "82e16e",
+      "structHash": "ee2c53aafe",
+      "calls": [
+        "00:1y",
+        "00:2h"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:03": {
+      "bid": "00:03",
+      "shardId": "00",
+      "relPath": ".learnings/ERRORS.md",
+      "startLine": 26,
+      "len": 7,
+      "tok": 294,
+      "sym": "2026-08-20 — Theme selection state and wallpaper clarity did not cover all themes",
+      "syms": [
+        "2026-08-20 — Theme selection state and wallpaper clarity did not cover all themes"
+      ],
+      "hdr": "",
+      "flags": "W",
+      "contentHash": "de9a0b",
+      "structHash": "26ed116978",
+      "calls": [
+        "00:2j"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:04": {
+      "bid": "00:04",
+      "shardId": "00",
+      "relPath": ".learnings/ERRORS.md",
+      "startLine": 33,
+      "len": 7,
+      "tok": 277,
+      "sym": "2026-12-22 — MV3 CSP blocked inline onerror favicon fallback handlers",
+      "syms": [
+        "2026-12-22 — MV3 CSP blocked inline onerror favicon fallback handlers"
+      ],
+      "hdr": "",
+      "flags": "A",
+      "contentHash": "a6794a",
+      "structHash": "0986cddf0a",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:05": {
+      "bid": "00:05",
+      "shardId": "00",
+      "relPath": "AGENTS.md",
+      "startLine": 1,
+      "len": 32,
+      "tok": 447,
+      "sym": "CanvasTab Project Instructions+4",
+      "syms": [
+        "CanvasTab Project Instructions",
+        "Entry points",
+        "Local checks",
+        "Project boundaries",
+        "AgentLogic Governance"
+      ],
+      "hdr": "",
+      "flags": "WA",
+      "contentHash": "3f9739",
+      "structHash": "010722fcef",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:06": {
+      "bid": "00:06",
+      "shardId": "00",
+      "relPath": "CODE_MAP.md",
+      "startLine": 1,
+      "len": 16,
+      "tok": 230,
+      "sym": "Code Map+1",
+      "syms": [
+        "Code Map",
+        "Entry Points"
+      ],
+      "hdr": "",
+      "flags": "W",
+      "contentHash": "1a2903",
+      "structHash": "4a5a886ae5",
+      "calls": [
+        "00:1s"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:07": {
+      "bid": "00:07",
+      "shardId": "00",
+      "relPath": "CODE_MAP.md",
+      "startLine": 17,
+      "len": 16,
+      "tok": 969,
+      "sym": "Module and Symbol Ownership",
+      "syms": [
+        "Module and Symbol Ownership"
+      ],
+      "hdr": "",
+      "flags": "W",
+      "contentHash": "586db1",
+      "structHash": "fe8390e30d",
+      "calls": [
+        "00:0o",
+        "00:1s",
+        "00:0q",
+        "00:1t"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:08": {
+      "bid": "00:08",
+      "shardId": "00",
+      "relPath": "CODE_MAP.md",
+      "startLine": 33,
+      "len": 10,
+      "tok": 384,
+      "sym": "State and Storage",
+      "syms": [
+        "State and Storage"
+      ],
+      "hdr": "",
+      "flags": "N",
+      "contentHash": "e918c9",
+      "structHash": "3f3c0fff96",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:09": {
+      "bid": "00:09",
+      "shardId": "00",
+      "relPath": "CODE_MAP.md",
+      "startLine": 43,
+      "len": 15,
+      "tok": 516,
+      "sym": "Interfaces and Validation+1",
+      "syms": [
+        "Interfaces and Validation",
+        "Known Gaps"
+      ],
+      "hdr": "",
+      "flags": "W",
+      "contentHash": "497a82",
+      "structHash": "5f169dc188",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0a": {
+      "bid": "00:0a",
+      "shardId": "00",
+      "relPath": "DESIGN.md",
+      "startLine": 1,
+      "len": 102,
+      "tok": 784,
+      "sym": "CanvasTab v2.5 UI/UX Design Specification (DESIGN.md)+2",
+      "syms": [
+        "DESIGN.md:head",
+        "CanvasTab v2.5 UI/UX Design Specification (DESIGN.md)",
+        "Overview"
+      ],
+      "hdr": "",
+      "flags": "",
+      "contentHash": "0e7a9d",
+      "structHash": "5158fc0f05",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0b": {
+      "bid": "00:0b",
+      "shardId": "00",
+      "relPath": "DESIGN.md",
+      "startLine": 103,
+      "len": 5,
+      "tok": 270,
+      "sym": "Colors & Offline Typography",
+      "syms": [
+        "Colors & Offline Typography"
+      ],
+      "hdr": "",
+      "flags": "W",
+      "contentHash": "ec3d30",
+      "structHash": "8f94bed6e9",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0c": {
+      "bid": "00:0c",
+      "shardId": "00",
+      "relPath": "DESIGN.md",
+      "startLine": 108,
+      "len": 8,
+      "tok": 306,
+      "sym": "Living UI Motion & Atmosphere",
+      "syms": [
+        "Living UI Motion & Atmosphere"
+      ],
+      "hdr": "",
+      "flags": "",
+      "contentHash": "64709a",
+      "structHash": "e97ce36789",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0d": {
+      "bid": "00:0d",
+      "shardId": "00",
+      "relPath": "DESIGN.md",
+      "startLine": 116,
+      "len": 27,
+      "tok": 904,
+      "sym": "Key v2.5 Components",
+      "syms": [
+        "Key v2.5 Components"
+      ],
+      "hdr": "",
+      "flags": "WA",
+      "contentHash": "f6e281",
+      "structHash": "1009a7f3fa",
+      "calls": [
+        "00:4g"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0e": {
+      "bid": "00:0e",
+      "shardId": "00",
+      "relPath": "DESIGN.md",
+      "startLine": 143,
+      "len": 7,
+      "tok": 172,
+      "sym": "Preserved v2.4.0 Interactions & Invariants",
+      "syms": [
+        "Preserved v2.4.0 Interactions & Invariants"
+      ],
+      "hdr": "",
+      "flags": "",
+      "contentHash": "43f3a0",
+      "structHash": "fade8a05da",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0f": {
+      "bid": "00:0f",
+      "shardId": "00",
+      "relPath": "NEXT_STEPS.md",
+      "startLine": 1,
+      "len": 31,
+      "tok": 304,
+      "sym": "CanvasTab Next Steps+4",
+      "syms": [
+        "NEXT_STEPS.md:head",
+        "CanvasTab Next Steps",
+        "Completed: Real Chrome Regression Test",
+        "Test checklist",
+        "Status"
+      ],
+      "hdr": "",
+      "flags": "N",
+      "contentHash": "27b3fc",
+      "structHash": "1590ba1386",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0g": {
+      "bid": "00:0g",
+      "shardId": "00",
+      "relPath": "NEXT_STEPS.md",
+      "startLine": 32,
+      "len": 13,
+      "tok": 206,
+      "sym": "Deferred Until The Next Store Release",
+      "syms": [
+        "Deferred Until The Next Store Release"
+      ],
+      "hdr": "",
+      "flags": "",
+      "contentHash": "4c8dae",
+      "structHash": "858f859834",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0h": {
+      "bid": "00:0h",
+      "shardId": "00",
+      "relPath": "PRIVACY.md",
+      "startLine": 1,
+      "len": 61,
+      "tok": 622,
+      "sym": "CanvasTab Privacy Policy+8",
+      "syms": [
+        "CanvasTab Privacy Policy",
+        "Overview",
+        "Data Collection",
+        "Local Storage Only",
+        "Permissions Used",
+        "Third-Party Services",
+        "Data Sharing",
+        "Changes to This Policy",
+        "Contact"
+      ],
+      "hdr": "",
+      "flags": "WA",
+      "contentHash": "647df6",
+      "structHash": "26e50beec6",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0i": {
+      "bid": "00:0i",
+      "shardId": "00",
+      "relPath": "PROJECT_MAP.md",
+      "startLine": 1,
+      "len": 15,
+      "tok": 270,
+      "sym": "Project Map+2",
+      "syms": [
+        "Project Map",
+        "L1 — Entry & Surface",
+        "L2 — Flow & Lifecycle"
+      ],
+      "hdr": "",
+      "flags": "W",
+      "contentHash": "b6d520",
+      "structHash": "797797b5c7",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0j": {
+      "bid": "00:0j",
+      "shardId": "00",
+      "relPath": "PROJECT_MAP.md",
+      "startLine": 16,
+      "len": 10,
+      "tok": 751,
+      "sym": "L3 — Control & Verification",
+      "syms": [
+        "L3 — Control & Verification"
+      ],
+      "hdr": "",
+      "flags": "A",
+      "contentHash": "375a25",
+      "structHash": "8801b1a965",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0k": {
+      "bid": "00:0k",
+      "shardId": "00",
+      "relPath": "PROJECT_MAP.md",
+      "startLine": 26,
+      "len": 10,
+      "tok": 168,
+      "sym": "L4 — Base & Dependencies+1",
+      "syms": [
+        "L4 — Base & Dependencies",
+        "Unconfirmed Points"
+      ],
+      "hdr": "",
+      "flags": "",
+      "contentHash": "b79646",
+      "structHash": "42ada2dfc4",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0l": {
+      "bid": "00:0l",
+      "shardId": "00",
+      "relPath": "README.md",
+      "startLine": 1,
+      "len": 23,
+      "tok": 484,
+      "sym": "CanvasTab: Wallpaper Canvas & Bookmark Organizer+1",
+      "syms": [
+        "CanvasTab: Wallpaper Canvas & Bookmark Organizer",
+        "🆕 What’s New (v2.5.0)"
+      ],
+      "hdr": "",
+      "flags": "NH",
+      "contentHash": "954665",
+      "structHash": "92436e8266",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0m": {
+      "bid": "00:0m",
+      "shardId": "00",
+      "relPath": "README.md",
+      "startLine": 24,
+      "len": 12,
+      "tok": 327,
+      "sym": "✨ Features",
+      "syms": [
+        "✨ Features"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "29db68",
+      "structHash": "d08d4634a0",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0n": {
+      "bid": "00:0n",
+      "shardId": "00",
+      "relPath": "README.md",
+      "startLine": 36,
+      "len": 43,
+      "tok": 387,
+      "sym": "📸 Screenshots & Gallery+4",
+      "syms": [
+        "📸 Screenshots & Gallery",
+        "🌐 Compatibility",
+        "🔒 Privacy",
+        "📦 Installation",
+        "📄 License"
+      ],
+      "hdr": "",
+      "flags": "NH",
+      "contentHash": "2c0fbf",
+      "structHash": "d4d40308b0",
+      "calls": [
+        "00:0h"
+      ],
+      "contracts": [
+        "00:0h"
+      ],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0o": {
+      "bid": "00:0o",
+      "shardId": "00",
+      "relPath": "background.js",
+      "startLine": 1,
+      "len": 37,
+      "tok": 369,
+      "sym": "updatePopupState+1",
+      "syms": [
+        "background.js:head",
+        "updatePopupState"
+      ],
+      "hdr": "",
+      "flags": "W",
+      "contentHash": "f5fd6e",
+      "structHash": "a98b12e4be",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": [
+        "Keep Chrome native New Tab cancel target and Edge about:blank fallback to prevent static New Tab override loops."
+      ]
+    },
+    "00:0p": {
+      "bid": "00:0p",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1,
+      "len": 24,
+      "tok": 257,
+      "sym": "escapeHtml+1",
+      "syms": [
+        "dashboard.js:head",
+        "escapeHtml"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "78180d",
+      "structHash": "844f5fc98e",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0q": {
+      "bid": "00:0q",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 25,
+      "len": 92,
+      "tok": 1053,
+      "sym": "setStorageItem#0",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "165b5f",
+      "structHash": "44191f5046",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0r": {
+      "bid": "00:0r",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 117,
+      "len": 81,
+      "tok": 1049,
+      "sym": "setStorageItem#1",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "4e23c2",
+      "structHash": "da403ddfc1",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0s": {
+      "bid": "00:0s",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 198,
+      "len": 84,
+      "tok": 1045,
+      "sym": "setStorageItem#2",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "8fe7e7",
+      "structHash": "99e778f534",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0t": {
+      "bid": "00:0t",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 282,
+      "len": 73,
+      "tok": 1053,
+      "sym": "setStorageItem#3",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "af507d",
+      "structHash": "b3c1abaec5",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0u": {
+      "bid": "00:0u",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 355,
+      "len": 78,
+      "tok": 1054,
+      "sym": "setStorageItem#4",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "c9434f",
+      "structHash": "3936f798e1",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0v": {
+      "bid": "00:0v",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 433,
+      "len": 82,
+      "tok": 1053,
+      "sym": "setStorageItem#5",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "048314",
+      "structHash": "049bc515cb",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0w": {
+      "bid": "00:0w",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 515,
+      "len": 87,
+      "tok": 1064,
+      "sym": "setStorageItem#6",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "af1984",
+      "structHash": "751e2a10e4",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0x": {
+      "bid": "00:0x",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 602,
+      "len": 76,
+      "tok": 1060,
+      "sym": "setStorageItem#7",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "c671e1",
+      "structHash": "7578afbe65",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0y": {
+      "bid": "00:0y",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 678,
+      "len": 66,
+      "tok": 1060,
+      "sym": "setStorageItem#8",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "2832cc",
+      "structHash": "39d90cb9c6",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:0z": {
+      "bid": "00:0z",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 744,
+      "len": 83,
+      "tok": 1066,
+      "sym": "setStorageItem#9",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "7e0cbb",
+      "structHash": "ab7364b48f",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:10": {
+      "bid": "00:10",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 827,
+      "len": 83,
+      "tok": 1057,
+      "sym": "setStorageItem#10",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "5a5429",
+      "structHash": "5180befbcb",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:11": {
+      "bid": "00:11",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 910,
+      "len": 80,
+      "tok": 1062,
+      "sym": "setStorageItem#11",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "1db81c",
+      "structHash": "4c9a0da0fe",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:12": {
+      "bid": "00:12",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 990,
+      "len": 63,
+      "tok": 1059,
+      "sym": "setStorageItem#12",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "f3d3b9",
+      "structHash": "9ae9f3f9ea",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:13": {
+      "bid": "00:13",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1053,
+      "len": 53,
+      "tok": 1057,
+      "sym": "setStorageItem#13",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "740ce8",
+      "structHash": "71eba87126",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:14": {
+      "bid": "00:14",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1106,
+      "len": 53,
+      "tok": 1074,
+      "sym": "setStorageItem#14",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "096af3",
+      "structHash": "1cfa9c48a0",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:15": {
+      "bid": "00:15",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1159,
+      "len": 56,
+      "tok": 1065,
+      "sym": "setStorageItem#15",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "abc2fc",
+      "structHash": "cb4e987b08",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:16": {
+      "bid": "00:16",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1215,
+      "len": 77,
+      "tok": 1049,
+      "sym": "setStorageItem#16",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "d2a834",
+      "structHash": "fbe3af8b7f",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:17": {
+      "bid": "00:17",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1292,
+      "len": 84,
+      "tok": 1053,
+      "sym": "setStorageItem#17",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "ff8eba",
+      "structHash": "d659376041",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:18": {
+      "bid": "00:18",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1376,
+      "len": 84,
+      "tok": 1056,
+      "sym": "setStorageItem#18",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "0884ee",
+      "structHash": "11da0f0200",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:19": {
+      "bid": "00:19",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1460,
+      "len": 92,
+      "tok": 1055,
+      "sym": "setStorageItem#19",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "77ddbf",
+      "structHash": "ba9a7926ec",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1a": {
+      "bid": "00:1a",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1552,
+      "len": 82,
+      "tok": 1051,
+      "sym": "setStorageItem#20",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "e973ef",
+      "structHash": "9a40b464d7",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1b": {
+      "bid": "00:1b",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1634,
+      "len": 80,
+      "tok": 1058,
+      "sym": "setStorageItem#21",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "c71123",
+      "structHash": "2aa0671543",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1c": {
+      "bid": "00:1c",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1714,
+      "len": 64,
+      "tok": 1038,
+      "sym": "setStorageItem#22",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "35f59d",
+      "structHash": "bf4807a180",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1d": {
+      "bid": "00:1d",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1778,
+      "len": 61,
+      "tok": 1070,
+      "sym": "setStorageItem#23",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "c1daa8",
+      "structHash": "f6c52ac42e",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1e": {
+      "bid": "00:1e",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1839,
+      "len": 72,
+      "tok": 1055,
+      "sym": "setStorageItem#24",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "12ec8b",
+      "structHash": "0ed7f19067",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1f": {
+      "bid": "00:1f",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1911,
+      "len": 77,
+      "tok": 1054,
+      "sym": "setStorageItem#25",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "c5da07",
+      "structHash": "3f67c3e726",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1g": {
+      "bid": "00:1g",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 1988,
+      "len": 67,
+      "tok": 1054,
+      "sym": "setStorageItem#26",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "WHX",
+      "contentHash": "170c38",
+      "structHash": "ea2099f15b",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1h": {
+      "bid": "00:1h",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2055,
+      "len": 38,
+      "tok": 1033,
+      "sym": "setStorageItem#27",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "HX",
+      "contentHash": "da32d8",
+      "structHash": "5011ba3f27",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1i": {
+      "bid": "00:1i",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2093,
+      "len": 19,
+      "tok": 1074,
+      "sym": "setStorageItem#28",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "HX",
+      "contentHash": "49147f",
+      "structHash": "c82c1ffd45",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1j": {
+      "bid": "00:1j",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2112,
+      "len": 172,
+      "tok": 977,
+      "sym": "setStorageItem#29",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "HX",
+      "contentHash": "435485",
+      "structHash": "178788ad1e",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1k": {
+      "bid": "00:1k",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2284,
+      "len": 69,
+      "tok": 772,
+      "sym": "setStorageItem#30",
+      "syms": [
+        "setStorageItem"
+      ],
+      "hdr": "function setStorageItem(key, value) {",
+      "flags": "HX",
+      "contentHash": "366bc6",
+      "structHash": "06fb87e080",
+      "calls": [
+        "00:3f",
+        "00:0q",
+        "00:1l",
+        "00:21"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1l": {
+      "bid": "00:1l",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2353,
+      "len": 28,
+      "tok": 207,
+      "sym": "setupLanguage",
+      "syms": [
+        "setupLanguage"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "ef3025",
+      "structHash": "aeb2fbb728",
+      "calls": [
+        "00:1m"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1m": {
+      "bid": "00:1m",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2381,
+      "len": 93,
+      "tok": 1047,
+      "sym": "applyTranslations#0",
+      "syms": [
+        "applyTranslations"
+      ],
+      "hdr": "function applyTranslations() {",
+      "flags": "WHX",
+      "contentHash": "8f61f6",
+      "structHash": "0c923c03d9",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1n": {
+      "bid": "00:1n",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2474,
+      "len": 71,
+      "tok": 1052,
+      "sym": "applyTranslations#1",
+      "syms": [
+        "applyTranslations"
+      ],
+      "hdr": "function applyTranslations() {",
+      "flags": "HX",
+      "contentHash": "d1e614",
+      "structHash": "784520f48c",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1o": {
+      "bid": "00:1o",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2545,
+      "len": 59,
+      "tok": 1067,
+      "sym": "applyTranslations#2",
+      "syms": [
+        "applyTranslations"
+      ],
+      "hdr": "function applyTranslations() {",
+      "flags": "HX",
+      "contentHash": "a89a28",
+      "structHash": "ef750af9ad",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1p": {
+      "bid": "00:1p",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2604,
+      "len": 46,
+      "tok": 957,
+      "sym": "applyTranslations#3",
+      "syms": [
+        "applyTranslations"
+      ],
+      "hdr": "function applyTranslations() {",
+      "flags": "HX",
+      "contentHash": "c7dba9",
+      "structHash": "9e5237bf73",
+      "calls": [
+        "00:22",
+        "00:1q",
+        "00:2k",
+        "00:2l"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1q": {
+      "bid": "00:1q",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2650,
+      "len": 18,
+      "tok": 210,
+      "sym": "checkNewtabVisibility",
+      "syms": [
+        "checkNewtabVisibility"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "f344ec",
+      "structHash": "f2e4c5f355",
+      "calls": [
+        "00:1r"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1r": {
+      "bid": "00:1r",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2668,
+      "len": 58,
+      "tok": 615,
+      "sym": "renderNewtabState",
+      "syms": [
+        "renderNewtabState"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "f3806c",
+      "structHash": "9585b1d0cc",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1s": {
+      "bid": "00:1s",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2726,
+      "len": 62,
+      "tok": 587,
+      "sym": "loadSavedSettings+1",
+      "syms": [
+        "loadSavedSettings",
+        "initApp"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "d3d0e2",
+      "structHash": "773a218219",
+      "calls": [
+        "00:1q",
+        "00:2y",
+        "00:1y",
+        "00:2j"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1t": {
+      "bid": "00:1t",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2788,
+      "len": 90,
+      "tok": 737,
+      "sym": "loadBookmarksTree+2",
+      "syms": [
+        "loadBookmarksTree",
+        "parseBookmarkNode",
+        "getAllFlatBookmarks"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "bbac59",
+      "structHash": "f3decd1f7b",
+      "calls": [
+        "00:1u",
+        "00:2y",
+        "00:1y"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1u": {
+      "bid": "00:1u",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2878,
+      "len": 74,
+      "tok": 620,
+      "sym": "isOtherBookmarksFolder+5",
+      "syms": [
+        "isOtherBookmarksFolder",
+        "getOtherBookmarksFolderId",
+        "getOtherBookmarksFlat",
+        "mergeUniqueBookmarks",
+        "getDisplayBookmarksForFolder",
+        "renderSidebar"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "6dc912",
+      "structHash": "c4437e0d7e",
+      "calls": [
+        "00:1v",
+        "00:1x"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1v": {
+      "bid": "00:1v",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 2952,
+      "len": 75,
+      "tok": 1050,
+      "sym": "buildFolderTreeNode#0",
+      "syms": [
+        "buildFolderTreeNode"
+      ],
+      "hdr": "function buildFolderTreeNode(folder) {",
+      "flags": "WHX",
+      "contentHash": "0bf6cf",
+      "structHash": "e8b0abf678",
+      "calls": [
+        "00:1u",
+        "00:0p",
+        "00:3w",
+        "00:2z"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1w": {
+      "bid": "00:1w",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3027,
+      "len": 87,
+      "tok": 718,
+      "sym": "buildFolderTreeNode#1",
+      "syms": [
+        "buildFolderTreeNode"
+      ],
+      "hdr": "function buildFolderTreeNode(folder) {",
+      "flags": "WHX",
+      "contentHash": "6a904e",
+      "structHash": "51e93d74d7",
+      "calls": [
+        "00:1y",
+        "00:21",
+        "00:3w",
+        "00:3o"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1x": {
+      "bid": "00:1x",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3114,
+      "len": 24,
+      "tok": 227,
+      "sym": "expandToFolder",
+      "syms": [
+        "expandToFolder"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "a08828",
+      "structHash": "fe312d9cf2",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:1y": {
+      "bid": "00:1y",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3138,
+      "len": 48,
+      "tok": 378,
+      "sym": "setMainMode+1",
+      "syms": [
+        "setMainMode",
+        "refreshMainView"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "cd335d",
+      "structHash": "5d26f8c682",
+      "calls": [
+        "00:28",
+        "00:20",
+        "00:21",
+        "00:1z"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": [
+        "Update drawer-mode active states inside setMainMode() only; never reference mode inside renderItems()."
+      ]
+    },
+    "00:1z": {
+      "bid": "00:1z",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3186,
+      "len": 19,
+      "tok": 217,
+      "sym": "openVisualFolderInPlace",
+      "syms": [
+        "openVisualFolderInPlace"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "5d1c2b",
+      "structHash": "391019b0f3",
+      "calls": [
+        "00:28",
+        "00:1u",
+        "00:23",
+        "00:3g"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": [
+        "Preserve folder scope (currentFolderId / modalActiveFolderId) across subfolder creation and post-mutation bookmark reloads."
+      ]
+    },
+    "00:20": {
+      "bid": "00:20",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3205,
+      "len": 36,
+      "tok": 304,
+      "sym": "loadVisualRootLayer",
+      "syms": [
+        "loadVisualRootLayer"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "660141",
+      "structHash": "fbe005789a",
+      "calls": [
+        "00:2z",
+        "00:1u",
+        "00:23"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:21": {
+      "bid": "00:21",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3241,
+      "len": 86,
+      "tok": 774,
+      "sym": "selectFolder+5",
+      "syms": [
+        "selectFolder",
+        "getBookmarkHostname",
+        "getBookmarkFaviconUrl",
+        "getRecentVisitsLabels",
+        "loadRecentVisits",
+        "saveRecentVisits"
+      ],
+      "hdr": "",
+      "flags": "WNH",
+      "contentHash": "0cd509",
+      "structHash": "ba77955ef0",
+      "calls": [
+        "00:28",
+        "00:1x",
+        "00:1u",
+        "00:23"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:22": {
+      "bid": "00:22",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3327,
+      "len": 59,
+      "tok": 531,
+      "sym": "recordRecentVisit+2",
+      "syms": [
+        "recordRecentVisit",
+        "clearRecentVisits",
+        "renderRecentVisits"
+      ],
+      "hdr": "",
+      "flags": "NH",
+      "contentHash": "8f28bd",
+      "structHash": "a95af1f263",
+      "calls": [
+        "00:21",
+        "00:0p"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:23": {
+      "bid": "00:23",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3386,
+      "len": 92,
+      "tok": 1029,
+      "sym": "renderItems#0",
+      "syms": [
+        "renderItems"
+      ],
+      "hdr": "function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {",
+      "flags": "HX",
+      "contentHash": "948eff",
+      "structHash": "c7bc4ecae0",
+      "calls": [
+        "00:28",
+        "00:2a",
+        "00:2d",
+        "00:20"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:24": {
+      "bid": "00:24",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3478,
+      "len": 73,
+      "tok": 1063,
+      "sym": "renderItems#1",
+      "syms": [
+        "renderItems"
+      ],
+      "hdr": "function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {",
+      "flags": "NHX",
+      "contentHash": "a030f7",
+      "structHash": "6ede4f28ea",
+      "calls": [
+        "00:2h",
+        "00:3y",
+        "00:28",
+        "00:41"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:25": {
+      "bid": "00:25",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3551,
+      "len": 90,
+      "tok": 1050,
+      "sym": "renderItems#2",
+      "syms": [
+        "renderItems"
+      ],
+      "hdr": "function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {",
+      "flags": "WHX",
+      "contentHash": "53a882",
+      "structHash": "a275078ca3",
+      "calls": [
+        "00:0p",
+        "00:3w",
+        "00:2y",
+        "00:21"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:26": {
+      "bid": "00:26",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3641,
+      "len": 98,
+      "tok": 1040,
+      "sym": "renderItems#3",
+      "syms": [
+        "renderItems"
+      ],
+      "hdr": "function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {",
+      "flags": "WHX",
+      "contentHash": "3107c4",
+      "structHash": "e34eb5d4c9",
+      "calls": [
+        "00:29",
+        "00:2y",
+        "00:21",
+        "00:1z"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:27": {
+      "bid": "00:27",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3739,
+      "len": 56,
+      "tok": 786,
+      "sym": "renderItems#4",
+      "syms": [
+        "renderItems"
+      ],
+      "hdr": "function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {",
+      "flags": "WHX",
+      "contentHash": "e79edc",
+      "structHash": "06a5067e0c",
+      "calls": [
+        "00:0p",
+        "00:29",
+        "00:22",
+        "00:2f"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": [
+        "Never emit inline HTML event handlers (onerror/onclick) in MV3 markup; use data-fallback-display with capturing document error delegation."
+      ]
+    },
+    "00:28": {
+      "bid": "00:28",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3795,
+      "len": 78,
+      "tok": 690,
+      "sym": "moveFolder+8",
+      "syms": [
+        "moveFolder",
+        "isDescendant",
+        "isSystemFolderNode",
+        "getVisualItemKey",
+        "getBookmarkById",
+        "getVisualTarget",
+        "clearBatchSelectionForNavigation",
+        "refreshVisualManagementSurface",
+        "getActiveCardSurfaceGrid"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "19173c",
+      "structHash": "1e7dfb7f10",
+      "calls": [
+        "00:1t",
+        "00:3n",
+        "00:1u",
+        "00:3h"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:29": {
+      "bid": "00:29",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3873,
+      "len": 40,
+      "tok": 381,
+      "sym": "syncBatchModeInPlace+3",
+      "syms": [
+        "syncBatchModeInPlace",
+        "toggleVisualItemSelection",
+        "enterBatchSelection",
+        "exitBatchSelection"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "2f2593",
+      "structHash": "a3310dff02",
+      "calls": [
+        "00:28",
+        "00:2d",
+        "00:2a"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2a": {
+      "bid": "00:2a",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3913,
+      "len": 50,
+      "tok": 1059,
+      "sym": "renderBatchModeToolbar#0",
+      "syms": [
+        "renderBatchModeToolbar"
+      ],
+      "hdr": "function renderBatchModeToolbar(grid, targetContainerId, isBatchManagementSurface) {",
+      "flags": "HX",
+      "contentHash": "c8558e",
+      "structHash": "4b78c3cb79",
+      "calls": [
+        "00:3h",
+        "00:28",
+        "00:2y",
+        "00:29"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2b": {
+      "bid": "00:2b",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 3963,
+      "len": 72,
+      "tok": 1049,
+      "sym": "renderBatchModeToolbar#1",
+      "syms": [
+        "renderBatchModeToolbar"
+      ],
+      "hdr": "function renderBatchModeToolbar(grid, targetContainerId, isBatchManagementSurface) {",
+      "flags": "WHX",
+      "contentHash": "2467cb",
+      "structHash": "2d8d88f2e6",
+      "calls": [
+        "00:3q",
+        "00:3u",
+        "00:2g",
+        "00:42"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2c": {
+      "bid": "00:2c",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4035,
+      "len": 19,
+      "tok": 180,
+      "sym": "renderBatchModeToolbar#2",
+      "syms": [
+        "renderBatchModeToolbar"
+      ],
+      "hdr": "function renderBatchModeToolbar(grid, targetContainerId, isBatchManagementSurface) {",
+      "flags": "HX",
+      "contentHash": "163b79",
+      "structHash": "4bb7f40090",
+      "calls": [
+        "00:43",
+        "00:44"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2d": {
+      "bid": "00:2d",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4054,
+      "len": 47,
+      "tok": 460,
+      "sym": "getNormalizedVisualSelection+3",
+      "syms": [
+        "getNormalizedVisualSelection",
+        "getFolderTreeImpact",
+        "getFolderById",
+        "getSiblingFolderParentId"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "7d333a",
+      "structHash": "ee17a88609",
+      "calls": [
+        "00:28"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2e": {
+      "bid": "00:2e",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4101,
+      "len": 33,
+      "tok": 259,
+      "sym": "handleRenameFolder+1",
+      "syms": [
+        "handleRenameFolder",
+        "handleCreateSiblingFolder"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "ba5b83",
+      "structHash": "5d7de6d951",
+      "calls": [
+        "00:2d",
+        "00:1t",
+        "00:1u",
+        "00:1y"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2f": {
+      "bid": "00:2f",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4134,
+      "len": 39,
+      "tok": 331,
+      "sym": "handleDeleteFolder+2",
+      "syms": [
+        "handleDeleteFolder",
+        "handleDeleteVisualFolder",
+        "handleDeleteBookmark"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "4fed5b",
+      "structHash": "b596c592c6",
+      "calls": [
+        "00:1t",
+        "00:1u",
+        "00:1y",
+        "00:28"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2g": {
+      "bid": "00:2g",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4173,
+      "len": 74,
+      "tok": 716,
+      "sym": "requestVisualDeletion+3",
+      "syms": [
+        "requestVisualDeletion",
+        "removeMockBookmark",
+        "removeMockFolderTree",
+        "handleDeleteSelectedVisualItems"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "dc55c1",
+      "structHash": "053ecdf886",
+      "calls": [
+        "00:2d",
+        "00:1t",
+        "00:28"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2h": {
+      "bid": "00:2h",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4247,
+      "len": 41,
+      "tok": 360,
+      "sym": "handleCreateSubfolder",
+      "syms": [
+        "handleCreateSubfolder"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "78c5b1",
+      "structHash": "0797358657",
+      "calls": [
+        "00:1t",
+        "00:1u",
+        "00:2y",
+        "00:1y"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2i": {
+      "bid": "00:2i",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4288,
+      "len": 46,
+      "tok": 402,
+      "sym": "moveBookmark",
+      "syms": [
+        "moveBookmark"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "2e7cb9",
+      "structHash": "f53d890365",
+      "calls": [
+        "00:1t",
+        "00:3n",
+        "00:1u",
+        "00:28"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2j": {
+      "bid": "00:2j",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4334,
+      "len": 86,
+      "tok": 853,
+      "sym": "setTheme",
+      "syms": [
+        "setTheme"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "c75350",
+      "structHash": "645f35717e",
+      "calls": [
+        "00:2l"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": [
+        "Immediately re-sync control-drawer theme button active states and keep .wallpaper-mask backed by var(--bg-primary)."
+      ]
+    },
+    "00:2k": {
+      "bid": "00:2k",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4420,
+      "len": 37,
+      "tok": 302,
+      "sym": "renderLanguageSelector+1",
+      "syms": [
+        "renderLanguageSelector",
+        "selectLanguage"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "217906",
+      "structHash": "3331294207",
+      "calls": [
+        "00:1m",
+        "00:2l",
+        "00:1y",
+        "00:2p"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2l": {
+      "bid": "00:2l",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4457,
+      "len": 46,
+      "tok": 427,
+      "sym": "renderThemeSelector+2",
+      "syms": [
+        "renderThemeSelector",
+        "setWallpaperManagerDirty",
+        "syncWallpaperManagerPlaybackControls"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "7e40f4",
+      "structHash": "b3fb53de13",
+      "calls": [
+        "00:2j"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2m": {
+      "bid": "00:2m",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4503,
+      "len": 32,
+      "tok": 394,
+      "sym": "syncWallpaperManagerControls+1",
+      "syms": [
+        "syncWallpaperManagerControls",
+        "showWallpaperManagerSaveStatus"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "c480a0",
+      "structHash": "a95b3dec00",
+      "calls": [
+        "00:2l"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2n": {
+      "bid": "00:2n",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4535,
+      "len": 24,
+      "tok": 365,
+      "sym": "saveWallpaperManagerSettings",
+      "syms": [
+        "saveWallpaperManagerSettings"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "2338a0",
+      "structHash": "a5abaca14f",
+      "calls": [
+        "00:2o",
+        "00:3d",
+        "00:2l",
+        "00:2m"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2o": {
+      "bid": "00:2o",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4559,
+      "len": 67,
+      "tok": 697,
+      "sym": "applyBackgroundSettings",
+      "syms": [
+        "applyBackgroundSettings"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "57e046",
+      "structHash": "629fd2a2d2",
+      "calls": [
+        "00:0q",
+        "00:45",
+        "00:46",
+        "00:2v"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2p": {
+      "bid": "00:2p",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4626,
+      "len": 123,
+      "tok": 1352,
+      "sym": "renderSearchEngineSelector",
+      "syms": [
+        "renderSearchEngineSelector"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "dac463",
+      "structHash": "ffe3d63796",
+      "calls": [
+        "00:0p",
+        "00:2s",
+        "00:2q",
+        "00:2r"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2q": {
+      "bid": "00:2q",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4749,
+      "len": 24,
+      "tok": 251,
+      "sym": "selectSearchEngine",
+      "syms": [
+        "selectSearchEngine"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "950800",
+      "structHash": "2be36fab2c",
+      "calls": [
+        "00:2p"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2r": {
+      "bid": "00:2r",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4773,
+      "len": 63,
+      "tok": 735,
+      "sym": "promptAddCustomEngine",
+      "syms": [
+        "promptAddCustomEngine"
+      ],
+      "hdr": "",
+      "flags": "WNH",
+      "contentHash": "bebd2f",
+      "structHash": "530646453a",
+      "calls": [
+        "00:4g",
+        "00:2q"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2s": {
+      "bid": "00:2s",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4836,
+      "len": 35,
+      "tok": 354,
+      "sym": "deleteCustomSearchEngine+1",
+      "syms": [
+        "deleteCustomSearchEngine",
+        "triggerWebSearch"
+      ],
+      "hdr": "",
+      "flags": "WNH",
+      "contentHash": "9dab2f",
+      "structHash": "1fa57d74a4",
+      "calls": [
+        "00:2q",
+        "00:2p"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2t": {
+      "bid": "00:2t",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4871,
+      "len": 28,
+      "tok": 235,
+      "sym": "nextSlide",
+      "syms": [
+        "nextSlide"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "836f84",
+      "structHash": "e4c6a2cf14",
+      "calls": [
+        "00:0q"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2u": {
+      "bid": "00:2u",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4899,
+      "len": 68,
+      "tok": 523,
+      "sym": "handleBgUploads+1",
+      "syms": [
+        "handleBgUploads",
+        "deleteWallpaper"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "5f943a",
+      "structHash": "e9150f6e99",
+      "calls": [
+        "00:2o",
+        "00:3d"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2v": {
+      "bid": "00:2v",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 4967,
+      "len": 46,
+      "tok": 481,
+      "sym": "renderThumbnails",
+      "syms": [
+        "renderThumbnails"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "6ff383",
+      "structHash": "b171dcfca5",
+      "calls": [
+        "00:2o",
+        "00:2x",
+        "00:2u"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2w": {
+      "bid": "00:2w",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 5013,
+      "len": 50,
+      "tok": 467,
+      "sym": "applyWallpaperPreview",
+      "syms": [
+        "applyWallpaperPreview"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "b1ff4c",
+      "structHash": "6e940e2f63",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2x": {
+      "bid": "00:2x",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 5063,
+      "len": 96,
+      "tok": 820,
+      "sym": "showImageLightbox",
+      "syms": [
+        "showImageLightbox"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "f0c057",
+      "structHash": "0a7072aebe",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2y": {
+      "bid": "00:2y",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 5159,
+      "len": 81,
+      "tok": 770,
+      "sym": "setViewMode+3",
+      "syms": [
+        "setViewMode",
+        "openFolderModal",
+        "navigateInsideModal",
+        "loadModalFolderContent"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "7f09d6",
+      "structHash": "32f97407e6",
+      "calls": [
+        "00:4c",
+        "00:28",
+        "00:23"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:2z": {
+      "bid": "00:2z",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 5240,
+      "len": 40,
+      "tok": 390,
+      "sym": "handleModalBack+2",
+      "syms": [
+        "handleModalBack",
+        "closeFolderModal",
+        "hideFolderContextMenu"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "0c4710",
+      "structHash": "673d54ca70",
+      "calls": [
+        "00:28",
+        "00:2y"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:30": {
+      "bid": "00:30",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 5280,
+      "len": 31,
+      "tok": 389,
+      "sym": "showFolderContextMenu",
+      "syms": [
+        "showFolderContextMenu"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "d3315a",
+      "structHash": "c06e57b3a3",
+      "calls": [
+        "00:2d"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:31": {
+      "bid": "00:31",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 5311,
+      "len": 80,
+      "tok": 955,
+      "sym": "showVisualContextMenu",
+      "syms": [
+        "showVisualContextMenu"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "3b613a",
+      "structHash": "4df9d20f17",
+      "calls": [
+        "00:28",
+        "00:2d"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:32": {
+      "bid": "00:32",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 5391,
+      "len": 18,
+      "tok": 164,
+      "sym": "getSidebarContextFolderId+1",
+      "syms": [
+        "getSidebarContextFolderId",
+        "markSidebarFolderActive"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "99389b",
+      "structHash": "7e854081f1",
+      "calls": [
+        "00:2d"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:33": {
+      "bid": "00:33",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 5409,
+      "len": 87,
+      "tok": 1055,
+      "sym": "setupEventListeners#0",
+      "syms": [
+        "setupEventListeners"
+      ],
+      "hdr": "function setupEventListeners() {",
+      "flags": "HX",
+      "contentHash": "7ba5ad",
+      "structHash": "ac27f028d9",
+      "calls": [
+        "00:1y",
+        "00:3d",
+        "00:3c",
+        "00:2y"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:34": {
+      "bid": "00:34",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 5496,
+      "len": 105,
+      "tok": 1030,
+      "sym": "setupEventListeners#1",
+      "syms": [
+        "setupEventListeners"
+      ],
+      "hdr": "function setupEventListeners() {",
+      "flags": "WHX",
+      "contentHash": "5fd2fc",
+      "structHash": "df4ce1f3d0",
+      "calls": [
+        "00:2w",
+        "00:2l",
+        "00:1s",
+        "00:3e"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:35": {
+      "bid": "00:35",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 5601,
+      "len": 101,
+      "tok": 1042,
+      "sym": "setupEventListeners#2",
+      "syms": [
+        "setupEventListeners"
+      ],
+      "hdr": "function setupEventListeners() {",
+      "flags": "WHX",
+      "contentHash": "5f5c1b",
+      "structHash": "391d302e54",
+      "calls": [
+        "00:2z",
+        "00:3m",
+        "00:28",
+        "00:3q"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:36": {
+      "bid": "00:36",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 5702,
+      "len": 115,
+      "tok": 1024,
+      "sym": "setupEventListeners#3",
+      "syms": [
+        "setupEventListeners"
+      ],
+      "hdr": "function setupEventListeners() {",
+      "flags": "WHX",
+      "contentHash": "ead179",
+      "structHash": "991a6cf595",
+      "calls": [
+        "00:2z",
+        "00:3m",
+        "00:2f",
+        "00:2h"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:37": {
+      "bid": "00:37",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 5817,
+      "len": 117,
+      "tok": 1028,
+      "sym": "setupEventListeners#4",
+      "syms": [
+        "setupEventListeners"
+      ],
+      "hdr": "function setupEventListeners() {",
+      "flags": "HX",
+      "contentHash": "4474e0",
+      "structHash": "a326d4b4c5",
+      "calls": [
+        "00:4c",
+        "00:1y",
+        "00:2y"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:38": {
+      "bid": "00:38",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 5934,
+      "len": 90,
+      "tok": 1037,
+      "sym": "setupEventListeners#5",
+      "syms": [
+        "setupEventListeners"
+      ],
+      "hdr": "function setupEventListeners() {",
+      "flags": "HX",
+      "contentHash": "0d3aaf",
+      "structHash": "0e1bb8d63d",
+      "calls": [
+        "00:2u",
+        "00:0q",
+        "00:1q"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:39": {
+      "bid": "00:39",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6024,
+      "len": 114,
+      "tok": 1030,
+      "sym": "setupEventListeners#6",
+      "syms": [
+        "setupEventListeners"
+      ],
+      "hdr": "function setupEventListeners() {",
+      "flags": "WHX",
+      "contentHash": "42f444",
+      "structHash": "3e74b92368",
+      "calls": [
+        "00:3w",
+        "00:1y",
+        "00:2z",
+        "00:23"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3a": {
+      "bid": "00:3a",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6138,
+      "len": 32,
+      "tok": 297,
+      "sym": "setupEventListeners#7",
+      "syms": [
+        "setupEventListeners"
+      ],
+      "hdr": "function setupEventListeners() {",
+      "flags": "HX",
+      "contentHash": "d257c1",
+      "structHash": "c2699f92ad",
+      "calls": [
+        "00:21"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3b": {
+      "bid": "00:3b",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6170,
+      "len": 79,
+      "tok": 735,
+      "sym": "setupSyncListeners+1",
+      "syms": [
+        "setupSyncListeners",
+        "loadMockData"
+      ],
+      "hdr": "",
+      "flags": "WNH",
+      "contentHash": "4a28ff",
+      "structHash": "340a8da72b",
+      "calls": [
+        "00:1t",
+        "00:1u",
+        "00:1y"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3c": {
+      "bid": "00:3c",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6249,
+      "len": 10,
+      "tok": 110,
+      "sym": "setSearchLayout",
+      "syms": [
+        "setSearchLayout"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "6185f7",
+      "structHash": "eac5d181d7",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3d": {
+      "bid": "00:3d",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6259,
+      "len": 66,
+      "tok": 764,
+      "sym": "syncDrawerControls",
+      "syms": [
+        "syncDrawerControls"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "3e4c71",
+      "structHash": "2bc8b07e3c",
+      "calls": [
+        "00:3c",
+        "00:0p",
+        "00:2j",
+        "00:2l"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3e": {
+      "bid": "00:3e",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6325,
+      "len": 20,
+      "tok": 195,
+      "sym": "openControlDrawer+1",
+      "syms": [
+        "openControlDrawer",
+        "closeControlDrawer"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "f58e03",
+      "structHash": "8397265893",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3f": {
+      "bid": "00:3f",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6345,
+      "len": 128,
+      "tok": 1219,
+      "sym": "setupControlSurface",
+      "syms": [
+        "setupControlSurface"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "1110f8",
+      "structHash": "a7c749f41a",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3g": {
+      "bid": "00:3g",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6473,
+      "len": 26,
+      "tok": 276,
+      "sym": "updateBackFolderButtons",
+      "syms": [
+        "updateBackFolderButtons"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "6a4ea9",
+      "structHash": "736e48ae39",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3h": {
+      "bid": "00:3h",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6499,
+      "len": 73,
+      "tok": 605,
+      "sym": "showToast+2",
+      "syms": [
+        "showToast",
+        "getOrderedSelectedTargets",
+        "toggleSelectAllCurrentItems"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "fc4c3b",
+      "structHash": "2cb4b5a831",
+      "calls": [
+        "00:2d",
+        "00:28",
+        "00:29"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3i": {
+      "bid": "00:3i",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6572,
+      "len": 38,
+      "tok": 441,
+      "sym": "normalizeAndValidateBookmarkUrl+1",
+      "syms": [
+        "normalizeAndValidateBookmarkUrl",
+        "cancelLongPressTimer"
+      ],
+      "hdr": "",
+      "flags": "WNH",
+      "contentHash": "c3ccd9",
+      "structHash": "fa2699b46c",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3j": {
+      "bid": "00:3j",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6610,
+      "len": 31,
+      "tok": 272,
+      "sym": "bindLongPressGlobalListeners",
+      "syms": [
+        "bindLongPressGlobalListeners"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "67be0f",
+      "structHash": "59af9f2563",
+      "calls": [
+        "00:3i"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3k": {
+      "bid": "00:3k",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6641,
+      "len": 101,
+      "tok": 970,
+      "sym": "attachLongPressToCard",
+      "syms": [
+        "attachLongPressToCard"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "6cc47e",
+      "structHash": "5d6ca25d67",
+      "calls": [
+        "00:3j",
+        "00:3i"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3l": {
+      "bid": "00:3l",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6742,
+      "len": 41,
+      "tok": 327,
+      "sym": "updateBookmarkOrFolder+1",
+      "syms": [
+        "updateBookmarkOrFolder",
+        "cancelInlineCardEdit"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "94afef",
+      "structHash": "67eaa86b60",
+      "calls": [
+        "00:1t",
+        "00:2d",
+        "00:1u",
+        "00:28"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3m": {
+      "bid": "00:3m",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6783,
+      "len": 113,
+      "tok": 1169,
+      "sym": "startInlineCardEdit",
+      "syms": [
+        "startInlineCardEdit"
+      ],
+      "hdr": "",
+      "flags": "WNH",
+      "contentHash": "a19084",
+      "structHash": "249c245de6",
+      "calls": [
+        "00:3i",
+        "00:2e",
+        "00:28",
+        "00:2d"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3n": {
+      "bid": "00:3n",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6896,
+      "len": 33,
+      "tok": 353,
+      "sym": "moveMockBookmark+1",
+      "syms": [
+        "moveMockBookmark",
+        "moveMockFolder"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "8833eb",
+      "structHash": "8d8ef1079a",
+      "calls": [
+        "00:1t",
+        "00:2d",
+        "00:28"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3o": {
+      "bid": "00:3o",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 6929,
+      "len": 76,
+      "tok": 701,
+      "sym": "moveMultipleItems+1",
+      "syms": [
+        "moveMultipleItems",
+        "getOrderedFolderOptionsForMove"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "0d6451",
+      "structHash": "f3ca80c802",
+      "calls": [
+        "00:28",
+        "00:3h",
+        "00:2d",
+        "00:1t"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3p": {
+      "bid": "00:3p",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7005,
+      "len": 57,
+      "tok": 589,
+      "sym": "renderMoveFolderList",
+      "syms": [
+        "renderMoveFolderList"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "f3dffb",
+      "structHash": "2efc96d48e",
+      "calls": [
+        "00:3o",
+        "00:28",
+        "00:0p"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3q": {
+      "bid": "00:3q",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7062,
+      "len": 28,
+      "tok": 309,
+      "sym": "openMoveItemsDialog",
+      "syms": [
+        "openMoveItemsDialog"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "fccb2d",
+      "structHash": "de07968153",
+      "calls": [
+        "00:3p"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3r": {
+      "bid": "00:3r",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7090,
+      "len": 21,
+      "tok": 292,
+      "sym": "computeBatchRenamedTitles",
+      "syms": [
+        "computeBatchRenamedTitles"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "0863cf",
+      "structHash": "e8511bd65e",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3s": {
+      "bid": "00:3s",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7111,
+      "len": 18,
+      "tok": 206,
+      "sym": "renderBatchRenamePreview",
+      "syms": [
+        "renderBatchRenamePreview"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "6913f1",
+      "structHash": "da79cb0c79",
+      "calls": [
+        "00:3r",
+        "00:0p"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3t": {
+      "bid": "00:3t",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7129,
+      "len": 64,
+      "tok": 1037,
+      "sym": "openBatchRenameDialog",
+      "syms": [
+        "openBatchRenameDialog"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "bf31a8",
+      "structHash": "6390d9ecdf",
+      "calls": [
+        "00:3h",
+        "00:3s"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3u": {
+      "bid": "00:3u",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7193,
+      "len": 85,
+      "tok": 767,
+      "sym": "executeBatchRename+1",
+      "syms": [
+        "executeBatchRename",
+        "handleBatchOpenSelected"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "bb9ba3",
+      "structHash": "6b029a1802",
+      "calls": [
+        "00:3r",
+        "00:1t",
+        "00:3h",
+        "00:2d"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3v": {
+      "bid": "00:3v",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7278,
+      "len": 116,
+      "tok": 1266,
+      "sym": "setupEnhancedManagementDialogs",
+      "syms": [
+        "setupEnhancedManagementDialogs"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "687383",
+      "structHash": "8a271bdc57",
+      "calls": [
+        "00:3p",
+        "00:3o",
+        "00:0q",
+        "00:3s"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3w": {
+      "bid": "00:3w",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7394,
+      "len": 68,
+      "tok": 570,
+      "sym": "clearBackCardSpringTimer+3",
+      "syms": [
+        "clearBackCardSpringTimer",
+        "captureDragPayload",
+        "resolveDroppedTargets",
+        "getParentTargetIdForSurface"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "8fec5c",
+      "structHash": "8727aeac23",
+      "calls": [
+        "00:28",
+        "00:3h",
+        "00:2d"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3x": {
+      "bid": "00:3x",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7462,
+      "len": 92,
+      "tok": 933,
+      "sym": "attachBackCardDragAndDrop",
+      "syms": [
+        "attachBackCardDragAndDrop"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "c9266d",
+      "structHash": "a5d6f44e2a",
+      "calls": [
+        "00:3w",
+        "00:2z",
+        "00:28",
+        "00:2d"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3y": {
+      "bid": "00:3y",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7554,
+      "len": 44,
+      "tok": 405,
+      "sym": "attachNewFolderCardDragAndDrop",
+      "syms": [
+        "attachNewFolderCardDragAndDrop"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "90c470",
+      "structHash": "5e16c3307b",
+      "calls": [
+        "00:3w",
+        "00:40"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:3z": {
+      "bid": "00:3z",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7598,
+      "len": 35,
+      "tok": 346,
+      "sym": "attachEmptyGridDropTarget",
+      "syms": [
+        "attachEmptyGridDropTarget"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "8c8a84",
+      "structHash": "9ee401470b",
+      "calls": [
+        "00:3w",
+        "00:3o"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:40": {
+      "bid": "00:40",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7633,
+      "len": 42,
+      "tok": 509,
+      "sym": "openCreateFolderDialog",
+      "syms": [
+        "openCreateFolderDialog"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "179080",
+      "structHash": "ea3defc6c1",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:41": {
+      "bid": "00:41",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7675,
+      "len": 73,
+      "tok": 640,
+      "sym": "executeCreateFolderFromDialog+1",
+      "syms": [
+        "executeCreateFolderFromDialog",
+        "getFolderPreviewBookmarks"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "982736",
+      "structHash": "8334ff2088",
+      "calls": [
+        "00:3o",
+        "00:1t",
+        "00:3h",
+        "00:1u"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:42": {
+      "bid": "00:42",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7748,
+      "len": 41,
+      "tok": 410,
+      "sym": "getCurrentBreadcrumbTrail",
+      "syms": [
+        "getCurrentBreadcrumbTrail"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "be0831",
+      "structHash": "56fcc49ee0",
+      "calls": [
+        "00:2d"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:43": {
+      "bid": "00:43",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7789,
+      "len": 44,
+      "tok": 447,
+      "sym": "bindBreadcrumbInteractions",
+      "syms": [
+        "bindBreadcrumbInteractions"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "7061c9",
+      "structHash": "a295645dfc",
+      "calls": [
+        "00:2y",
+        "00:20",
+        "00:1z",
+        "00:21"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:44": {
+      "bid": "00:44",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7833,
+      "len": 45,
+      "tok": 802,
+      "sym": "syncMobileBatchDock",
+      "syms": [
+        "syncMobileBatchDock"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "e78499",
+      "structHash": "7438c56073",
+      "calls": [
+        "00:29",
+        "00:3t",
+        "00:3h",
+        "00:3q"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:45": {
+      "bid": "00:45",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7878,
+      "len": 35,
+      "tok": 408,
+      "sym": "updateWallpaperManagerPreview+1",
+      "syms": [
+        "updateWallpaperManagerPreview",
+        "isAdaptiveWallpaperAccentEnabled"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "00ce06",
+      "structHash": "7f94327c78",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:46": {
+      "bid": "00:46",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7913,
+      "len": 37,
+      "tok": 398,
+      "sym": "applyAdaptiveWallpaperAccent",
+      "syms": [
+        "applyAdaptiveWallpaperAccent"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "ad90d5",
+      "structHash": "cc3968b917",
+      "calls": [
+        "00:45"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:47": {
+      "bid": "00:47",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7950,
+      "len": 44,
+      "tok": 503,
+      "sym": "setupLivingCardEffects",
+      "syms": [
+        "setupLivingCardEffects"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "736fbf",
+      "structHash": "da5aeff156",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:48": {
+      "bid": "00:48",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 7994,
+      "len": 14,
+      "tok": 492,
+      "sym": "getCommandPaletteActions",
+      "syms": [
+        "getCommandPaletteActions"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "00576c",
+      "structHash": "4b0d8ae711",
+      "calls": [
+        "00:2j",
+        "00:1y",
+        "00:29",
+        "00:3e"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:49": {
+      "bid": "00:49",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 8008,
+      "len": 49,
+      "tok": 731,
+      "sym": "renderCommandPaletteResults",
+      "syms": [
+        "renderCommandPaletteResults"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "3809bf",
+      "structHash": "1631947ef7",
+      "calls": [
+        "00:21",
+        "00:48",
+        "00:0p"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4a": {
+      "bid": "00:4a",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 8057,
+      "len": 33,
+      "tok": 265,
+      "sym": "executeCommandPaletteItem+2",
+      "syms": [
+        "executeCommandPaletteItem",
+        "openCommandPalette",
+        "closeCommandPalette"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "f48b5c",
+      "structHash": "9683125730",
+      "calls": [
+        "00:22",
+        "00:49"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4b": {
+      "bid": "00:4b",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 8090,
+      "len": 88,
+      "tok": 931,
+      "sym": "setupV25Enhancements",
+      "syms": [
+        "setupV25Enhancements"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "bde305",
+      "structHash": "75815e08b8",
+      "calls": [
+        "00:47",
+        "00:45",
+        "00:4a",
+        "00:46"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4c": {
+      "bid": "00:4c",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 8178,
+      "len": 50,
+      "tok": 490,
+      "sym": "runFlipLayout",
+      "syms": [
+        "runFlipLayout"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "bfd8a3",
+      "structHash": "72e385b7b0",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4d": {
+      "bid": "00:4d",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 8228,
+      "len": 25,
+      "tok": 200,
+      "sym": "runDirectionalViewTransition",
+      "syms": [
+        "runDirectionalViewTransition"
+      ],
+      "hdr": "",
+      "flags": "WH",
+      "contentHash": "9ba39d",
+      "structHash": "dc8dd78df8",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4e": {
+      "bid": "00:4e",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 8253,
+      "len": 20,
+      "tok": 244,
+      "sym": "navigateUpOneFolder",
+      "syms": [
+        "navigateUpOneFolder"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "2c06e7",
+      "structHash": "de95e180c4",
+      "calls": [
+        "00:2z",
+        "00:2d",
+        "00:4d",
+        "00:20"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4f": {
+      "bid": "00:4f",
+      "shardId": "00",
+      "relPath": "dashboard.js",
+      "startLine": 8273,
+      "len": 51,
+      "tok": 572,
+      "sym": "setupV251ControlsAndShortcuts",
+      "syms": [
+        "setupV251ControlsAndShortcuts"
+      ],
+      "hdr": "",
+      "flags": "H",
+      "contentHash": "1c8cd1",
+      "structHash": "f0fee3f5d6",
+      "calls": [
+        "00:2j",
+        "00:2y",
+        "00:4e"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4g": {
+      "bid": "00:4g",
+      "shardId": "00",
+      "relPath": "manifest.json",
+      "startLine": 1,
+      "len": 34,
+      "tok": 198,
+      "sym": "manifest_version+17",
+      "syms": [
+        "manifest.json:head",
+        "manifest_version",
+        "name",
+        "version",
+        "description",
+        "permissions",
+        "background",
+        "service_worker",
+        "icons",
+        "16",
+        "32",
+        "48",
+        "128",
+        "action",
+        "default_title",
+        "default_icon",
+        "chrome_url_overrides",
+        "newtab"
+      ],
+      "hdr": "",
+      "flags": "A",
+      "contentHash": "802d31",
+      "structHash": "fdb6c692ce",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4h": {
+      "bid": "00:4h",
+      "shardId": "00",
+      "relPath": "popup.js",
+      "startLine": 1,
+      "len": 2,
+      "tok": 22,
+      "sym": "popup.js:head",
+      "syms": [
+        "popup.js:head"
+      ],
+      "hdr": "",
+      "flags": "",
+      "contentHash": "d33f1c",
+      "structHash": "d33f1c1cc1",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4i": {
+      "bid": "00:4i",
+      "shardId": "00",
+      "relPath": "popup.js",
+      "startLine": 3,
+      "len": 94,
+      "tok": 1047,
+      "sym": "escapeHtml#0",
+      "syms": [
+        "escapeHtml"
+      ],
+      "hdr": "function escapeHtml(str) {",
+      "flags": "X",
+      "contentHash": "e79384",
+      "structHash": "1bc52ecd07",
+      "calls": [
+        "00:0p"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4j": {
+      "bid": "00:4j",
+      "shardId": "00",
+      "relPath": "popup.js",
+      "startLine": 97,
+      "len": 100,
+      "tok": 1044,
+      "sym": "escapeHtml#1",
+      "syms": [
+        "escapeHtml"
+      ],
+      "hdr": "function escapeHtml(str) {",
+      "flags": "X",
+      "contentHash": "17f3f6",
+      "structHash": "4dda1df702",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4k": {
+      "bid": "00:4k",
+      "shardId": "00",
+      "relPath": "popup.js",
+      "startLine": 197,
+      "len": 84,
+      "tok": 1056,
+      "sym": "escapeHtml#2",
+      "syms": [
+        "escapeHtml"
+      ],
+      "hdr": "function escapeHtml(str) {",
+      "flags": "X",
+      "contentHash": "47bb76",
+      "structHash": "5a92a10463",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4l": {
+      "bid": "00:4l",
+      "shardId": "00",
+      "relPath": "popup.js",
+      "startLine": 281,
+      "len": 102,
+      "tok": 1044,
+      "sym": "escapeHtml#3",
+      "syms": [
+        "escapeHtml"
+      ],
+      "hdr": "function escapeHtml(str) {",
+      "flags": "X",
+      "contentHash": "7493e1",
+      "structHash": "740a5b1230",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4m": {
+      "bid": "00:4m",
+      "shardId": "00",
+      "relPath": "popup.js",
+      "startLine": 383,
+      "len": 65,
+      "tok": 708,
+      "sym": "escapeHtml#4",
+      "syms": [
+        "escapeHtml"
+      ],
+      "hdr": "function escapeHtml(str) {",
+      "flags": "X",
+      "contentHash": "e80b6c",
+      "structHash": "c0f8d05534",
+      "calls": [],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4n": {
+      "bid": "00:4n",
+      "shardId": "00",
+      "relPath": "popup.js",
+      "startLine": 448,
+      "len": 22,
+      "tok": 152,
+      "sym": "setupLanguage",
+      "syms": [
+        "setupLanguage"
+      ],
+      "hdr": "",
+      "flags": "",
+      "contentHash": "0bec72",
+      "structHash": "aba76bd56b",
+      "calls": [
+        "00:1l",
+        "00:1m"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4o": {
+      "bid": "00:4o",
+      "shardId": "00",
+      "relPath": "popup.js",
+      "startLine": 470,
+      "len": 87,
+      "tok": 955,
+      "sym": "applyTranslations",
+      "syms": [
+        "applyTranslations"
+      ],
+      "hdr": "",
+      "flags": "",
+      "contentHash": "b93195",
+      "structHash": "308e2a30f1",
+      "calls": [
+        "00:1m",
+        "00:4p",
+        "00:1l",
+        "00:1s"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4p": {
+      "bid": "00:4p",
+      "shardId": "00",
+      "relPath": "popup.js",
+      "startLine": 557,
+      "len": 87,
+      "tok": 664,
+      "sym": "applyPopupTheme+4",
+      "syms": [
+        "applyPopupTheme",
+        "initApp",
+        "loadBookmarksTree",
+        "parseBookmarkNode",
+        "getAllFlatBookmarks"
+      ],
+      "hdr": "",
+      "flags": "",
+      "contentHash": "28eb1f",
+      "structHash": "b372c15662",
+      "calls": [
+        "00:1s",
+        "00:1t",
+        "00:3b",
+        "00:1u"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4q": {
+      "bid": "00:4q",
+      "shardId": "00",
+      "relPath": "popup.js",
+      "startLine": 644,
+      "len": 61,
+      "tok": 478,
+      "sym": "renderSidebar+2",
+      "syms": [
+        "renderSidebar",
+        "createSidebarItem",
+        "selectFolder"
+      ],
+      "hdr": "",
+      "flags": "",
+      "contentHash": "4ccebc",
+      "structHash": "c3f3a1f8a4",
+      "calls": [
+        "00:1u",
+        "00:0p",
+        "00:21",
+        "00:4r"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4r": {
+      "bid": "00:4r",
+      "shardId": "00",
+      "relPath": "popup.js",
+      "startLine": 705,
+      "len": 60,
+      "tok": 511,
+      "sym": "renderBookmarks",
+      "syms": [
+        "renderBookmarks"
+      ],
+      "hdr": "",
+      "flags": "N",
+      "contentHash": "251f3e",
+      "structHash": "00b526a7ea",
+      "calls": [
+        "00:0p"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4s": {
+      "bid": "00:4s",
+      "shardId": "00",
+      "relPath": "popup.js",
+      "startLine": 765,
+      "len": 48,
+      "tok": 415,
+      "sym": "setupEventListeners+1",
+      "syms": [
+        "setupEventListeners",
+        "setupSyncListeners"
+      ],
+      "hdr": "",
+      "flags": "W",
+      "contentHash": "f2b76e",
+      "structHash": "b32b613ac0",
+      "calls": [
+        "00:33",
+        "00:21",
+        "00:4r",
+        "00:3b"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    },
+    "00:4t": {
+      "bid": "00:4t",
+      "shardId": "00",
+      "relPath": "popup.js",
+      "startLine": 813,
+      "len": 40,
+      "tok": 339,
+      "sym": "loadMockData",
+      "syms": [
+        "loadMockData"
+      ],
+      "hdr": "",
+      "flags": "N",
+      "contentHash": "46710b",
+      "structHash": "e9e6135538",
+      "calls": [
+        "00:3b",
+        "00:1u",
+        "00:21"
+      ],
+      "contracts": [],
+      "overlayEdges": [],
+      "pins": []
+    }
+  },
+  "inverted": {
+    "10": [
+      "00:10"
+    ],
+    "11": [
+      "00:11"
+    ],
+    "12": [
+      "00:12"
+    ],
+    "13": [
+      "00:13"
+    ],
+    "14": [
+      "00:14"
+    ],
+    "15": [
+      "00:15"
+    ],
+    "16": [
+      "00:16",
+      "00:4g"
+    ],
+    "17": [
+      "00:17",
+      "00:4g"
+    ],
+    "18": [
+      "00:18"
+    ],
+    "19": [
+      "00:19"
+    ],
+    "20": [
+      "00:1a"
+    ],
+    "21": [
+      "00:1b"
+    ],
+    "22": [
+      "00:1c"
+    ],
+    "23": [
+      "00:1d"
+    ],
+    "24": [
+      "00:1e"
+    ],
+    "25": [
+      "00:1f"
+    ],
+    "26": [
+      "00:1g"
+    ],
+    "27": [
+      "00:1h"
+    ],
+    "28": [
+      "00:1i"
+    ],
+    "29": [
+      "00:1j"
+    ],
+    "30": [
+      "00:1k"
+    ],
+    "32": [
+      "00:4g"
+    ],
+    "48": [
+      "00:4g"
+    ],
+    "128": [
+      "00:4g"
+    ],
+    ".learnings": [
+      "00:00",
+      "00:01",
+      "00:02",
+      "00:03",
+      "00:04"
+    ],
+    "errors.md": [
+      "00:00",
+      "00:01",
+      "00:02",
+      "00:03",
+      "00:04"
+    ],
+    "project": [
+      "00:00",
+      "00:05",
+      "00:0i"
+    ],
+    "error": [
+      "00:00",
+      "00:27"
+    ],
+    "log": [
+      "00:00"
+    ],
+    "2026-09-05": [
+      "00:00"
+    ],
+    "dashboard": [
+      "00:00"
+    ],
+    "card": [
+      "00:00"
+    ],
+    "rendering": [
+      "00:00"
+    ],
+    "failed": [
+      "00:00",
+      "00:01"
+    ],
+    "after": [
+      "00:00"
+    ],
+    "mode-control": [
+      "00:00"
+    ],
+    "update": [
+      "00:00",
+      "00:1y"
+    ],
+    "2026-07-20": [
+      "00:01"
+    ],
+    "browser-specific": [
+      "00:01"
+    ],
+    "new": [
+      "00:01",
+      "00:0l",
+      "00:0o"
+    ],
+    "tab": [
+      "00:01",
+      "00:0o"
+    ],
+    "redirect": [
+      "00:01"
+    ],
+    "in": [
+      "00:01",
+      "00:27"
+    ],
+    "edge": [
+      "00:01",
+      "00:0o"
+    ],
+    "2026-08-20": [
+      "00:02",
+      "00:03"
+    ],
+    "visual-folder": [
+      "00:02"
+    ],
+    "navigation": [
+      "00:02"
+    ],
+    "was": [
+      "00:02"
+    ],
+    "implemented": [
+      "00:02"
+    ],
+    "on": [
+      "00:02"
+    ],
+    "the": [
+      "00:02",
+      "00:0g"
+    ],
+    "wrong": [
+      "00:02"
+    ],
+    "surface": [
+      "00:02",
+      "00:0i"
+    ],
+    "theme": [
+      "00:03",
+      "00:2j"
+    ],
+    "selection": [
+      "00:03"
+    ],
+    "state": [
+      "00:03",
+      "00:08"
+    ],
+    "and": [
+      "00:03",
+      "00:07",
+      "00:08",
+      "00:09",
+      "00:0o",
+      "00:1z",
+      "00:2j"
+    ],
+    "wallpaper": [
+      "00:03",
+      "00:0l"
+    ],
+    "clarity": [
+      "00:03"
+    ],
+    "did": [
+      "00:03"
+    ],
+    "not": [
+      "00:03"
+    ],
+    "cover": [
+      "00:03"
+    ],
+    "all": [
+      "00:03"
+    ],
+    "themes": [
+      "00:03"
+    ],
+    "2026-12-22": [
+      "00:04"
+    ],
+    "mv3": [
+      "00:04",
+      "00:27"
+    ],
+    "csp": [
+      "00:04"
+    ],
+    "blocked": [
+      "00:04"
+    ],
+    "inline": [
+      "00:04",
+      "00:27"
+    ],
+    "onerror": [
+      "00:04",
+      "00:27"
+    ],
+    "favicon": [
+      "00:04"
+    ],
+    "fallback": [
+      "00:04",
+      "00:0o"
+    ],
+    "handlers": [
+      "00:04",
+      "00:27"
+    ],
+    "agents.md": [
+      "00:05"
+    ],
+    "canvastab": [
+      "00:05",
+      "00:0a",
+      "00:0f",
+      "00:0h",
+      "00:0l"
+    ],
+    "instructions": [
+      "00:05"
+    ],
+    "entry": [
+      "00:05",
+      "00:06",
+      "00:0i"
+    ],
+    "points": [
+      "00:05",
+      "00:06",
+      "00:0k"
+    ],
+    "local": [
+      "00:05",
+      "00:0h"
+    ],
+    "checks": [
+      "00:05"
+    ],
+    "boundaries": [
+      "00:05"
+    ],
+    "agentlogic": [
+      "00:05"
+    ],
+    "governance": [
+      "00:05"
+    ],
+    "code_map.md": [
+      "00:06",
+      "00:07",
+      "00:08",
+      "00:09"
+    ],
+    "code": [
+      "00:06"
+    ],
+    "map": [
+      "00:06",
+      "00:0i"
+    ],
+    "module": [
+      "00:07"
+    ],
+    "symbol": [
+      "00:07"
+    ],
+    "ownership": [
+      "00:07"
+    ],
+    "storage": [
+      "00:08",
+      "00:0h"
+    ],
+    "interfaces": [
+      "00:09"
+    ],
+    "validation": [
+      "00:09"
+    ],
+    "known": [
+      "00:09"
+    ],
+    "gaps": [
+      "00:09"
+    ],
+    "design.md": [
+      "00:0a",
+      "00:0b",
+      "00:0c",
+      "00:0d",
+      "00:0e"
+    ],
+    "v2.5": [
+      "00:0a",
+      "00:0d"
+    ],
+    "ui": [
+      "00:0a",
+      "00:0c"
+    ],
+    "ux": [
+      "00:0a"
+    ],
+    "design": [
+      "00:0a"
+    ],
+    "specification": [
+      "00:0a"
+    ],
+    "head": [
+      "00:0a",
+      "00:0f",
+      "00:0o",
+      "00:0p",
+      "00:4g",
+      "00:4h"
+    ],
+    "overview": [
+      "00:0a",
+      "00:0h"
+    ],
+    "colors": [
+      "00:0b"
+    ],
+    "offline": [
+      "00:0b"
+    ],
+    "typography": [
+      "00:0b"
+    ],
+    "living": [
+      "00:0c"
+    ],
+    "motion": [
+      "00:0c"
+    ],
+    "atmosphere": [
+      "00:0c"
+    ],
+    "key": [
+      "00:0d",
+      "00:0q",
+      "00:0r",
+      "00:0s",
+      "00:0t",
+      "00:0u",
+      "00:0v",
+      "00:0w",
+      "00:0x",
+      "00:0y",
+      "00:0z",
+      "00:10",
+      "00:11",
+      "00:12",
+      "00:13",
+      "00:14",
+      "00:15",
+      "00:16",
+      "00:17",
+      "00:18",
+      "00:19",
+      "00:1a",
+      "00:1b",
+      "00:1c",
+      "00:1d",
+      "00:1e",
+      "00:1f",
+      "00:1g",
+      "00:1h",
+      "00:1i",
+      "00:1j",
+      "00:1k"
+    ],
+    "components": [
+      "00:0d"
+    ],
+    "preserved": [
+      "00:0e"
+    ],
+    "v2.4.0": [
+      "00:0e"
+    ],
+    "interactions": [
+      "00:0e"
+    ],
+    "invariants": [
+      "00:0e"
+    ],
+    "next_steps.md": [
+      "00:0f",
+      "00:0g"
+    ],
+    "next": [
+      "00:0f",
+      "00:0g"
+    ],
+    "steps": [
+      "00:0f"
+    ],
+    "completed": [
+      "00:0f"
+    ],
+    "real": [
+      "00:0f"
+    ],
+    "chrome": [
+      "00:0f",
+      "00:0o"
+    ],
+    "regression": [
+      "00:0f"
+    ],
+    "test": [
+      "00:0f"
+    ],
+    "checklist": [
+      "00:0f"
+    ],
+    "status": [
+      "00:0f"
+    ],
+    "deferred": [
+      "00:0g"
+    ],
+    "until": [
+      "00:0g"
+    ],
+    "store": [
+      "00:0g"
+    ],
+    "release": [
+      "00:0g"
+    ],
+    "privacy.md": [
+      "00:0h"
+    ],
+    "privacy": [
+      "00:0h",
+      "00:0n"
+    ],
+    "policy": [
+      "00:0h"
+    ],
+    "data": [
+      "00:0h"
+    ],
+    "collection": [
+      "00:0h"
+    ],
+    "only": [
+      "00:0h",
+      "00:1y"
+    ],
+    "permissions": [
+      "00:0h",
+      "00:4g"
+    ],
+    "used": [
+      "00:0h"
+    ],
+    "third-party": [
+      "00:0h"
+    ],
+    "services": [
+      "00:0h"
+    ],
+    "sharing": [
+      "00:0h"
+    ],
+    "changes": [
+      "00:0h"
+    ],
+    "to": [
+      "00:0h",
+      "00:0o"
+    ],
+    "this": [
+      "00:0h"
+    ],
+    "contact": [
+      "00:0h"
+    ],
+    "project_map.md": [
+      "00:0i",
+      "00:0j",
+      "00:0k"
+    ],
+    "l1": [
+      "00:0i"
+    ],
+    "l2": [
+      "00:0i"
+    ],
+    "flow": [
+      "00:0i"
+    ],
+    "lifecycle": [
+      "00:0i"
+    ],
+    "l3": [
+      "00:0j"
+    ],
+    "control": [
+      "00:0j"
+    ],
+    "verification": [
+      "00:0j"
+    ],
+    "l4": [
+      "00:0k"
+    ],
+    "base": [
+      "00:0k"
+    ],
+    "dependencies": [
+      "00:0k"
+    ],
+    "unconfirmed": [
+      "00:0k"
+    ],
+    "readme.md": [
+      "00:0l",
+      "00:0m",
+      "00:0n"
+    ],
+    "canvas": [
+      "00:0l"
+    ],
+    "bookmark": [
+      "00:0l",
+      "00:1z"
+    ],
+    "organizer": [
+      "00:0l"
+    ],
+    "what": [
+      "00:0l"
+    ],
+    "v2.5.0": [
+      "00:0l"
+    ],
+    "features": [
+      "00:0m"
+    ],
+    "screenshots": [
+      "00:0n"
+    ],
+    "gallery": [
+      "00:0n"
+    ],
+    "compatibility": [
+      "00:0n"
+    ],
+    "installation": [
+      "00:0n"
+    ],
+    "license": [
+      "00:0n"
+    ],
+    "background.js": [
+      "00:0o"
+    ],
+    "updatepopupstate": [
+      "00:0o"
+    ],
+    "keep": [
+      "00:0o",
+      "00:2j"
+    ],
+    "native": [
+      "00:0o"
+    ],
+    "cancel": [
+      "00:0o"
+    ],
+    "target": [
+      "00:0o"
+    ],
+    "about": [
+      "00:0o"
+    ],
+    "blank": [
+      "00:0o"
+    ],
+    "prevent": [
+      "00:0o"
+    ],
+    "static": [
+      "00:0o"
+    ],
+    "override": [
+      "00:0o"
+    ],
+    "loops.": [
+      "00:0o"
+    ],
+    "dashboard.js": [
+      "00:0p",
+      "00:0q",
+      "00:0r",
+      "00:0s",
+      "00:0t",
+      "00:0u",
+      "00:0v",
+      "00:0w",
+      "00:0x",
+      "00:0y",
+      "00:0z",
+      "00:10",
+      "00:11",
+      "00:12",
+      "00:13",
+      "00:14",
+      "00:15",
+      "00:16",
+      "00:17",
+      "00:18",
+      "00:19",
+      "00:1a",
+      "00:1b",
+      "00:1c",
+      "00:1d",
+      "00:1e",
+      "00:1f",
+      "00:1g",
+      "00:1h",
+      "00:1i",
+      "00:1j",
+      "00:1k",
+      "00:1l",
+      "00:1m",
+      "00:1n",
+      "00:1o",
+      "00:1p",
+      "00:1q",
+      "00:1r",
+      "00:1s",
+      "00:1t",
+      "00:1u",
+      "00:1v",
+      "00:1w",
+      "00:1x",
+      "00:1y",
+      "00:1z",
+      "00:20",
+      "00:21",
+      "00:22",
+      "00:23",
+      "00:24",
+      "00:25",
+      "00:26",
+      "00:27",
+      "00:28",
+      "00:29",
+      "00:2a",
+      "00:2b",
+      "00:2c",
+      "00:2d",
+      "00:2e",
+      "00:2f",
+      "00:2g",
+      "00:2h",
+      "00:2i",
+      "00:2j",
+      "00:2k",
+      "00:2l",
+      "00:2m",
+      "00:2n",
+      "00:2o",
+      "00:2p",
+      "00:2q",
+      "00:2r",
+      "00:2s",
+      "00:2t",
+      "00:2u",
+      "00:2v",
+      "00:2w",
+      "00:2x",
+      "00:2y",
+      "00:2z",
+      "00:30",
+      "00:31",
+      "00:32",
+      "00:33",
+      "00:34",
+      "00:35",
+      "00:36",
+      "00:37",
+      "00:38",
+      "00:39",
+      "00:3a",
+      "00:3b",
+      "00:3c",
+      "00:3d",
+      "00:3e",
+      "00:3f",
+      "00:3g",
+      "00:3h",
+      "00:3i",
+      "00:3j",
+      "00:3k",
+      "00:3l",
+      "00:3m",
+      "00:3n",
+      "00:3o",
+      "00:3p",
+      "00:3q",
+      "00:3r",
+      "00:3s",
+      "00:3t",
+      "00:3u",
+      "00:3v",
+      "00:3w",
+      "00:3x",
+      "00:3y",
+      "00:3z",
+      "00:40",
+      "00:41",
+      "00:42",
+      "00:43",
+      "00:44",
+      "00:45",
+      "00:46",
+      "00:47",
+      "00:48",
+      "00:49",
+      "00:4a",
+      "00:4b",
+      "00:4c",
+      "00:4d",
+      "00:4e",
+      "00:4f"
+    ],
+    "escapehtml": [
+      "00:0p",
+      "00:4i",
+      "00:4j",
+      "00:4k",
+      "00:4l",
+      "00:4m"
+    ],
+    "setstorageitem": [
+      "00:0q",
+      "00:0r",
+      "00:0s",
+      "00:0t",
+      "00:0u",
+      "00:0v",
+      "00:0w",
+      "00:0x",
+      "00:0y",
+      "00:0z",
+      "00:10",
+      "00:11",
+      "00:12",
+      "00:13",
+      "00:14",
+      "00:15",
+      "00:16",
+      "00:17",
+      "00:18",
+      "00:19",
+      "00:1a",
+      "00:1b",
+      "00:1c",
+      "00:1d",
+      "00:1e",
+      "00:1f",
+      "00:1g",
+      "00:1h",
+      "00:1i",
+      "00:1j",
+      "00:1k"
+    ],
+    "function": [
+      "00:0q",
+      "00:0r",
+      "00:0s",
+      "00:0t",
+      "00:0u",
+      "00:0v",
+      "00:0w",
+      "00:0x",
+      "00:0y",
+      "00:0z",
+      "00:10",
+      "00:11",
+      "00:12",
+      "00:13",
+      "00:14",
+      "00:15",
+      "00:16",
+      "00:17",
+      "00:18",
+      "00:19",
+      "00:1a",
+      "00:1b",
+      "00:1c",
+      "00:1d",
+      "00:1e",
+      "00:1f",
+      "00:1g",
+      "00:1h",
+      "00:1i",
+      "00:1j",
+      "00:1k",
+      "00:1m",
+      "00:1n",
+      "00:1o",
+      "00:1p",
+      "00:1v",
+      "00:1w",
+      "00:23",
+      "00:24",
+      "00:25",
+      "00:26",
+      "00:27",
+      "00:2a",
+      "00:2b",
+      "00:2c",
+      "00:33",
+      "00:34",
+      "00:35",
+      "00:36",
+      "00:37",
+      "00:38",
+      "00:39",
+      "00:3a",
+      "00:4i",
+      "00:4j",
+      "00:4k",
+      "00:4l",
+      "00:4m"
+    ],
+    "value": [
+      "00:0q",
+      "00:0r",
+      "00:0s",
+      "00:0t",
+      "00:0u",
+      "00:0v",
+      "00:0w",
+      "00:0x",
+      "00:0y",
+      "00:0z",
+      "00:10",
+      "00:11",
+      "00:12",
+      "00:13",
+      "00:14",
+      "00:15",
+      "00:16",
+      "00:17",
+      "00:18",
+      "00:19",
+      "00:1a",
+      "00:1b",
+      "00:1c",
+      "00:1d",
+      "00:1e",
+      "00:1f",
+      "00:1g",
+      "00:1h",
+      "00:1i",
+      "00:1j",
+      "00:1k"
+    ],
+    "setuplanguage": [
+      "00:1l",
+      "00:4n"
+    ],
+    "applytranslations": [
+      "00:1m",
+      "00:1n",
+      "00:1o",
+      "00:1p",
+      "00:4o"
+    ],
+    "checknewtabvisibility": [
+      "00:1q"
+    ],
+    "rendernewtabstate": [
+      "00:1r"
+    ],
+    "loadsavedsettings": [
+      "00:1s"
+    ],
+    "initapp": [
+      "00:1s",
+      "00:4p"
+    ],
+    "loadbookmarkstree": [
+      "00:1t",
+      "00:4p"
+    ],
+    "parsebookmarknode": [
+      "00:1t",
+      "00:4p"
+    ],
+    "getallflatbookmarks": [
+      "00:1t",
+      "00:4p"
+    ],
+    "isotherbookmarksfolder": [
+      "00:1u"
+    ],
+    "getotherbookmarksfolderid": [
+      "00:1u"
+    ],
+    "getotherbookmarksflat": [
+      "00:1u"
+    ],
+    "mergeuniquebookmarks": [
+      "00:1u"
+    ],
+    "getdisplaybookmarksforfolder": [
+      "00:1u"
+    ],
+    "rendersidebar": [
+      "00:1u",
+      "00:4q"
+    ],
+    "buildfoldertreenode": [
+      "00:1v",
+      "00:1w"
+    ],
+    "folder": [
+      "00:1v",
+      "00:1w",
+      "00:1z"
+    ],
+    "expandtofolder": [
+      "00:1x"
+    ],
+    "setmainmode": [
+      "00:1y"
+    ],
+    "refreshmainview": [
+      "00:1y"
+    ],
+    "drawer-mode": [
+      "00:1y"
+    ],
+    "active": [
+      "00:1y",
+      "00:2j"
+    ],
+    "states": [
+      "00:1y",
+      "00:2j"
+    ],
+    "inside": [
+      "00:1y"
+    ],
+    "never": [
+      "00:1y",
+      "00:27"
+    ],
+    "reference": [
+      "00:1y"
+    ],
+    "mode": [
+      "00:1y"
+    ],
+    "renderitems": [
+      "00:1y",
+      "00:23",
+      "00:24",
+      "00:25",
+      "00:26",
+      "00:27"
+    ],
+    "openvisualfolderinplace": [
+      "00:1z"
+    ],
+    "preserve": [
+      "00:1z"
+    ],
+    "scope": [
+      "00:1z"
+    ],
+    "currentfolderid": [
+      "00:1z"
+    ],
+    "modalactivefolderid": [
+      "00:1z"
+    ],
+    "across": [
+      "00:1z"
+    ],
+    "subfolder": [
+      "00:1z"
+    ],
+    "creation": [
+      "00:1z"
+    ],
+    "post-mutation": [
+      "00:1z"
+    ],
+    "reloads.": [
+      "00:1z"
+    ],
+    "loadvisualrootlayer": [
+      "00:20"
+    ],
+    "selectfolder": [
+      "00:21",
+      "00:4q"
+    ],
+    "getbookmarkhostname": [
+      "00:21"
+    ],
+    "getbookmarkfaviconurl": [
+      "00:21"
+    ],
+    "getrecentvisitslabels": [
+      "00:21"
+    ],
+    "loadrecentvisits": [
+      "00:21"
+    ],
+    "saverecentvisits": [
+      "00:21"
+    ],
+    "recordrecentvisit": [
+      "00:22"
+    ],
+    "clearrecentvisits": [
+      "00:22"
+    ],
+    "renderrecentvisits": [
+      "00:22"
+    ],
+    "subfolders": [
+      "00:23",
+      "00:24",
+      "00:25",
+      "00:26",
+      "00:27"
+    ],
+    "bookmarks": [
+      "00:23",
+      "00:24",
+      "00:25",
+      "00:26",
+      "00:27"
+    ],
+    "targetcontainerid": [
+      "00:23",
+      "00:24",
+      "00:25",
+      "00:26",
+      "00:27",
+      "00:2a",
+      "00:2b",
+      "00:2c"
+    ],
+    "cards-grid": [
+      "00:23",
+      "00:24",
+      "00:25",
+      "00:26",
+      "00:27"
+    ],
+    "emit": [
+      "00:27"
+    ],
+    "html": [
+      "00:27"
+    ],
+    "event": [
+      "00:27"
+    ],
+    "onclick": [
+      "00:27"
+    ],
+    "markup": [
+      "00:27"
+    ],
+    "use": [
+      "00:27"
+    ],
+    "data-fallback-display": [
+      "00:27"
+    ],
+    "with": [
+      "00:27"
+    ],
+    "capturing": [
+      "00:27"
+    ],
+    "document": [
+      "00:27"
+    ],
+    "delegation.": [
+      "00:27"
+    ],
+    "movefolder": [
+      "00:28"
+    ],
+    "isdescendant": [
+      "00:28"
+    ],
+    "issystemfoldernode": [
+      "00:28"
+    ],
+    "getvisualitemkey": [
+      "00:28"
+    ],
+    "getbookmarkbyid": [
+      "00:28"
+    ],
+    "getvisualtarget": [
+      "00:28"
+    ],
+    "clearbatchselectionfornavigation": [
+      "00:28"
+    ],
+    "refreshvisualmanagementsurface": [
+      "00:28"
+    ],
+    "getactivecardsurfacegrid": [
+      "00:28"
+    ],
+    "syncbatchmodeinplace": [
+      "00:29"
+    ],
+    "togglevisualitemselection": [
+      "00:29"
+    ],
+    "enterbatchselection": [
+      "00:29"
+    ],
+    "exitbatchselection": [
+      "00:29"
+    ],
+    "renderbatchmodetoolbar": [
+      "00:2a",
+      "00:2b",
+      "00:2c"
+    ],
+    "grid": [
+      "00:2a",
+      "00:2b",
+      "00:2c"
+    ],
+    "isbatchmanagementsurface": [
+      "00:2a",
+      "00:2b",
+      "00:2c"
+    ],
+    "getnormalizedvisualselection": [
+      "00:2d"
+    ],
+    "getfoldertreeimpact": [
+      "00:2d"
+    ],
+    "getfolderbyid": [
+      "00:2d"
+    ],
+    "getsiblingfolderparentid": [
+      "00:2d"
+    ],
+    "handlerenamefolder": [
+      "00:2e"
+    ],
+    "handlecreatesiblingfolder": [
+      "00:2e"
+    ],
+    "handledeletefolder": [
+      "00:2f"
+    ],
+    "handledeletevisualfolder": [
+      "00:2f"
+    ],
+    "handledeletebookmark": [
+      "00:2f"
+    ],
+    "requestvisualdeletion": [
+      "00:2g"
+    ],
+    "removemockbookmark": [
+      "00:2g"
+    ],
+    "removemockfoldertree": [
+      "00:2g"
+    ],
+    "handledeleteselectedvisualitems": [
+      "00:2g"
+    ],
+    "handlecreatesubfolder": [
+      "00:2h"
+    ],
+    "movebookmark": [
+      "00:2i"
+    ],
+    "settheme": [
+      "00:2j"
+    ],
+    "immediately": [
+      "00:2j"
+    ],
+    "re-sync": [
+      "00:2j"
+    ],
+    "control-drawer": [
+      "00:2j"
+    ],
+    "button": [
+      "00:2j"
+    ],
+    ".wallpaper-mask": [
+      "00:2j"
+    ],
+    "backed": [
+      "00:2j"
+    ],
+    "by": [
+      "00:2j"
+    ],
+    "var": [
+      "00:2j"
+    ],
+    "--bg-primary": [
+      "00:2j"
+    ],
+    "renderlanguageselector": [
+      "00:2k"
+    ],
+    "selectlanguage": [
+      "00:2k"
+    ],
+    "renderthemeselector": [
+      "00:2l"
+    ],
+    "setwallpapermanagerdirty": [
+      "00:2l"
+    ],
+    "syncwallpapermanagerplaybackcontrols": [
+      "00:2l"
+    ],
+    "syncwallpapermanagercontrols": [
+      "00:2m"
+    ],
+    "showwallpapermanagersavestatus": [
+      "00:2m"
+    ],
+    "savewallpapermanagersettings": [
+      "00:2n"
+    ],
+    "applybackgroundsettings": [
+      "00:2o"
+    ],
+    "rendersearchengineselector": [
+      "00:2p"
+    ],
+    "selectsearchengine": [
+      "00:2q"
+    ],
+    "promptaddcustomengine": [
+      "00:2r"
+    ],
+    "deletecustomsearchengine": [
+      "00:2s"
+    ],
+    "triggerwebsearch": [
+      "00:2s"
+    ],
+    "nextslide": [
+      "00:2t"
+    ],
+    "handlebguploads": [
+      "00:2u"
+    ],
+    "deletewallpaper": [
+      "00:2u"
+    ],
+    "renderthumbnails": [
+      "00:2v"
+    ],
+    "applywallpaperpreview": [
+      "00:2w"
+    ],
+    "showimagelightbox": [
+      "00:2x"
+    ],
+    "setviewmode": [
+      "00:2y"
+    ],
+    "openfoldermodal": [
+      "00:2y"
+    ],
+    "navigateinsidemodal": [
+      "00:2y"
+    ],
+    "loadmodalfoldercontent": [
+      "00:2y"
+    ],
+    "handlemodalback": [
+      "00:2z"
+    ],
+    "closefoldermodal": [
+      "00:2z"
+    ],
+    "hidefoldercontextmenu": [
+      "00:2z"
+    ],
+    "showfoldercontextmenu": [
+      "00:30"
+    ],
+    "showvisualcontextmenu": [
+      "00:31"
+    ],
+    "getsidebarcontextfolderid": [
+      "00:32"
+    ],
+    "marksidebarfolderactive": [
+      "00:32"
+    ],
+    "setupeventlisteners": [
+      "00:33",
+      "00:34",
+      "00:35",
+      "00:36",
+      "00:37",
+      "00:38",
+      "00:39",
+      "00:3a",
+      "00:4s"
+    ],
+    "setupsynclisteners": [
+      "00:3b",
+      "00:4s"
+    ],
+    "loadmockdata": [
+      "00:3b",
+      "00:4t"
+    ],
+    "setsearchlayout": [
+      "00:3c"
+    ],
+    "syncdrawercontrols": [
+      "00:3d"
+    ],
+    "opencontroldrawer": [
+      "00:3e"
+    ],
+    "closecontroldrawer": [
+      "00:3e"
+    ],
+    "setupcontrolsurface": [
+      "00:3f"
+    ],
+    "updatebackfolderbuttons": [
+      "00:3g"
+    ],
+    "showtoast": [
+      "00:3h"
+    ],
+    "getorderedselectedtargets": [
+      "00:3h"
+    ],
+    "toggleselectallcurrentitems": [
+      "00:3h"
+    ],
+    "normalizeandvalidatebookmarkurl": [
+      "00:3i"
+    ],
+    "cancellongpresstimer": [
+      "00:3i"
+    ],
+    "bindlongpressgloballisteners": [
+      "00:3j"
+    ],
+    "attachlongpresstocard": [
+      "00:3k"
+    ],
+    "updatebookmarkorfolder": [
+      "00:3l"
+    ],
+    "cancelinlinecardedit": [
+      "00:3l"
+    ],
+    "startinlinecardedit": [
+      "00:3m"
+    ],
+    "movemockbookmark": [
+      "00:3n"
+    ],
+    "movemockfolder": [
+      "00:3n"
+    ],
+    "movemultipleitems": [
+      "00:3o"
+    ],
+    "getorderedfolderoptionsformove": [
+      "00:3o"
+    ],
+    "rendermovefolderlist": [
+      "00:3p"
+    ],
+    "openmoveitemsdialog": [
+      "00:3q"
+    ],
+    "computebatchrenamedtitles": [
+      "00:3r"
+    ],
+    "renderbatchrenamepreview": [
+      "00:3s"
+    ],
+    "openbatchrenamedialog": [
+      "00:3t"
+    ],
+    "executebatchrename": [
+      "00:3u"
+    ],
+    "handlebatchopenselected": [
+      "00:3u"
+    ],
+    "setupenhancedmanagementdialogs": [
+      "00:3v"
+    ],
+    "clearbackcardspringtimer": [
+      "00:3w"
+    ],
+    "capturedragpayload": [
+      "00:3w"
+    ],
+    "resolvedroppedtargets": [
+      "00:3w"
+    ],
+    "getparenttargetidforsurface": [
+      "00:3w"
+    ],
+    "attachbackcarddraganddrop": [
+      "00:3x"
+    ],
+    "attachnewfoldercarddraganddrop": [
+      "00:3y"
+    ],
+    "attachemptygriddroptarget": [
+      "00:3z"
+    ],
+    "opencreatefolderdialog": [
+      "00:40"
+    ],
+    "executecreatefolderfromdialog": [
+      "00:41"
+    ],
+    "getfolderpreviewbookmarks": [
+      "00:41"
+    ],
+    "getcurrentbreadcrumbtrail": [
+      "00:42"
+    ],
+    "bindbreadcrumbinteractions": [
+      "00:43"
+    ],
+    "syncmobilebatchdock": [
+      "00:44"
+    ],
+    "updatewallpapermanagerpreview": [
+      "00:45"
+    ],
+    "isadaptivewallpaperaccentenabled": [
+      "00:45"
+    ],
+    "applyadaptivewallpaperaccent": [
+      "00:46"
+    ],
+    "setuplivingcardeffects": [
+      "00:47"
+    ],
+    "getcommandpaletteactions": [
+      "00:48"
+    ],
+    "rendercommandpaletteresults": [
+      "00:49"
+    ],
+    "executecommandpaletteitem": [
+      "00:4a"
+    ],
+    "opencommandpalette": [
+      "00:4a"
+    ],
+    "closecommandpalette": [
+      "00:4a"
+    ],
+    "setupv25enhancements": [
+      "00:4b"
+    ],
+    "runfliplayout": [
+      "00:4c"
+    ],
+    "rundirectionalviewtransition": [
+      "00:4d"
+    ],
+    "navigateuponefolder": [
+      "00:4e"
+    ],
+    "setupv251controlsandshortcuts": [
+      "00:4f"
+    ],
+    "manifest.json": [
+      "00:4g"
+    ],
+    "manifest_version": [
+      "00:4g"
+    ],
+    "name": [
+      "00:4g"
+    ],
+    "version": [
+      "00:4g"
+    ],
+    "description": [
+      "00:4g"
+    ],
+    "background": [
+      "00:4g"
+    ],
+    "service_worker": [
+      "00:4g"
+    ],
+    "icons": [
+      "00:4g"
+    ],
+    "action": [
+      "00:4g"
+    ],
+    "default_title": [
+      "00:4g"
+    ],
+    "default_icon": [
+      "00:4g"
+    ],
+    "chrome_url_overrides": [
+      "00:4g"
+    ],
+    "newtab": [
+      "00:4g"
+    ],
+    "popup.js": [
+      "00:4h",
+      "00:4i",
+      "00:4j",
+      "00:4k",
+      "00:4l",
+      "00:4m",
+      "00:4n",
+      "00:4o",
+      "00:4p",
+      "00:4q",
+      "00:4r",
+      "00:4s",
+      "00:4t"
+    ],
+    "str": [
+      "00:4i",
+      "00:4j",
+      "00:4k",
+      "00:4l",
+      "00:4m"
+    ],
+    "applypopuptheme": [
+      "00:4p"
+    ],
+    "createsidebaritem": [
+      "00:4q"
+    ],
+    "renderbookmarks": [
+      "00:4r"
+    ]
+  },
+  "caps": [],
+  "orphans": []
+}

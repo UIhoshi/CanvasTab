@@ -29,3 +29,10 @@ Use this file only for material, resolved project failures. Do not include crede
 - Correction: Update the drawer button active state immediately in `setTheme()`. Give `.wallpaper-mask` the current theme's `--bg-primary` as its default opaque color, while preserving specific color overrides.
 - Prevention: When UI state is rendered in more than one surface, update each live surface or re-render it. Theme-dependent overlays need a base variable-driven style plus only the necessary theme exceptions.
 - Verification: JavaScript syntax and targeted theme-selection assertions pass. Manually verify the wallpaper clarity range on all theme families in the unpacked extension.
+
+## 2026-12-22 — MV3 CSP blocked inline `onerror` favicon fallback handlers
+- Symptom: Chrome Extensions Errors page reported 4 Content Security Policy errors (`Executing inline event handler violates ... script-src 'self'`).
+- Root cause: Six dynamically rendered `<img>` tags (5 in `dashboard.js`, 1 in `popup.js`) still used inline `onerror="this.style.display='none'; ..."` attributes, which Manifest V3 default CSP forbids.
+- Correction: Replaced all 6 inline `onerror=` attributes with `data-fallback-display="flex|inline"` and added a single top-level capturing `document.addEventListener('error', ..., true)` handler in both `dashboard.js` and `popup.js`.
+- Prevention: Never emit inline HTML event handlers (`onerror=`, `onclick=`, `onload=`) in MV3 extension templates; always use `addEventListener` / event delegation.
+- Verification: Regex scan confirms 0 inline HTML event handlers remain; `node --check` passes; real-browser broken-`<img>` fallback test confirms `img.style.display === 'none'` and fallback shown with 0 console errors.

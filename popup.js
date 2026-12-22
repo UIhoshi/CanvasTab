@@ -475,6 +475,20 @@ function applyTranslations() {
     logoText.innerHTML = `<svg style="width:1.15em;height:1.15em;vertical-align:middle;display:inline-flex;margin-right:8px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="8" x2="22" y2="12"/><line x1="12" y1="2" x2="22" y2="12"/><polyline points="12 2 20 10 12 18"/><line x1="6" y1="12" x2="12" y2="18"/><line x1="2" y1="22" x2="11" y2="13"/></svg> ${t.appName}`;
   }
 
+  applyPopupTheme();
+  if (typeof chrome !== 'undefined' && chrome.storage && chrome.storage.local) {
+    chrome.storage.local.get(['theme'], (data) => {
+      if (data && data.theme) applyPopupTheme(data.theme);
+    });
+    if (chrome.storage.onChanged) {
+      chrome.storage.onChanged.addListener((changes, areaName) => {
+        if (areaName === 'local' && changes.theme) {
+          applyPopupTheme(changes.theme.newValue);
+        }
+      });
+    }
+  }
+
   const openDashboardBtn = document.getElementById('open-dashboard-btn');
   if (openDashboardBtn) openDashboardBtn.textContent = t.openDashboard;
 
@@ -538,6 +552,18 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 });
+
+
+function applyPopupTheme(rawTheme) {
+  let themeName = rawTheme || localStorage.getItem('theme') || 'dark';
+  if (themeName === 'auto') {
+    const hour = new Date().getHours();
+    themeName = (hour >= 6 && hour < 18) ? 'light' : 'dark';
+  }
+  const allowed = ['dark', 'light', 'aurora', 'ocean', 'forest', 'sunset', 'sakura', 'cyberpunk', 'custom'];
+  if (!allowed.includes(themeName)) themeName = 'dark';
+  if (document.body) document.body.setAttribute('data-theme', themeName);
+}
 
 // 初始化应用
 function initApp() {
@@ -723,7 +749,7 @@ function renderBookmarks(bookmarksList) {
     card.innerHTML = `
       <div class="card-top">
         <div class="favicon-wrapper">
-          <img class="favicon-img" src="${faviconUrl}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" alt="">
+          <img class="favicon-img" src="${faviconUrl}" data-fallback-display="flex" alt="">
           <span class="favicon-fallback" style="display: none;">${initial}</span>
         </div>
         <div class="bookmark-title">${escapeHtml(bookmark.title || t.untitledBookmark)}</div>
@@ -814,3 +840,12 @@ function loadMockData() {
   renderSidebar();
   selectFolder('all');
 }
+
+// CSP-safe capturing image error delegation (replaces inline onerror= handlers in MV3)
+document.addEventListener('error', (event) => {
+  const img = event.target;
+  if (!img || img.tagName !== 'IMG' || !img.dataset || !img.dataset.fallbackDisplay) return;
+  img.style.display = 'none';
+  const fallback = img.nextElementSibling;
+  if (fallback) fallback.style.display = img.dataset.fallbackDisplay;
+}, true);

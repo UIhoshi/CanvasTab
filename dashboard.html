@@ -5,18 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CanvasTab: 浏览器壁纸与书签整理器</title>
   <link rel="stylesheet" href="dashboard.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body data-theme="dark">
   <!-- 独立壁纸背景图层与层级遮罩，支持透明度自由调节 -->
   <div class="wallpaper-overlay" id="wallpaper-overlay"></div>
   <div class="wallpaper-mask" id="wallpaper-mask"></div>
+  <div class="ambient-aurora-layer" aria-hidden="true"></div>
   <div class="app-container" id="app-container">
     <!-- 侧边栏：显示文件夹目录 -->
     <aside class="sidebar" id="sidebar">
       <!-- 侧边栏折叠切换按钮 -->
-      <button class="sidebar-toggle" id="sidebar-toggle" title="折叠/展开侧边栏">
-        <svg style="width:32px;height:96px;" viewBox="0 0 24 24" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><polyline vector-effect="non-scaling-stroke" points="15 18 9 12 15 6"/></svg>
+      <button class="sidebar-toggle" id="sidebar-toggle" title="折叠/展开侧边栏" aria-label="折叠或展开侧边栏">
+        <svg class="sidebar-toggle-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
       </button>
 
       <div class="sidebar-header">
@@ -29,7 +29,7 @@
         <div class="loading-placeholder">加载文件夹中...</div>
       </nav>
       <div class="sidebar-footer">
-        <span class="version-tag">v2.4.0 | 幻灯壁纸版</span>
+        <span class="version-tag">v2.5.0 | Living Workspace</span>
       </div>
     </aside>
 
@@ -57,6 +57,7 @@
             </div>
           </div>
           <input type="text" id="search-input" placeholder="搜索书签、链接或关键词...">
+          <button type="button" class="cmd-k-trigger-badge" id="search-cmd-k-btn" title="命令面板 (Ctrl/Cmd+K)" aria-label="打开命令面板">⌘K</button>
           <kbd class="shortcut-hint">/</kbd>
         </div>
 
@@ -99,6 +100,7 @@
               </div>
             </div>
             <input type="text" id="google-search-input" placeholder="在 Google 中搜索或输入网址">
+            <button type="button" class="cmd-k-trigger-badge" id="cmd-k-trigger-btn" title="命令面板 (Ctrl/Cmd+K)" aria-label="打开命令面板">⌘K</button>
             <div class="google-search-right-icons">
               <button class="google-icon-btn" id="google-voice-btn" title="语音搜索">
                 <svg viewBox="0 0 24 24" width="20" height="20">
@@ -191,73 +193,89 @@
 
     <!-- 壁纸背景管理弹窗 -->
     <div class="folder-modal-overlay" id="wp-manager-modal-overlay" style="z-index: 2010;">
-      <div class="folder-modal" id="wp-manager-modal">
-        <div class="modal-header" style="margin-bottom: 20px;">
-          <h3 id="txt-wp-manager-title">背景壁纸库管理</h3>
-          <button type="button" class="modal-close" id="wp-manager-close-btn">&times;</button>
-        </div>
-        <p class="section-desc" id="txt-wp-manager-desc" style="font-size: 0.8rem; color: var(--text-secondary); margin-top: -12px; margin-bottom: 20px; line-height: 1.5; text-align: left;">
-          You can upload up to 15 custom wallpapers. Use the playback settings below to switch them automatically.
-        </p>
-        <section class="wp-manager-settings-section" aria-labelledby="txt-wp-display-title">
-          <div class="wp-manager-settings-heading">
-            <h4 id="txt-wp-display-title">Wallpaper display</h4>
-            <span id="txt-wp-display-desc">Display settings are managed in this gallery.</span>
+      <div class="folder-modal wp-manager-modal-redesign" id="wp-manager-modal">
+        <div class="modal-header wp-manager-header">
+          <div>
+            <h3 id="txt-wp-manager-title">背景壁纸库管理</h3>
+            <p class="section-desc wp-manager-subtitle" id="txt-wp-manager-desc">最多可上传 15 张自定义壁纸，支持自动轮播与提取壁纸主色。</p>
           </div>
-          <div class="wp-manager-settings-grid">
-            <div class="panel-row">
-              <label for="wp-manager-enable-toggle" id="txt-wp-enable">Enable wallpaper</label>
-              <input type="checkbox" id="wp-manager-enable-toggle">
+          <button type="button" class="modal-close" id="wp-manager-close-btn" aria-label="关闭">&times;</button>
+        </div>
+        <div class="wp-manager-live-preview" id="wp-manager-live-preview">
+          <div class="wp-preview-thumb" id="wp-preview-thumb">
+            <span class="wp-preview-empty-label" id="wp-preview-empty-label">暂无壁纸</span>
+          </div>
+          <div class="wp-preview-meta">
+            <div class="wp-preview-title" id="wp-preview-title">当前未启用自定义壁纸</div>
+            <div class="wp-preview-stats" id="wp-preview-stats">清晰度 70% · 填充</div>
+          </div>
+          <button type="button" class="upload-btn wp-preview-upload-btn" id="wp-manager-quick-upload-btn">上传壁纸</button>
+        </div>
+        <div class="wp-manager-compact-settings">
+          <section class="wp-manager-settings-section" aria-labelledby="txt-wp-display-title">
+            <div class="wp-manager-settings-heading">
+              <h4 id="txt-wp-display-title">壁纸显示</h4>
+              <span id="txt-wp-display-desc">控制壁纸启用、适应方式与清晰度</span>
             </div>
-            <div class="panel-row">
-              <label for="wp-manager-fit-select" id="txt-wp-fit">Background mode</label>
-              <select id="wp-manager-fit-select">
-                <option value="cover" id="txt-wp-fit-cover">Cover</option>
-                <option value="contain" id="txt-wp-fit-contain">Contain</option>
-                <option value="repeat" id="txt-wp-fit-repeat">Tile</option>
-              </select>
-            </div>
-            <div class="panel-row">
-              <label for="wp-manager-opacity-slider" id="txt-wp-opacity">Wallpaper clarity</label>
-              <div class="slider-wrapper wp-manager-slider">
-                <input type="range" id="wp-manager-opacity-slider" min="0" max="100" value="70">
-                <span id="wp-manager-opacity-value">70%</span>
+            <div class="wp-manager-settings-grid">
+              <div class="panel-row">
+                <label for="wp-manager-enable-toggle" id="txt-wp-enable">启用壁纸</label>
+                <input type="checkbox" id="wp-manager-enable-toggle">
+              </div>
+              <div class="panel-row">
+                <label for="wp-manager-fit-select" id="txt-wp-fit">背景模式</label>
+                <select id="wp-manager-fit-select">
+                  <option value="cover" id="txt-wp-fit-cover">填充</option>
+                  <option value="contain" id="txt-wp-fit-contain">适应</option>
+                  <option value="repeat" id="txt-wp-fit-repeat">平铺</option>
+                </select>
+              </div>
+              <div class="panel-row">
+                <label for="wp-manager-opacity-slider" id="txt-wp-opacity">壁纸清晰度</label>
+                <div class="slider-wrapper wp-manager-slider">
+                  <input type="range" id="wp-manager-opacity-slider" min="0" max="100" value="70">
+                  <span id="wp-manager-opacity-value">70%</span>
+                </div>
+              </div>
+              <div class="panel-row">
+                <label for="wp-manager-adaptive-accent-toggle" id="txt-wp-adaptive-accent">提取壁纸主色</label>
+                <input type="checkbox" id="wp-manager-adaptive-accent-toggle">
               </div>
             </div>
-          </div>
-        </section>
-        <section class="wp-playback-settings" aria-labelledby="txt-wp-playback-title">
-          <div class="wp-playback-settings-heading">
-            <h4 id="txt-wp-playback-title">Playback settings</h4>
-            <span id="txt-wp-playback-desc">Automatic switching is configured here.</span>
-          </div>
-          <div class="wp-playback-controls">
-            <div class="panel-row">
-              <label for="wp-manager-slideshow-toggle" id="txt-wp-auto-switch">Auto switch</label>
-              <input type="checkbox" id="wp-manager-slideshow-toggle">
+          </section>
+          <section class="wp-playback-settings" aria-labelledby="txt-wp-playback-title">
+            <div class="wp-playback-settings-heading">
+              <h4 id="txt-wp-playback-title">播放设置</h4>
+              <span id="txt-wp-playback-desc">在此配置壁纸自动切换</span>
             </div>
-            <div class="panel-row">
-              <label for="wp-manager-slideshow-mode" id="txt-wp-playback-mode">Playback mode</label>
-              <select id="wp-manager-slideshow-mode">
-                <option value="sequential" id="txt-wp-mode-sequential">Sequential</option>
-                <option value="random" id="txt-wp-mode-random">Random</option>
-              </select>
+            <div class="wp-playback-controls">
+              <div class="panel-row">
+                <label for="wp-manager-slideshow-toggle" id="txt-wp-auto-switch">自动切换</label>
+                <input type="checkbox" id="wp-manager-slideshow-toggle">
+              </div>
+              <div class="panel-row">
+                <label for="wp-manager-slideshow-mode" id="txt-wp-playback-mode">播放模式</label>
+                <select id="wp-manager-slideshow-mode">
+                  <option value="sequential" id="txt-wp-mode-sequential">顺序播放</option>
+                  <option value="random" id="txt-wp-mode-random">随机播放</option>
+                </select>
+              </div>
+              <div class="panel-row">
+                <label for="wp-manager-slideshow-interval" id="txt-wp-playback-interval">切换间隔</label>
+                <select id="wp-manager-slideshow-interval">
+                  <option value="5">5 秒</option>
+                  <option value="10">10 秒</option>
+                  <option value="12">12 秒</option>
+                  <option value="15">15 秒</option>
+                  <option value="30">30 秒</option>
+                  <option value="60">60 秒</option>
+                </select>
+              </div>
             </div>
-            <div class="panel-row">
-              <label for="wp-manager-slideshow-interval" id="txt-wp-playback-interval">Switch interval</label>
-              <select id="wp-manager-slideshow-interval">
-                <option value="5">5 seconds</option>
-                <option value="10">10 seconds</option>
-                <option value="12">12 seconds</option>
-                <option value="15">15 seconds</option>
-                <option value="30">30 seconds</option>
-                <option value="60">60 seconds</option>
-              </select>
-            </div>
-          </div>
-        </section>
+          </section>
+        </div>
         <div class="wp-manager-actions">
-          <button type="button" class="upload-btn" id="wp-manager-save-btn" disabled>Save settings</button>
+          <button type="button" class="upload-btn" id="wp-manager-save-btn" disabled>保存设置</button>
           <span id="wp-manager-save-status" role="status" aria-live="polite"></span>
         </div>
         <div class="modal-body-wrapper">
@@ -273,16 +291,18 @@
   <aside class="control-drawer" id="control-drawer" aria-label="控制中心">
     <div class="drawer-header"><h3 id="txt-drawer-title">控制中心</h3><button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="关闭">&times;</button></div>
     <div class="drawer-body">
-      <div class="drawer-section"><h4 id="txt-sec-mode">看板运行模式</h4><p class="section-desc" id="txt-sec-mode-desc">切换资源管理与视觉多维看板</p><div class="drawer-opt-group" id="drawer-mode-switcher"><button type="button" class="drawer-opt-btn" data-mode="manage">极简管理</button><button type="button" class="drawer-opt-btn" data-mode="visual">无界视觉</button></div></div>
-      <div class="drawer-section"><h4 id="txt-sec-layout">搜索栏布局</h4><p class="section-desc" id="txt-sec-layout-desc">调整搜索框位置及看板展示状态</p><div class="drawer-opt-group" id="drawer-layout-switcher"><button type="button" class="drawer-opt-btn" data-layout="google-visual">搜索 + 看板</button><button type="button" class="drawer-opt-btn" data-layout="google-collapse">搜索 + 抽屉</button><button type="button" class="drawer-opt-btn" data-layout="pure-visual">经典书签栏</button></div></div>
-      <div class="drawer-section"><h4 id="txt-sec-view">书签显示样式</h4><p class="section-desc" id="txt-sec-view-desc">切换书签卡片的网格排版</p><div class="drawer-opt-group" id="drawer-view-switcher"><button type="button" class="drawer-opt-btn" data-view="card">卡片</button><button type="button" class="drawer-opt-btn" data-view="list">列表</button><button type="button" class="drawer-opt-btn" data-view="icon">图标</button></div></div>
+      <div class="drawer-section"><h4 id="txt-sec-mode">看板运行模式</h4><p class="section-desc" id="txt-sec-mode-desc">切换资源管理与视觉多维看板</p><div class="drawer-opt-group" id="drawer-mode-switcher"><button type="button" class="drawer-opt-btn" data-mode="manage"><svg class="drawer-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg><span class="drawer-opt-label">极简管理</span></button><button type="button" class="drawer-opt-btn" data-mode="visual"><svg class="drawer-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span class="drawer-opt-label">无界视觉</span></button></div></div>
+      <div class="drawer-section"><h4 id="txt-sec-layout">搜索栏布局</h4><p class="section-desc" id="txt-sec-layout-desc">调整搜索框位置及看板展示状态</p><div class="drawer-opt-group" id="drawer-layout-switcher"><button type="button" class="drawer-opt-btn" data-layout="google-visual"><svg class="drawer-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="7" r="3"/><rect x="4" y="14" width="16" height="6" rx="1.5"/></svg><span class="drawer-opt-label">搜索 + 看板</span></button><button type="button" class="drawer-opt-btn" data-layout="google-collapse"><svg class="drawer-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="9" r="3"/><line x1="6" y1="18" x2="18" y2="18"/></svg><span class="drawer-opt-label">搜索 + 抽屉</span></button><button type="button" class="drawer-opt-btn" data-layout="pure-visual"><svg class="drawer-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><rect x="4" y="10" width="7" height="9" rx="1.5"/><rect x="13" y="10" width="7" height="9" rx="1.5"/></svg><span class="drawer-opt-label">经典书签栏</span></button></div></div>
+      <div class="drawer-section"><h4 id="txt-sec-view">书签显示样式</h4><p class="section-desc" id="txt-sec-view-desc">切换书签卡片的网格排版</p><div class="drawer-opt-group" id="drawer-view-switcher"><button type="button" class="drawer-opt-btn" data-view="card"><svg class="drawer-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="4" width="8" height="7" rx="1.5"/><rect x="3" y="13" width="8" height="7" rx="1.5"/><rect x="13" y="13" width="8" height="7" rx="1.5"/></svg><span class="drawer-opt-label">卡片</span></button><button type="button" class="drawer-opt-btn" data-view="list"><svg class="drawer-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="20" y2="12"/><line x1="8" y1="18" x2="20" y2="18"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg><span class="drawer-opt-label">列表</span></button><button type="button" class="drawer-opt-btn" data-view="icon"><svg class="drawer-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="12" cy="6" r="2.2"/><circle cx="18" cy="6" r="2.2"/><circle cx="6" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="18" cy="12" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="12" cy="18" r="2.2"/><circle cx="18" cy="18" r="2.2"/></svg><span class="drawer-opt-label">图标</span></button></div></div>
       <div class="drawer-section"><h4 id="txt-sec-theme">个性化主题</h4><p class="section-desc" id="txt-sec-theme-desc">选择系统的全局配色主题</p><div class="drawer-theme-grid" id="drawer-theme-grid"></div></div>
       <div class="drawer-section"><h4 id="txt-sec-lang">多国语言</h4><div class="drawer-select-wrapper"><select id="drawer-lang-select" class="drawer-select"></select></div></div>
-      <div class="drawer-section"><h4 id="txt-sec-wallpaper">壁纸背景设置</h4><p class="section-desc" id="txt-wallpaper-drawer-desc">壁纸开关、展示模式、清晰度和播放设置统一在背景库管理。</p><div class="panel-row file-upload-row" style="display: flex; gap: 8px; width: min(100%, 320px);"><button type="button" class="upload-btn" id="drawer-bg-upload-trigger" style="flex: 1;">上传背景图</button><button type="button" class="upload-btn" id="drawer-bg-manage-btn" style="flex: 1; background: rgba(255,255,255,0.06); border: 1px solid var(--border-color); color: var(--text-primary); box-shadow: none;">管理背景库</button><input type="file" id="drawer-bg-file-inputs" accept="image/*" multiple hidden></div><div class="panel-row" id="drawer-homepage-status-row"><span>新标签页状态</span><span id="drawer-homepage-status-badge"><span id="drawer-homepage-status-dot"></span><span id="drawer-homepage-status-text">已由扩展接管</span></span></div><button type="button" class="upload-btn" id="drawer-btn-homepage-reset" hidden>恢复显示顶部按钮</button><button type="button" class="upload-btn" id="drawer-btn-newtab-toggle">恢复浏览器原生新标签页</button><button type="button" class="upload-btn dead-link-check-btn" id="dead-link-check-btn">死链检测</button><div class="dead-link-results" id="dead-link-results" hidden></div></div>
+      <div class="drawer-section"><h4 id="txt-sec-wallpaper">壁纸背景设置</h4><p class="section-desc" id="txt-wallpaper-drawer-desc">壁纸开关、展示模式、清晰度和播放设置统一在背景库管理。</p><div class="panel-row file-upload-row" style="display: flex; gap: 8px; width: 100%;"><button type="button" class="upload-btn drawer-action-btn-flex" id="drawer-bg-upload-trigger"><svg class="drawer-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg><span class="drawer-opt-label">上传背景图</span></button><button type="button" class="upload-btn drawer-action-btn-flex drawer-action-btn-ghost" id="drawer-bg-manage-btn"><svg class="drawer-opt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span class="drawer-opt-label">管理背景库</span></button><input type="file" id="drawer-bg-file-inputs" accept="image/*" multiple hidden></div></div>
+      <div class="drawer-section drawer-section-tools" id="drawer-section-tools"><h4 id="txt-sec-tools">标签页与工具</h4><div class="panel-row" id="drawer-homepage-status-row"><span>新标签页状态</span><span id="drawer-homepage-status-badge"><span id="drawer-homepage-status-dot"></span><span id="drawer-homepage-status-text">已由扩展接管</span></span></div><button type="button" class="upload-btn drawer-tool-btn" id="drawer-btn-homepage-reset" hidden>恢复显示顶部按钮</button><button type="button" class="upload-btn drawer-tool-btn" id="drawer-btn-newtab-toggle">恢复浏览器原生新标签页</button><button type="button" class="upload-btn dead-link-check-btn drawer-tool-btn" id="dead-link-check-btn">死链检测</button><div class="dead-link-results" id="dead-link-results" hidden></div></div>
     </div>
   </aside>
   <div class="floating-control-group" id="floating-control-group">
     <button type="button" class="set-homepage-btn floating-btn" id="header-set-homepage-btn" title="设置为新标签页" aria-label="新标签页"><svg style="width:1.15em;height:1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></button>
+    <button type="button" class="quick-theme-btn floating-btn" id="quick-theme-toggle-btn" title="切换浅色/深色主题 (Alt+T)" aria-label="切换浅色或深色主题"><svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg><svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
     <button type="button" class="settings-drawer-btn floating-btn" id="settings-drawer-btn" title="个性化设置 / 控制中心" aria-label="打开控制中心"><svg style="width:1.25em;height:1.25em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.1a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg></button>
   </div>
 
@@ -441,6 +461,19 @@
         </div>
       </form>
     </dialog>
+
+    <!-- Cmd/Ctrl+K 命令面板 Dialog -->
+    <dialog id="command-palette-dialog" class="canvastab-dialog command-palette-dialog" closedby="any" aria-label="命令面板">
+      <div class="cmd-palette-search-row">
+        <svg class="cmd-palette-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" id="cmd-palette-input" class="cmd-palette-input" placeholder="搜索书签或输入命令..." autocomplete="off" spellcheck="false">
+        <kbd class="cmd-palette-esc-badge">ESC</kbd>
+      </div>
+      <div id="cmd-palette-results" class="cmd-palette-results" role="listbox" aria-label="命令与书签结果"></div>
+    </dialog>
+
+    <!-- 移动端底部悬浮批量操作 Dock -->
+    <div id="mobile-batch-dock" class="mobile-batch-dock" hidden role="toolbar" aria-label="批量操作"></div>
 
     <!-- 底部非阻塞提示 Toast 与无障碍播报区 -->
     <div class="toast-region" id="toast-region" role="region" aria-label="通知">

@@ -13,8 +13,8 @@
   --folder-glow: rgba(245, 158, 11, 0.2);
   --success-color: #10b981; /* 拖拽成功时的炫酷绿 */
   --success-glow: rgba(16, 185, 129, 0.3);
-  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --transition-smooth: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Roboto, sans-serif;
+  --transition-smooth: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), opacity 180ms ease, background-color 180ms ease, border-color 180ms ease, color 180ms ease, box-shadow 200ms ease;
   --tree-line-color: rgba(255, 255, 255, 0.12);
   --bg-hover-item: rgba(255, 255, 255, 0.05);
   --bg-panel-solid: #0d0f18;
@@ -106,7 +106,7 @@ body[data-theme="custom"] {
 body {
   width: 100vw;
   height: 100vh;
-  min-width: 800px;
+  min-width: 0;
   min-height: 600px;
   font-family: var(--font-family);
   background-color: var(--bg-primary);
@@ -2498,7 +2498,7 @@ body.has-wallpaper[data-theme="light"] .control-drawer {
   font-weight: 600;
   border-radius: 6px;
   cursor: pointer;
-  transition: all 0.25s ease;
+  transition: transform 0.25s ease, opacity 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
   outline: none;
   text-align: center;
 }
@@ -2530,7 +2530,7 @@ body.has-wallpaper[data-theme="light"] .control-drawer {
   align-items: center;
   gap: 8px;
   cursor: pointer;
-  transition: all 0.22s ease;
+  transition: transform 0.22s ease, opacity 0.22s ease, background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease, box-shadow 0.22s ease;
   outline: none;
 }
 
@@ -2701,7 +2701,7 @@ body.has-wallpaper[data-theme="light"] .control-drawer {
   font-size: 0.8rem;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.25s;
+  transition: transform 0.25s, opacity 0.25s, background-color 0.25s, border-color 0.25s, color 0.25s, box-shadow 0.25s;
   outline: none;
   text-align: center;
 }
@@ -2728,7 +2728,7 @@ body.has-wallpaper[data-theme="light"] .control-drawer {
   border-radius: 6px;
   border: 2px solid transparent;
   cursor: pointer;
-  transition: all 0.25s;
+  transition: transform 0.25s, opacity 0.25s, background-color 0.25s, border-color 0.25s, color 0.25s, box-shadow 0.25s;
   overflow: hidden;
 }
 
@@ -2798,7 +2798,7 @@ body[data-theme="light"] .custom-context-menu {
   color: var(--text-primary);
   cursor: pointer;
   border-radius: 6px;
-  transition: all 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .context-menu-item svg {
@@ -2832,7 +2832,7 @@ body[data-theme="light"] .custom-context-menu {
   flex-direction: column !important;
   align-items: center !important;
   justify-content: center !important;
-  transition: all 0.25s ease !important;
+  transition: transform 0.25s ease !important, opacity 0.25s ease !important, background-color 0.25s ease !important, border-color 0.25s ease !important, color 0.25s ease !important, box-shadow 0.25s ease !important;
 }
 
 .add-folder-card:hover {
@@ -2925,7 +2925,7 @@ body[data-search-layout="google-collapse"] header {
   padding: 0 8px 0 16px;
   position: relative;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
-  transition: all 0.28s ease;
+  transition: transform 0.28s ease, opacity 0.28s ease, background-color 0.28s ease, border-color 0.28s ease, color 0.28s ease, box-shadow 0.28s ease;
   box-sizing: border-box;
 }
 
@@ -3141,7 +3141,7 @@ body[data-theme="light"] .recent-visit-card {
   justify-content: center;
   cursor: pointer;
   color: var(--text-secondary);
-  transition: all 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
   outline: none;
 }
 
@@ -3162,7 +3162,7 @@ body[data-theme="light"] .recent-visit-card {
   display: flex;
   align-items: center;
   cursor: pointer;
-  transition: all 0.25s ease;
+  transition: transform 0.25s ease, opacity 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
   margin-left: 4px;
   outline: none;
   box-shadow: 0 2px 8px var(--accent-glow);
@@ -3197,7 +3197,7 @@ body[data-search-layout="google-collapse"] .google-collapse-toggle-container {
   cursor: pointer;
   display: flex;
   align-items: center;
-  transition: all 0.28s ease;
+  transition: transform 0.28s ease, opacity 0.28s ease, background-color 0.28s ease, border-color 0.28s ease, color 0.28s ease, box-shadow 0.28s ease;
   outline: none;
 }
 
@@ -3260,7 +3260,7 @@ body[data-search-layout="google-collapse"] .google-collapse-toggle-container {
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  transition: all 0.22s ease !important;
+  transition: transform 0.22s ease !important, opacity 0.22s ease !important, background-color 0.22s ease !important, border-color 0.22s ease !important, color 0.22s ease !important, box-shadow 0.22s ease !important;
   box-shadow: none !important;
   padding: 0 !important;
   margin: 0 !important;
@@ -3740,7 +3740,7 @@ body[data-search-layout="google-collapse"].google-collapse-board-open .toggle-ar
   font-size: 0.78rem;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
   outline: none;
 }
 
@@ -3771,7 +3771,7 @@ body[data-search-layout="google-collapse"].google-collapse-board-open .toggle-ar
   cursor: pointer;
   padding: 4px 8px;
   border-radius: 6px;
-  transition: all 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
   outline: none;
 }
 
@@ -3836,7 +3836,7 @@ body[data-search-layout="google-collapse"].google-collapse-board-open .toggle-ar
   border-radius: 20px;
   padding: 4px 10px;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
   outline: none;
 }
 
@@ -3914,7 +3914,7 @@ body[data-search-layout="google-collapse"].google-collapse-board-open .toggle-ar
   font-size: 0.78rem;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
   outline: none;
 }
 
@@ -3945,7 +3945,7 @@ body[data-search-layout="google-collapse"].google-collapse-board-open .toggle-ar
   cursor: pointer;
   padding: 4px 8px;
   border-radius: 6px;
-  transition: all 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
   outline: none;
 }
 
@@ -4010,7 +4010,7 @@ body[data-search-layout="google-collapse"].google-collapse-board-open .toggle-ar
   border-radius: 20px;
   padding: 4px 10px;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
   outline: none;
 }
 
@@ -4859,7 +4859,7 @@ body[data-drawer-side="left"] .control-drawer.active {
   font-size: 0.75rem;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .wp-card-btn:hover {
@@ -5598,5 +5598,1302 @@ body[data-theme="light"] .canvastab-dialog-select {
   .bookmark-card.is-long-press-ready,
   .folder-card.is-long-press-ready {
     transform: translateY(-2px) scale(1.015) !important;
+  }
+}
+
+/* ================= CanvasTab v2.5 Living Workspace ================= */
+
+/* 1. 缓慢呼吸的极光氛围背景层（无自定义壁纸时生效） */
+.ambient-aurora-layer {
+  position: fixed;
+  inset: -15%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.72;
+  background:
+    radial-gradient(ellipse 46% 42% at 78% 18%, color-mix(in srgb, var(--accent-color) 18%, transparent), transparent 72%),
+    radial-gradient(ellipse 42% 38% at 18% 82%, rgba(6, 182, 212, 0.11), transparent 72%);
+  transform: translate3d(0, 0, 0);
+  animation: ambientAuroraDrift 24s ease-in-out infinite;
+}
+
+body.has-wallpaper .ambient-aurora-layer {
+  opacity: 0;
+}
+
+body[data-theme="light"] .ambient-aurora-layer {
+  opacity: 0.48;
+}
+
+@keyframes ambientAuroraDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-2%, 2.5%, 0) scale(1.05);
+  }
+}
+
+/* 2. 精致边缘侧边栏折叠把手（取代超大紫色箭头） */
+.sidebar-toggle {
+  position: absolute;
+  right: -12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 54px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--bg-panel-solid) 78%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0.56;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16);
+  transition: opacity 180ms ease, transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+  z-index: 112;
+}
+
+.sidebar-toggle::before {
+  content: '';
+  position: absolute;
+  inset: -8px;
+  border-radius: 999px;
+}
+
+.sidebar-toggle-icon {
+  width: 14px;
+  height: 14px;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sidebar-toggle:hover,
+.sidebar-toggle:focus-visible {
+  opacity: 1;
+  color: var(--accent-color);
+  border-color: color-mix(in srgb, var(--accent-color) 55%, transparent);
+  background: color-mix(in srgb, var(--bg-panel-solid) 94%, transparent);
+  box-shadow: 0 6px 18px var(--accent-glow);
+  transform: translateY(-50%) scale(1.04);
+  outline: none;
+}
+
+body[data-theme="light"] .sidebar-toggle {
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--text-secondary);
+  border: 1px solid rgba(15, 23, 42, 0.12);
+}
+
+.sidebar.collapsed .sidebar-toggle {
+  right: -28px;
+  transform: translateY(-50%);
+}
+
+.sidebar.collapsed .sidebar-toggle:hover,
+.sidebar.collapsed .sidebar-toggle:focus-visible {
+  transform: translateY(-50%) scale(1.04);
+}
+
+.sidebar.collapsed .sidebar-toggle-icon {
+  transform: rotate(180deg);
+}
+
+/* 3. 右上角浮动控制组精简（已接管时仅保留单个设置齿轮） */
+.floating-control-group.is-homepage-taken-over #header-set-homepage-btn {
+  display: none !important;
+}
+
+/* 4. 搜索栏 Cmd+K 触发角标 */
+.cmd-k-trigger-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-color);
+  background: color-mix(in srgb, var(--text-primary) 7%, transparent);
+  color: var(--text-secondary);
+  border-radius: 7px;
+  font-family: var(--font-family);
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  padding: 3px 7px;
+  line-height: 1.2;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-inline: 4px;
+  transition: color 160ms ease, border-color 160ms ease, background-color 160ms ease;
+}
+
+.cmd-k-trigger-badge:hover,
+.cmd-k-trigger-badge:focus-visible {
+  color: var(--accent-color);
+  border-color: color-mix(in srgb, var(--accent-color) 55%, transparent);
+  background: color-mix(in srgb, var(--accent-color) 12%, transparent);
+  outline: none;
+}
+
+.search-box .cmd-k-trigger-badge {
+  position: absolute;
+  right: 34px;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0;
+}
+
+.search-box input {
+  padding-right: 72px;
+}
+
+/* 5. 2 行标题 + 2x2 文件夹图标马赛克 + 右上角统一悬浮操作胶囊 */
+.cards-grid.view-mode-card .bookmark-card,
+.cards-grid.view-mode-card .folder-card {
+  min-height: 112px;
+  padding: 15px 16px;
+  border-radius: 14px;
+  position: relative;
+  overflow: hidden;
+  --pointer-x: 50%;
+  --pointer-y: 50%;
+  --tilt-x: 0deg;
+  --tilt-y: 0deg;
+}
+
+.cards-grid.view-mode-card .bookmark-card .bookmark-title,
+.cards-grid.view-mode-card .folder-card .bookmark-title {
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  -webkit-box-orient: vertical !important;
+  white-space: normal !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  line-height: 1.38;
+  font-size: 13.5px;
+  font-weight: 600;
+  min-height: 2.76em;
+  word-break: break-word;
+}
+
+.folder-mosaic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 3px;
+  width: 34px;
+  height: 34px;
+  padding: 4px;
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--folder-color) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--folder-color) 32%, transparent);
+  flex-shrink: 0;
+  align-items: center;
+  justify-items: center;
+}
+
+.folder-mosaic-cell {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--text-primary) 9%, transparent);
+}
+
+.folder-mosaic-img {
+  width: 11px;
+  height: 11px;
+  object-fit: contain;
+  display: block;
+}
+
+.folder-mosaic-letter {
+  font-size: 8px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--folder-color);
+}
+
+/* 统一右上角悬浮操作胶囊（编辑 + 删除） */
+.card-action-pill {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--bg-panel-solid) 86%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-2px);
+  transition: opacity 160ms ease, transform 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 160ms ease;
+  z-index: 14;
+}
+
+.bookmark-card:hover .card-action-pill,
+.bookmark-card:focus-within .card-action-pill,
+.folder-card:hover .card-action-pill,
+.folder-card:focus-within .card-action-pill {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.is-batch-selectable .card-action-pill,
+.is-inline-editing .card-action-pill {
+  display: none !important;
+}
+
+.card-action-pill .card-action-btn,
+.card-action-pill .visual-delete-corner {
+  position: static !important;
+  inset: auto !important;
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  min-height: 24px;
+  padding: 0;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1 !important;
+  pointer-events: auto;
+  box-shadow: none;
+  transform: none;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.card-action-pill .card-action-btn svg,
+.card-action-pill .visual-delete-corner svg {
+  width: 13px;
+  height: 13px;
+}
+
+.card-action-pill .card-action-btn:hover,
+.card-action-pill .card-action-btn:focus-visible {
+  background: color-mix(in srgb, var(--accent-color) 18%, transparent);
+  color: var(--accent-color);
+  outline: none;
+}
+
+.card-action-pill .visual-delete-corner:hover,
+.card-action-pill .visual-delete-corner:focus-visible {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+  outline: none;
+  transform: none;
+}
+
+/* Living UI 镜面边缘高光 + 极轻微倾 */
+.bookmark-card::after,
+.folder-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    220px circle at var(--pointer-x, 50%) var(--pointer-y, 50%),
+    color-mix(in srgb, var(--accent-color) 16%, transparent),
+    transparent 70%
+  );
+  transition: opacity 200ms ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cards-grid.view-mode-card .bookmark-card:hover:not(.is-inline-editing),
+  .cards-grid.view-mode-card .folder-card:hover:not(.is-inline-editing) {
+    transform: perspective(760px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) translateY(-2px);
+    border-color: color-mix(in srgb, var(--accent-color) 46%, transparent);
+  }
+  .cards-grid.view-mode-card .bookmark-card:hover::after,
+  .cards-grid.view-mode-card .folder-card:hover::after {
+    opacity: 1;
+  }
+  .cards-grid.view-mode-card .bookmark-card:active:not(.is-inline-editing),
+  .cards-grid.view-mode-card .folder-card:active:not(.is-inline-editing) {
+    transform: scale(0.985);
+  }
+}
+
+/* 6. 模式分段开关 FLIP 滑块 + 可拖拽面包屑 */
+.mode-segmented-control {
+  position: relative;
+  overflow: hidden;
+}
+
+.mode-seg-indicator {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  left: 3px;
+  width: calc(50% - 3px);
+  border-radius: 999px;
+  background: var(--accent-color);
+  box-shadow: 0 2px 10px var(--accent-glow);
+  transform: translateX(0%);
+  transition: transform 280ms cubic-bezier(0.34, 1.32, 0.64, 1);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.mode-segmented-control.is-batch .mode-seg-indicator {
+  transform: translateX(100%);
+}
+
+.mode-segmented-control .mode-seg-btn {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 0;
+  justify-content: center;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.breadcrumb-trail {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 2px;
+  min-width: 0;
+  max-width: 420px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.breadcrumb-trail::-webkit-scrollbar {
+  display: none;
+}
+
+.breadcrumb-sep {
+  color: var(--text-secondary);
+  opacity: 0.5;
+  font-size: 12px;
+  padding-inline: 2px;
+  user-select: none;
+}
+
+.breadcrumb-item {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 3px 7px;
+  border-radius: 7px;
+  cursor: pointer;
+  white-space: nowrap;
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.breadcrumb-item:hover:not(.is-current),
+.breadcrumb-item:focus-visible:not(.is-current) {
+  color: var(--text-primary);
+  background: color-mix(in srgb, var(--text-primary) 7%, transparent);
+  outline: none;
+}
+
+.breadcrumb-item.is-current {
+  color: var(--text-primary);
+  font-weight: 600;
+  cursor: default;
+}
+
+.breadcrumb-item.is-drag-target {
+  border-color: var(--accent-color);
+  border-style: dashed;
+  background: color-mix(in srgb, var(--accent-color) 18%, transparent);
+  color: var(--accent-color);
+}
+
+/* 7. 移动端响应式 & 底部悬浮批量操作 Dock */
+.mobile-batch-dock {
+  position: fixed;
+  left: 50%;
+  bottom: max(14px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 1500;
+  display: none;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  max-width: calc(100vw - 20px);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--bg-panel-solid) 90%, transparent);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid color-mix(in srgb, var(--accent-color) 42%, var(--border-color));
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.44);
+}
+
+.mobile-batch-dock[hidden] {
+  display: none !important;
+}
+
+.dock-count-badge {
+  min-width: 28px;
+  height: 28px;
+  padding-inline: 8px;
+  border-radius: 999px;
+  background: var(--accent-color);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dock-action-btn {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-width: 46px;
+  min-height: 44px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.dock-action-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.dock-action-btn:hover:not(:disabled),
+.dock-action-btn:focus-visible:not(:disabled) {
+  background: color-mix(in srgb, var(--accent-color) 16%, transparent);
+  outline: none;
+}
+
+.dock-action-btn.is-danger {
+  color: #f87171;
+}
+
+.dock-action-btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .main-header {
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .google-search-container {
+    padding-inline: 16px;
+  }
+  .google-search-bar {
+    max-width: 100%;
+  }
+  .cards-grid.view-mode-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    padding: 14px 16px 96px !important;
+  }
+  .folder-modal .cards-grid.view-mode-card {
+    padding: 14px 16px 40px !important;
+  }
+  .batch-mode-toolbar,
+  .folder-modal .batch-mode-toolbar {
+    margin: 10px 16px 0;
+    max-width: calc(100% - 32px);
+    width: calc(100% - 32px);
+  }
+  #batch-mode-toolbar-cards-grid .batch-actions-group,
+  #batch-mode-toolbar-cards-grid .batch-selection-count,
+  #batch-mode-toolbar-cards-grid .mode-bar-hint {
+    display: none;
+  }
+  .mobile-batch-dock:not([hidden]) {
+    display: flex;
+  }
+  .mode-seg-btn,
+  .batch-action-btn {
+    min-height: 40px;
+  }
+  .breadcrumb-trail {
+    max-width: 100%;
+  }
+}
+
+/* 8. 控制中心：线性 SVG 图标 + 2 列双色主题 Swatch + 工具独立分组 */
+.drawer-opt-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.drawer-opt-icon {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  opacity: 0.9;
+}
+
+.drawer-action-btn-flex {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.drawer-action-btn-ghost {
+  background: color-mix(in srgb, var(--text-primary) 6%, transparent) !important;
+  border: 1px solid var(--border-color) !important;
+  color: var(--text-primary) !important;
+  box-shadow: none !important;
+}
+
+.drawer-theme-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 10px !important;
+}
+
+.drawer-theme-grid .theme-dot-btn {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 6px !important;
+  padding: 6px 6px 8px !important;
+  border-radius: 12px !important;
+  border: 1.5px solid var(--border-color) !important;
+  background: color-mix(in srgb, var(--bg-card) 82%, transparent) !important;
+  color: var(--text-primary) !important;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 160ms ease, transform 180ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 180ms ease;
+}
+
+.drawer-theme-grid .theme-dot-btn:hover {
+  transform: translateY(-1px);
+  border-color: color-mix(in srgb, var(--accent-color) 50%, transparent) !important;
+}
+
+.drawer-theme-grid .theme-dot-btn.active {
+  border-color: var(--accent-color) !important;
+  box-shadow: 0 0 0 2px var(--accent-glow) !important;
+}
+
+.theme-swatch-preview {
+  display: block;
+  width: 100%;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.theme-swatch-accent {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 48%;
+  height: 100%;
+  border-top-left-radius: 12px;
+}
+
+.theme-swatch-check {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--accent-color);
+  color: #ffffff;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.theme-swatch-check svg {
+  width: 11px;
+  height: 11px;
+}
+
+.drawer-theme-grid .theme-dot-btn.active .theme-swatch-check {
+  display: inline-flex;
+}
+
+.drawer-theme-grid .theme-dot-name {
+  font-size: 12.5px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--text-primary);
+}
+
+.drawer-section-tools {
+  border-top: 1px solid var(--border-color);
+  padding-top: 16px;
+}
+
+.drawer-tool-btn {
+  width: 100%;
+  margin-top: 8px;
+}
+
+/* 9. Cmd/Ctrl+K 命令面板 */
+.command-palette-dialog {
+  width: min(560px, calc(100vw - 24px));
+  padding: 0;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  background: color-mix(in srgb, var(--bg-panel-solid) 92%, transparent);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.48);
+  color: var(--text-primary);
+  overflow: hidden;
+}
+
+.command-palette-dialog::backdrop {
+  background: rgba(4, 6, 12, 0.56);
+  backdrop-filter: blur(4px);
+}
+
+.cmd-palette-search-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.cmd-palette-search-icon {
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.cmd-palette-input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 500;
+  outline: none;
+}
+
+.cmd-palette-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.cmd-palette-esc-badge {
+  font-family: var(--font-family);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 7px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  background: color-mix(in srgb, var(--text-primary) 5%, transparent);
+}
+
+.cmd-palette-results {
+  max-height: 360px;
+  overflow-y: auto;
+  padding: 8px;
+}
+
+.cmd-palette-group-label {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  padding: 8px 10px 4px;
+  letter-spacing: 0.02em;
+}
+
+.cmd-palette-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 13.5px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.cmd-palette-item:hover,
+.cmd-palette-item.is-active {
+  background: color-mix(in srgb, var(--accent-color) 16%, transparent);
+}
+
+.cmd-palette-item-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, var(--text-primary) 7%, transparent);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.cmd-palette-item-icon img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.cmd-palette-item-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+.cmd-palette-item-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  overflow: hidden;
+}
+
+.cmd-palette-item-title {
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cmd-palette-item-sub {
+  font-size: 12px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cmd-palette-item-kbd {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 5px;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.cmd-palette-empty {
+  padding: 28px 16px;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+/* 10. 预览优先的壁纸库管理弹窗 */
+.wp-manager-modal-redesign .wp-manager-header {
+  margin-bottom: 12px;
+  align-items: flex-start;
+}
+
+.wp-manager-subtitle {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin: 4px 0 0;
+  line-height: 1.4;
+}
+
+.wp-manager-live-preview {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  border: 1px solid var(--border-color);
+  background: color-mix(in srgb, var(--bg-card) 82%, transparent);
+}
+
+.wp-preview-thumb {
+  width: 112px;
+  height: 64px;
+  border-radius: 9px;
+  border: 1px solid var(--border-color);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent-color) 28%, var(--bg-panel-solid)), var(--bg-primary));
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.wp-preview-empty-label {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.wp-preview-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.wp-preview-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.wp-preview-stats {
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  margin-top: 3px;
+}
+
+.wp-preview-upload-btn {
+  width: auto !important;
+  flex-shrink: 0;
+  padding-inline: 14px !important;
+  white-space: nowrap;
+}
+
+.wp-manager-compact-settings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 720px) {
+  .wp-manager-compact-settings {
+    grid-template-columns: 1fr;
+  }
+  .wp-manager-live-preview {
+    flex-wrap: wrap;
+  }
+}
+
+.wp-manager-compact-settings .wp-manager-settings-section,
+.wp-manager-compact-settings .wp-playback-settings {
+  margin: 0;
+  padding: 12px 14px;
+}
+
+/* 11. 全局 prefers-reduced-motion 兜底 */
+@media (prefers-reduced-motion: reduce) {
+  .ambient-aurora-layer {
+    animation: none !important;
+  }
+  .mode-seg-indicator,
+  .sidebar-toggle,
+  .sidebar-toggle-icon,
+  .card-action-pill,
+  .drawer-theme-grid .theme-dot-btn,
+  .bookmark-card,
+  .folder-card {
+    transition-duration: 0.01ms !important;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none !important;
+  }
+}
+
+/* QA P1 Polish Fixes */
+.wp-manager-compact-settings .wp-manager-settings-heading,
+.wp-manager-compact-settings .wp-playback-settings-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  margin-bottom: 10px;
+}
+
+.wp-manager-compact-settings .wp-manager-settings-heading h4,
+.wp-manager-compact-settings .wp-playback-settings-heading h4 {
+  white-space: nowrap;
+  margin: 0;
+}
+
+.wp-manager-compact-settings .wp-manager-settings-heading span,
+.wp-manager-compact-settings .wp-playback-settings-heading span {
+  text-align: left;
+  line-height: 1.35;
+}
+
+.command-palette-dialog {
+  margin: auto;
+}
+
+.folder-single-preview {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: color-mix(in srgb, var(--folder-color) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--folder-color) 32%, transparent);
+}
+
+.folder-single-preview img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.folder-single-preview-letter {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--folder-color);
+}
+
+/* ================= CanvasTab v2.5.1 Fluid Motion & Quick Controls ================= */
+
+/* 1. 一键昼夜快速切换按钮（配合圆形波纹 View Transition） */
+.quick-theme-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, var(--bg-panel-solid) 78%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  cursor: pointer;
+  position: relative;
+  transition: transform 220ms cubic-bezier(0.34, 1.32, 0.64, 1),
+    border-color 180ms ease,
+    color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.quick-theme-btn:hover,
+.quick-theme-btn:focus-visible {
+  border-color: color-mix(in srgb, var(--accent-color) 55%, transparent);
+  color: var(--accent-color);
+  transform: scale(1.06);
+  box-shadow: 0 6px 18px var(--accent-glow);
+  outline: none;
+}
+
+.quick-theme-btn:active {
+  transform: scale(0.94);
+}
+
+.quick-theme-btn svg {
+  width: 18px;
+  height: 18px;
+  position: absolute;
+  transition: transform 320ms cubic-bezier(0.34, 1.32, 0.64, 1), opacity 200ms ease;
+}
+
+/* 暗色主题显示太阳（点击切至浅色），浅色主题显示月亮（点击切至暗色） */
+.quick-theme-btn .theme-icon-sun {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+.quick-theme-btn .theme-icon-moon {
+  opacity: 0;
+  transform: rotate(-70deg) scale(0.5);
+}
+
+body[data-theme="light"] .quick-theme-btn .theme-icon-sun {
+  opacity: 0;
+  transform: rotate(70deg) scale(0.5);
+}
+body[data-theme="light"] .quick-theme-btn .theme-icon-moon {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+/* 2. 模式栏内置一键视图切换胶囊 [ 卡片 | 列表 | 图标 ]（带弹簧滑块） */
+.mode-bar-dynamic-slot {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+}
+
+.quick-view-switcher {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--bg-primary) 50%, transparent);
+  border: 1px solid var(--border-color);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+body[data-theme="light"] .quick-view-switcher {
+  background: rgba(15, 23, 42, 0.06);
+}
+
+.quick-view-indicator {
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  left: 2px;
+  width: calc(33.3333% - 1.33px);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent-color) 24%, var(--bg-panel-solid));
+  border: 1px solid color-mix(in srgb, var(--accent-color) 42%, transparent);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--accent-color) 18%, transparent);
+  transform: translateX(0%);
+  transition: transform 280ms cubic-bezier(0.34, 1.32, 0.64, 1);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.quick-view-switcher[data-view-idx="1"] .quick-view-indicator {
+  transform: translateX(100%);
+}
+.quick-view-switcher[data-view-idx="2"] .quick-view-indicator {
+  transform: translateX(200%);
+}
+
+.quick-view-btn {
+  position: relative;
+  z-index: 1;
+  width: 28px;
+  height: 24px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 180ms ease;
+}
+
+.quick-view-btn svg {
+  width: 13px;
+  height: 13px;
+}
+
+.quick-view-btn:hover,
+.quick-view-btn:focus-visible {
+  color: var(--text-primary);
+  outline: none;
+}
+
+.quick-view-btn.is-active {
+  color: var(--accent-color);
+}
+
+@media (max-width: 640px) {
+  .quick-view-switcher {
+    display: none;
+  }
+}
+
+/* 3. 原地无闪烁批量模式切换动效（DOM 不销毁） */
+.visual-management-card .visual-selection-marker {
+  opacity: 0;
+  transform: scale(0.72);
+  pointer-events: none;
+  transition: opacity 180ms ease,
+    transform 220ms cubic-bezier(0.34, 1.32, 0.64, 1),
+    background-color 160ms ease,
+    border-color 160ms ease;
+}
+
+.visual-management-card.is-batch-selectable .visual-selection-marker {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.visual-management-card.is-visual-selected .visual-selection-marker.is-selected {
+  transform: scale(1.06);
+}
+
+.batch-actions-group {
+  animation: batchActionsIn 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes batchActionsIn {
+  from {
+    opacity: 0;
+    transform: translateX(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 4. 圆形源点扩散主题切换波纹（View Transitions API） */
+html[data-vt-kind="theme"]::view-transition-old(root) {
+  animation: none;
+  mix-blend-mode: normal;
+  z-index: 1;
+}
+
+html[data-vt-kind="theme"]::view-transition-new(root) {
+  mix-blend-mode: normal;
+  z-index: 2;
+  animation: vtThemeReveal 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes vtThemeReveal {
+  from {
+    clip-path: circle(0px at var(--vt-x, 50%) var(--vt-y, 50%));
+  }
+  to {
+    clip-path: circle(var(--vt-r, 150vmax) at var(--vt-x, 50%) var(--vt-y, 50%));
+  }
+}
+
+/* 5. 方向性目录/模式切换舞台动效 */
+html[data-vt-kind="nav"] #cards-grid {
+  view-transition-name: cards-stage;
+}
+
+html[data-vt-kind="nav"][data-nav-dir="forward"]::view-transition-old(cards-stage) {
+  animation: vtFadeScaleOutSmall 200ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+html[data-vt-kind="nav"][data-nav-dir="forward"]::view-transition-new(cards-stage) {
+  animation: vtFadeScaleInBig 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+html[data-vt-kind="nav"][data-nav-dir="back"]::view-transition-old(cards-stage) {
+  animation: vtFadeScaleOutBig 200ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+html[data-vt-kind="nav"][data-nav-dir="back"]::view-transition-new(cards-stage) {
+  animation: vtFadeScaleInSmall 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+html[data-vt-kind="nav"][data-nav-dir="lateral"]::view-transition-old(cards-stage) {
+  animation: vtLateralOut 180ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+html[data-vt-kind="nav"][data-nav-dir="lateral"]::view-transition-new(cards-stage) {
+  animation: vtLateralIn 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes vtFadeScaleOutSmall {
+  to { opacity: 0; transform: scale(0.96); }
+}
+@keyframes vtFadeScaleInBig {
+  from { opacity: 0; transform: scale(1.035); }
+}
+@keyframes vtFadeScaleOutBig {
+  to { opacity: 0; transform: scale(1.035); }
+}
+@keyframes vtFadeScaleInSmall {
+  from { opacity: 0; transform: scale(0.96); }
+}
+@keyframes vtLateralOut {
+  to { opacity: 0; transform: translateX(-12px); }
+}
+@keyframes vtLateralIn {
+  from { opacity: 0; transform: translateX(12px); }
+}
+
+/* 6. 原生 <dialog> 与控制抽屉 / 弹窗弹簧入场 (@starting-style) */
+.canvastab-dialog {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition:
+    opacity 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    overlay 200ms allow-discrete,
+    display 200ms allow-discrete;
+}
+
+.canvastab-dialog:not([open]) {
+  opacity: 0;
+  transform: translateY(10px) scale(0.965);
+}
+
+@starting-style {
+  .canvastab-dialog[open] {
+    opacity: 0;
+    transform: translateY(10px) scale(0.965);
+  }
+}
+
+.canvastab-dialog::backdrop {
+  transition: background-color 200ms ease, backdrop-filter 200ms ease, overlay 200ms allow-discrete, display 200ms allow-discrete;
+}
+
+.control-drawer {
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1), opacity 240ms ease !important;
+}
+
+.folder-modal-overlay .folder-modal {
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease !important;
+}
+
+/* 7. 严格尊重减少动态效果偏好 */
+@media (prefers-reduced-motion: reduce) {
+  html[data-vt-kind="theme"]::view-transition-new(root),
+  html[data-vt-kind="theme"]::view-transition-old(root),
+  html[data-vt-kind="nav"]::view-transition-new(cards-stage),
+  html[data-vt-kind="nav"]::view-transition-old(cards-stage),
+  .batch-actions-group {
+    animation: none !important;
+  }
+  .quick-view-indicator,
+  .quick-theme-btn svg,
+  .visual-management-card .visual-selection-marker,
+  .canvastab-dialog,
+  .control-drawer,
+  .folder-modal-overlay .folder-modal {
+    transition-duration: 0.01ms !important;
   }
 }

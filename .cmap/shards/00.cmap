@@ -1,0 +1,188 @@
+@cmap/1 id=b36 span=dec(line+len) f=E:exp,W:write,N:net,A:auth,T:test,H:hot,X:big,U:untested op=>calls,~>contract,!>overlay,!inv
+@shard 00=root
+@F 00=.learnings/ERRORS.md
+@F 01=AGENTS.md
+@F 02=CODE_MAP.md
+@F 03=DESIGN.md
+@F 04=NEXT_STEPS.md
+@F 05=PRIVACY.md
+@F 06=PROJECT_MAP.md
+@F 07=README.md
+@F 08=background.js
+@F 09=dashboard.js
+@F 0a=manifest.json
+@F 0b=popup.js
+@B 00:00=00:1+11|Project Error Log+1|W>00:23,00:1y,00:2y,00:2j
+@B 00:01=00:12+7|2026-07-20 — Browser-specific New Tab redirect failed in Edge|-
+@B 00:02=00:19+7|2026-08-20 — Visual-folder navigation was implemented on the wrong surface|N>00:1y,00:2h
+@B 00:03=00:26+7|2026-08-20 — Theme selection state and wallpaper clarity did not cover all themes|W>00:2j
+@B 00:04=00:33+7|2026-12-22 — MV3 CSP blocked inline onerror favicon fallback handlers|A
+@B 00:05=01:1+32|CanvasTab Project Instructions+4|WA
+@B 00:06=02:1+16|Code Map+1|W>00:1s
+@B 00:07=02:17+16|Module and Symbol Ownership|W>00:0o,00:1s,00:0q,00:1t
+@B 00:08=02:33+10|State and Storage|N
+@B 00:09=02:43+15|Interfaces and Validation+1|W
+@B 00:0a=03:1+102|CanvasTab v2.5 UI/UX Design Specification (DESIGN.md)+2|-
+@B 00:0b=03:103+5|Colors & Offline Typography|W
+@B 00:0c=03:108+8|Living UI Motion & Atmosphere|-
+@B 00:0d=03:116+27|Key v2.5 Components|WA>00:4g
+@B 00:0e=03:143+7|Preserved v2.4.0 Interactions & Invariants|-
+@B 00:0f=04:1+31|CanvasTab Next Steps+4|N
+@B 00:0g=04:32+13|Deferred Until The Next Store Release|-
+@B 00:0h=05:1+61|CanvasTab Privacy Policy+8|WA
+@B 00:0i=06:1+15|Project Map+2|W
+@B 00:0j=06:16+10|L3 — Control & Verification|A
+@B 00:0k=06:26+10|L4 — Base & Dependencies+1|-
+@B 00:0l=07:1+23|CanvasTab: Wallpaper Canvas & Bookmark Organizer+1|NH
+@B 00:0m=07:24+12|✨ Features|H
+@B 00:0n=07:36+43|📸 Screenshots & Gallery+4|NH>00:0h~>00:0h
+@B 00:0o=08:1+37|updatePopupState+1|W!Keep Chrome native New Tab cancel target and Edge about:blank fallback to prevent static New Tab override loops.
+@B 00:0p=09:1+24|escapeHtml+1|WH
+@B 00:0q=09:25+92|setStorageItem#0|WHX#hdr=function setStorageItem(key, value) {
+@B 00:0r=09:117+81|setStorageItem#1|WHX#hdr=function setStorageItem(key, value) {
+@B 00:0s=09:198+84|setStorageItem#2|WHX#hdr=function setStorageItem(key, value) {
+@B 00:0t=09:282+73|setStorageItem#3|WHX#hdr=function setStorageItem(key, value) {
+@B 00:0u=09:355+78|setStorageItem#4|WHX#hdr=function setStorageItem(key, value) {
+@B 00:0v=09:433+82|setStorageItem#5|WHX#hdr=function setStorageItem(key, value) {
+@B 00:0w=09:515+87|setStorageItem#6|WHX#hdr=function setStorageItem(key, value) {
+@B 00:0x=09:602+76|setStorageItem#7|WHX#hdr=function setStorageItem(key, value) {
+@B 00:0y=09:678+66|setStorageItem#8|WHX#hdr=function setStorageItem(key, value) {
+@B 00:0z=09:744+83|setStorageItem#9|WHX#hdr=function setStorageItem(key, value) {
+@B 00:10=09:827+83|setStorageItem#10|WHX#hdr=function setStorageItem(key, value) {
+@B 00:11=09:910+80|setStorageItem#11|WHX#hdr=function setStorageItem(key, value) {
+@B 00:12=09:990+63|setStorageItem#12|WHX#hdr=function setStorageItem(key, value) {
+@B 00:13=09:1053+53|setStorageItem#13|WHX#hdr=function setStorageItem(key, value) {
+@B 00:14=09:1106+53|setStorageItem#14|WHX#hdr=function setStorageItem(key, value) {
+@B 00:15=09:1159+56|setStorageItem#15|WHX#hdr=function setStorageItem(key, value) {
+@B 00:16=09:1215+77|setStorageItem#16|WHX#hdr=function setStorageItem(key, value) {
+@B 00:17=09:1292+84|setStorageItem#17|WHX#hdr=function setStorageItem(key, value) {
+@B 00:18=09:1376+84|setStorageItem#18|WHX#hdr=function setStorageItem(key, value) {
+@B 00:19=09:1460+92|setStorageItem#19|WHX#hdr=function setStorageItem(key, value) {
+@B 00:1a=09:1552+82|setStorageItem#20|WHX#hdr=function setStorageItem(key, value) {
+@B 00:1b=09:1634+80|setStorageItem#21|WHX#hdr=function setStorageItem(key, value) {
+@B 00:1c=09:1714+64|setStorageItem#22|WHX#hdr=function setStorageItem(key, value) {
+@B 00:1d=09:1778+61|setStorageItem#23|WHX#hdr=function setStorageItem(key, value) {
+@B 00:1e=09:1839+72|setStorageItem#24|WHX#hdr=function setStorageItem(key, value) {
+@B 00:1f=09:1911+77|setStorageItem#25|WHX#hdr=function setStorageItem(key, value) {
+@B 00:1g=09:1988+67|setStorageItem#26|WHX#hdr=function setStorageItem(key, value) {
+@B 00:1h=09:2055+38|setStorageItem#27|HX#hdr=function setStorageItem(key, value) {
+@B 00:1i=09:2093+19|setStorageItem#28|HX#hdr=function setStorageItem(key, value) {
+@B 00:1j=09:2112+172|setStorageItem#29|HX#hdr=function setStorageItem(key, value) {
+@B 00:1k=09:2284+69|setStorageItem#30|HX>00:3f,00:0q,00:1l,00:21#hdr=function setStorageItem(key, value) {
+@B 00:1l=09:2353+28|setupLanguage|H>00:1m
+@B 00:1m=09:2381+93|applyTranslations#0|WHX#hdr=function applyTranslations() {
+@B 00:1n=09:2474+71|applyTranslations#1|HX#hdr=function applyTranslations() {
+@B 00:1o=09:2545+59|applyTranslations#2|HX#hdr=function applyTranslations() {
+@B 00:1p=09:2604+46|applyTranslations#3|HX>00:22,00:1q,00:2k,00:2l#hdr=function applyTranslations() {
+@B 00:1q=09:2650+18|checkNewtabVisibility|H>00:1r
+@B 00:1r=09:2668+58|renderNewtabState|H
+@B 00:1s=09:2726+62|loadSavedSettings+1|H>00:1q,00:2y,00:1y,00:2j
+@B 00:1t=09:2788+90|loadBookmarksTree+2|WH>00:1u,00:2y,00:1y
+@B 00:1u=09:2878+74|isOtherBookmarksFolder+5|H>00:1v,00:1x
+@B 00:1v=09:2952+75|buildFolderTreeNode#0|WHX>00:1u,00:0p,00:3w,00:2z#hdr=function buildFolderTreeNode(folder) {
+@B 00:1w=09:3027+87|buildFolderTreeNode#1|WHX>00:1y,00:21,00:3w,00:3o#hdr=function buildFolderTreeNode(folder) {
+@B 00:1x=09:3114+24|expandToFolder|H
+@B 00:1y=09:3138+48|setMainMode+1|H>00:28,00:20,00:21,00:1z!Update drawer-mode active states inside setMainMode() only; never reference mode inside renderItems().
+@B 00:1z=09:3186+19|openVisualFolderInPlace|WH>00:28,00:1u,00:23,00:3g!Preserve folder scope (currentFolderId / modalActiveFolderId) across subfolder creation and post-mutation bookmark reloads.
+@B 00:20=09:3205+36|loadVisualRootLayer|H>00:2z,00:1u,00:23
+@B 00:21=09:3241+86|selectFolder+5|WNH>00:28,00:1x,00:1u,00:23
+@B 00:22=09:3327+59|recordRecentVisit+2|NH>00:21,00:0p
+@B 00:23=09:3386+92|renderItems#0|HX>00:28,00:2a,00:2d,00:20#hdr=function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
+@B 00:24=09:3478+73|renderItems#1|NHX>00:2h,00:3y,00:28,00:41#hdr=function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
+@B 00:25=09:3551+90|renderItems#2|WHX>00:0p,00:3w,00:2y,00:21#hdr=function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
+@B 00:26=09:3641+98|renderItems#3|WHX>00:29,00:2y,00:21,00:1z#hdr=function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
+@B 00:27=09:3739+56|renderItems#4|WHX>00:0p,00:29,00:22,00:2f!Never emit inline HTML event handlers (onerror/onclick) in MV3 markup; use data-fallback-display with capturing document error delegation.#hdr=function renderItems(subFolders, bookmarks, targetContainerId = 'cards-grid') {
+@B 00:28=09:3795+78|moveFolder+8|H>00:1t,00:3n,00:1u,00:3h
+@B 00:29=09:3873+40|syncBatchModeInPlace+3|WH>00:28,00:2d,00:2a
+@B 00:2a=09:3913+50|renderBatchModeToolbar#0|HX>00:3h,00:28,00:2y,00:29#hdr=function renderBatchModeToolbar(grid, targetContainerId, isBatchManagementSurface) {
+@B 00:2b=09:3963+72|renderBatchModeToolbar#1|WHX>00:3q,00:3u,00:2g,00:42#hdr=function renderBatchModeToolbar(grid, targetContainerId, isBatchManagementSurface) {
+@B 00:2c=09:4035+19|renderBatchModeToolbar#2|HX>00:43,00:44#hdr=function renderBatchModeToolbar(grid, targetContainerId, isBatchManagementSurface) {
+@B 00:2d=09:4054+47|getNormalizedVisualSelection+3|H>00:28
+@B 00:2e=09:4101+33|handleRenameFolder+1|WH>00:2d,00:1t,00:1u,00:1y
+@B 00:2f=09:4134+39|handleDeleteFolder+2|WH>00:1t,00:1u,00:1y,00:28
+@B 00:2g=09:4173+74|requestVisualDeletion+3|WH>00:2d,00:1t,00:28
+@B 00:2h=09:4247+41|handleCreateSubfolder|H>00:1t,00:1u,00:2y,00:1y
+@B 00:2i=09:4288+46|moveBookmark|H>00:1t,00:3n,00:1u,00:28
+@B 00:2j=09:4334+86|setTheme|WH>00:2l!Immediately re-sync control-drawer theme button active states and keep .wallpaper-mask backed by var(--bg-primary).
+@B 00:2k=09:4420+37|renderLanguageSelector+1|H>00:1m,00:2l,00:1y,00:2p
+@B 00:2l=09:4457+46|renderThemeSelector+2|H>00:2j
+@B 00:2m=09:4503+32|syncWallpaperManagerControls+1|H>00:2l
+@B 00:2n=09:4535+24|saveWallpaperManagerSettings|H>00:2o,00:3d,00:2l,00:2m
+@B 00:2o=09:4559+67|applyBackgroundSettings|WH>00:0q,00:45,00:46,00:2v
+@B 00:2p=09:4626+123|renderSearchEngineSelector|WH>00:0p,00:2s,00:2q,00:2r
+@B 00:2q=09:4749+24|selectSearchEngine|H>00:2p
+@B 00:2r=09:4773+63|promptAddCustomEngine|WNH>00:4g,00:2q
+@B 00:2s=09:4836+35|deleteCustomSearchEngine+1|WNH>00:2q,00:2p
+@B 00:2t=09:4871+28|nextSlide|H>00:0q
+@B 00:2u=09:4899+68|handleBgUploads+1|WH>00:2o,00:3d
+@B 00:2v=09:4967+46|renderThumbnails|WH>00:2o,00:2x,00:2u
+@B 00:2w=09:5013+50|applyWallpaperPreview|H
+@B 00:2x=09:5063+96|showImageLightbox|H
+@B 00:2y=09:5159+81|setViewMode+3|H>00:4c,00:28,00:23
+@B 00:2z=09:5240+40|handleModalBack+2|H>00:28,00:2y
+@B 00:30=09:5280+31|showFolderContextMenu|WH>00:2d
+@B 00:31=09:5311+80|showVisualContextMenu|WH>00:28,00:2d
+@B 00:32=09:5391+18|getSidebarContextFolderId+1|H>00:2d
+@B 00:33=09:5409+87|setupEventListeners#0|HX>00:1y,00:3d,00:3c,00:2y#hdr=function setupEventListeners() {
+@B 00:34=09:5496+105|setupEventListeners#1|WHX>00:2w,00:2l,00:1s,00:3e#hdr=function setupEventListeners() {
+@B 00:35=09:5601+101|setupEventListeners#2|WHX>00:2z,00:3m,00:28,00:3q#hdr=function setupEventListeners() {
+@B 00:36=09:5702+115|setupEventListeners#3|WHX>00:2z,00:3m,00:2f,00:2h#hdr=function setupEventListeners() {
+@B 00:37=09:5817+117|setupEventListeners#4|HX>00:4c,00:1y,00:2y#hdr=function setupEventListeners() {
+@B 00:38=09:5934+90|setupEventListeners#5|HX>00:2u,00:0q,00:1q#hdr=function setupEventListeners() {
+@B 00:39=09:6024+114|setupEventListeners#6|WHX>00:3w,00:1y,00:2z,00:23#hdr=function setupEventListeners() {
+@B 00:3a=09:6138+32|setupEventListeners#7|HX>00:21#hdr=function setupEventListeners() {
+@B 00:3b=09:6170+79|setupSyncListeners+1|WNH>00:1t,00:1u,00:1y
+@B 00:3c=09:6249+10|setSearchLayout|H
+@B 00:3d=09:6259+66|syncDrawerControls|H>00:3c,00:0p,00:2j,00:2l
+@B 00:3e=09:6325+20|openControlDrawer+1|H
+@B 00:3f=09:6345+128|setupControlSurface|H
+@B 00:3g=09:6473+26|updateBackFolderButtons|WH
+@B 00:3h=09:6499+73|showToast+2|WH>00:2d,00:28,00:29
+@B 00:3i=09:6572+38|normalizeAndValidateBookmarkUrl+1|WNH
+@B 00:3j=09:6610+31|bindLongPressGlobalListeners|WH>00:3i
+@B 00:3k=09:6641+101|attachLongPressToCard|WH>00:3j,00:3i
+@B 00:3l=09:6742+41|updateBookmarkOrFolder+1|WH>00:1t,00:2d,00:1u,00:28
+@B 00:3m=09:6783+113|startInlineCardEdit|WNH>00:3i,00:2e,00:28,00:2d
+@B 00:3n=09:6896+33|moveMockBookmark+1|H>00:1t,00:2d,00:28
+@B 00:3o=09:6929+76|moveMultipleItems+1|H>00:28,00:3h,00:2d,00:1t
+@B 00:3p=09:7005+57|renderMoveFolderList|H>00:3o,00:28,00:0p
+@B 00:3q=09:7062+28|openMoveItemsDialog|H>00:3p
+@B 00:3r=09:7090+21|computeBatchRenamedTitles|H
+@B 00:3s=09:7111+18|renderBatchRenamePreview|H>00:3r,00:0p
+@B 00:3t=09:7129+64|openBatchRenameDialog|WH>00:3h,00:3s
+@B 00:3u=09:7193+85|executeBatchRename+1|WH>00:3r,00:1t,00:3h,00:2d
+@B 00:3v=09:7278+116|setupEnhancedManagementDialogs|H>00:3p,00:3o,00:0q,00:3s
+@B 00:3w=09:7394+68|clearBackCardSpringTimer+3|H>00:28,00:3h,00:2d
+@B 00:3x=09:7462+92|attachBackCardDragAndDrop|H>00:3w,00:2z,00:28,00:2d
+@B 00:3y=09:7554+44|attachNewFolderCardDragAndDrop|H>00:3w,00:40
+@B 00:3z=09:7598+35|attachEmptyGridDropTarget|H>00:3w,00:3o
+@B 00:40=09:7633+42|openCreateFolderDialog|H
+@B 00:41=09:7675+73|executeCreateFolderFromDialog+1|H>00:3o,00:1t,00:3h,00:1u
+@B 00:42=09:7748+41|getCurrentBreadcrumbTrail|H>00:2d
+@B 00:43=09:7789+44|bindBreadcrumbInteractions|H>00:2y,00:20,00:1z,00:21
+@B 00:44=09:7833+45|syncMobileBatchDock|WH>00:29,00:3t,00:3h,00:3q
+@B 00:45=09:7878+35|updateWallpaperManagerPreview+1|WH
+@B 00:46=09:7913+37|applyAdaptiveWallpaperAccent|H>00:45
+@B 00:47=09:7950+44|setupLivingCardEffects|H
+@B 00:48=09:7994+14|getCommandPaletteActions|H>00:2j,00:1y,00:29,00:3e
+@B 00:49=09:8008+49|renderCommandPaletteResults|H>00:21,00:48,00:0p
+@B 00:4a=09:8057+33|executeCommandPaletteItem+2|H>00:22,00:49
+@B 00:4b=09:8090+88|setupV25Enhancements|WH>00:47,00:45,00:4a,00:46
+@B 00:4c=09:8178+50|runFlipLayout|H
+@B 00:4d=09:8228+25|runDirectionalViewTransition|WH
+@B 00:4e=09:8253+20|navigateUpOneFolder|H>00:2z,00:2d,00:4d,00:20
+@B 00:4f=09:8273+51|setupV251ControlsAndShortcuts|H>00:2j,00:2y,00:4e
+@B 00:4g=0a:1+34|manifest_version+17|A
+@B 00:4h=0b:1+2|popup.js:head|-
+@B 00:4i=0b:3+94|escapeHtml#0|X>00:0p#hdr=function escapeHtml(str) {
+@B 00:4j=0b:97+100|escapeHtml#1|X#hdr=function escapeHtml(str) {
+@B 00:4k=0b:197+84|escapeHtml#2|X#hdr=function escapeHtml(str) {
+@B 00:4l=0b:281+102|escapeHtml#3|X#hdr=function escapeHtml(str) {
+@B 00:4m=0b:383+65|escapeHtml#4|X#hdr=function escapeHtml(str) {
+@B 00:4n=0b:448+22|setupLanguage|->00:1l,00:1m
+@B 00:4o=0b:470+87|applyTranslations|->00:1m,00:4p,00:1l,00:1s
+@B 00:4p=0b:557+87|applyPopupTheme+4|->00:1s,00:1t,00:3b,00:1u
+@B 00:4q=0b:644+61|renderSidebar+2|->00:1u,00:0p,00:21,00:4r
+@B 00:4r=0b:705+60|renderBookmarks|N>00:0p
+@B 00:4s=0b:765+48|setupEventListeners+1|W>00:33,00:21,00:4r,00:3b
+@B 00:4t=0b:813+40|loadMockData|N>00:3b,00:1u,00:21
